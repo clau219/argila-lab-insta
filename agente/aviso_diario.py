@@ -77,15 +77,20 @@ def montar(hoje=None):
         linhas += [f"**Foco da semana:** {pauta['foco_da_semana']}", ""]
     if not post:
         linhas += ["O post das 18h ainda vai ser montado pela equipe (sem prévia hoje).", ""]
-    linhas += ["### ✋ Precisa do seu ok",
-               "Tudo acima já passou pelo revisor e pelo diretor de arte, mas **nada é publicado sem o seu ok**. "
-               "Responda a esta Issue (aqui no GitHub ou respondendo ao e-mail) com:", "",
-               "- **ok**: publica tudo de hoje (stories e post)",
-               "- **ok post**: só o post das 18h (com o story dele)",
-               "- **ok stories**: só os stories",
-               "- **não**: cancela um ok anterior", "",
-               "Vale a sua última resposta. Cada horário só sai se o ok chegar antes dele; sem ok, nada sai. "
-               "Quer mudar algo? Responda o que mudar (sem dar ok) e me peça para refazer.", ""]
+    if not (ler_json(DADOS / "config.json") or {}).get("exigir_ok", True):
+        linhas += ["### Publicação automática",
+                   "Tudo acima já passou pelo revisor e pelo diretor de arte e **sai sozinho** nos horários. "
+                   "Para barrar o que ainda não saiu hoje, responda a esta Issue (ou ao e-mail) com **não**.", ""]
+    else:
+        linhas += ["### ✋ Precisa do seu ok",
+                 "Tudo acima já passou pelo revisor e pelo diretor de arte, mas **nada é publicado sem o seu ok**. "
+                 "Responda a esta Issue (aqui no GitHub ou respondendo ao e-mail) com:", "",
+                 "- **ok**: publica tudo de hoje (stories e post)",
+                 "- **ok post**: só o post das 18h (com o story dele)",
+                 "- **ok stories**: só os stories",
+                 "- **não**: cancela um ok anterior", "",
+                 "Vale a sua última resposta. Cada horário só sai se o ok chegar antes dele; sem ok, nada sai. "
+                 "Quer mudar algo? Responda o que mudar (sem dar ok) e me peça para refazer.", ""]
 
     ontem = (hoje - timedelta(days=1)).isoformat()
     saiu = [h for h in ler_json(HISTORICO, []) if h.get("data", "")[:10] == ontem and not h.get("excluido")]

@@ -4,7 +4,8 @@
     python -m agente.estrategista
 """
 import json
-from datetime import timedelta
+import os
+from datetime import date, timedelta
 
 from .config import DADOS, HISTORICO, agora, gravar_json, ler_json
 from .ia import contexto_marca, perguntar
@@ -63,9 +64,20 @@ Escreva em português do Brasil.
 """
 
 
-def planejar_semana():
+def pauta_cobre_semana():
+    """A pauta salva já cobre hoje e os próximos 6 dias (ex.: montada no domingo e apresentada aos sócios)?"""
+    pauta = ler_json(PAUTA) or {}
+    tem = {d.get("data") for d in pauta.get("dias", [])}
     hoje = agora().date()
-    datas = [hoje + timedelta(days=i) for i in range(7)]
+    return all((hoje + timedelta(days=i)).isoformat() in tem for i in range(7))
+
+
+def planejar_semana(inicio=None):
+    """inicio: AAAA-MM-DD (ou variável PAUTA_INICIO); padrão = hoje."""
+    inicio = inicio or os.environ.get("PAUTA_INICIO", "").strip()
+    hoje = agora().date()
+    comeco = date.fromisoformat(inicio) if inicio else hoje
+    datas = [comeco + timedelta(days=i) for i in range(7)]
     historico = ler_json(HISTORICO, [])
     hist_txt, uso = resumo_historico(historico, dias=45)
     catalogo = catalogo_midia()

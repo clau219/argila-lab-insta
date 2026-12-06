@@ -1,0 +1,4 @@
+{
+  "_como_usar": "exigir_ok=true: os horários só publicam com o seu 'ok' na Issue da programação. false: publica sozinho; responder 'não' na Issue ainda barra o dia.",
+  "exigir_ok": false
+}

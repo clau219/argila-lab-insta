@@ -5,14 +5,21 @@
                                     # e relatorios/ultimo-aviso.md (texto do aviso enviado ao dono da marca)
 """
 from .analista import RELATORIOS, analisar
-from .estrategista import em_markdown, planejar_semana
+import os
+
+from .config import ler_json
+from .estrategista import PAUTA, em_markdown, pauta_cobre_semana, planejar_semana
 
 
 def main():
     relatorio = analisar()
     print(f"Analista: {relatorio}")
-    pauta = planejar_semana()
-    print("Estrategista: pauta da semana pronta")
+    if pauta_cobre_semana() and not os.environ.get("PAUTA_INICIO", "").strip():
+        pauta = ler_json(PAUTA)
+        print("Estrategista: a pauta salva já cobre os próximos 7 dias; mantida")
+    else:
+        pauta = planejar_semana()
+        print("Estrategista: pauta da semana pronta")
     aviso = (relatorio.read_text(encoding="utf-8")
              + "\n\n---\n\n## Pauta dos próximos 7 dias\n\n" + em_markdown(pauta)
              + "\n\n_Quer mudar algo? Edite `dados/pauta-semana.json` ou use o campo \"pedido\" ao rodar "

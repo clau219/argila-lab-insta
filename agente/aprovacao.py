@@ -1,5 +1,8 @@
 # -*- coding: utf-8 -*-
-"""Aprovação do dono da marca: nada sai no horário sem o "ok" dele na programação do dia.
+"""Aprovação do dono da marca (dados/config.json → exigir_ok).
+
+exigir_ok = false (automático): tudo sai no horário; se o dono responder "não" na Issue do dia, nada mais sai hoje.
+exigir_ok = true: nada sai no horário sem o "ok" dele na programação do dia.
 
 A programação das 07h15 (Issue com prévias, que chega por e-mail) é montada e revisada pela equipe.
 O dono responde à Issue (no GitHub ou respondendo ao e-mail) com:
@@ -19,7 +22,7 @@ import unicodedata
 
 import requests
 
-from .config import HISTORICO, agora, ler_json
+from .config import DADOS, HISTORICO, agora, ler_json
 
 API = "https://api.github.com"
 
@@ -77,7 +80,25 @@ def plano_pronto(oque):
     return bool(_do_plano(agora().hour))
 
 
+def exigir_ok():
+    return bool((ler_json(DADOS / "config.json") or {}).get("exigir_ok", True))
+
+
+def post_ja_saiu_hoje():
+    hoje = agora().date().isoformat()
+    return any(h.get("tipo") == "post" and h.get("data", "")[:10] == hoje for h in ler_json(HISTORICO, []))
+
+
 def aprovado(oque):
+    if oque == "post" and post_ja_saiu_hoje():
+        return False, "o post de hoje já saiu"
+    if not exigir_ok():  # modo automático: sai sozinho, a não ser que o dono tenha respondido "não"
+        try:
+            decisao, onde = decisao_de_hoje()
+        except Exception as e:  # sem acesso às Issues: segue o automático
+            return True, f"automático (não deu para ler a Issue: {e})"
+        barrado = decisao == "nao"
+        return not barrado, f"automático; {onde}: {'o dono respondeu não' if barrado else 'sem veto'}"
     if not plano_pronto(oque):
         return False, f"não há {oque} montado na programação de hoje"
     decisao, onde = decisao_de_hoje()

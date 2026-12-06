@@ -6,6 +6,10 @@ on:
   schedule:
     - cron: "0 12 * * 1"
   workflow_dispatch:
+    inputs:
+      inicio:
+        description: "Primeiro dia da pauta (AAAA-MM-DD). Vazio = hoje"
+        required: false
 
 permissions:
   contents: write
@@ -30,6 +34,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          PAUTA_INICIO: ${{ inputs.inicio }}
         run: python -m agente.semanal
       - name: Resumo
         run: cat relatorios/ultimo-aviso.md >> "$GITHUB_STEP_SUMMARY"
