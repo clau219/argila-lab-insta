@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  issues: read
   pages: write
   id-token: write
 
@@ -24,7 +25,29 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  aprovacao:
+    # no horário agendado só sai o que estava na programação do dia E recebeu o "ok" do dono (agente/aprovacao.py)
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    outputs:
+      ok: ${{ steps.ok.outputs.ok }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - id: ok
+        name: O dono aprovou?
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m agente.aprovacao post
+
   gerar:
+    needs: aprovacao
+    # execução manual (Run workflow) é o próprio dono pedindo; no horário, só com o ok
+    if: always() && (github.event_name != 'schedule' || needs.aprovacao.outputs.ok == 'true')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -68,7 +91,7 @@ jobs:
 
   pages:
     needs: gerar
-    if: github.event_name == 'schedule' || inputs.modo == 'publicar'
+    if: needs.gerar.result == 'success' && (github.event_name == 'schedule' || inputs.modo == 'publicar')
     runs-on: ubuntu-latest
     environment:
       name: github-pages

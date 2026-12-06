@@ -19,6 +19,12 @@ Horários (Brasília): **07h15** sai a programação do dia por e-mail (Issue), 
 post. **9h, 12h30 e 15h30** saem os stories, **18h** o post com o story dele e **segunda às 9h** o relatório e a
 pauta da semana.
 
+**Nada sai sem o seu ok.** A programação das 07h15 já vem montada, revisada pelo revisor e pelo diretor de arte,
+com as prévias. Responda à Issue (no GitHub ou respondendo ao e-mail) com **ok** (tudo), **ok post**, **ok stories**
+ou **não** (cancela). Nos horários, a agência confere a sua resposta (`agente/aprovacao.py`) e só publica o que
+estava na programação e foi aprovado; sem ok, o horário passa sem publicar. Rodar à mão (Run workflow → publicar)
+continua valendo como ordem sua.
+
 ## O que muda em relação à agência original
 
 | Original (casas) | argila lab |

@@ -67,8 +67,11 @@ imagens dos catálogos entraram no acervo, uma por produto. A cartela e os stori
 - [x] Primeiro ensaio (06/12/2026, run #1): sucesso em 2 min. Carrossel "Do catálogo" com 6 rolos de Natal,
   aprovado pelo revisor e pelo diretor de arte (8/10); preços e medidas conferidos com o catálogo. Nada foi
   publicado. O workflow voltou a ficar desligado.
-- [ ] Ver as imagens do ensaio: run #1 → Artifacts → **conteudo-do-dia** (fica 14 dias).
-- [ ] Quando aprovar: ligar os outros 3 (Programação do dia 07h15, Stories 9h/12h30/15h30, Agência semanal
-  segunda 9h).
+- [x] **Primeiro post publicado** (06/12/2026, 10h32, run #2): o carrossel do ensaio + o story Boneco de Neve,
+  aprovados pelo dono. https://www.instagram.com/p/Dgm9_gTDvNp/
+- [x] **Aprovação do dono** (06/12/2026): os horários só publicam o que estava na programação das 07h15 **e** recebeu
+  o seu "ok" na Issue (ok / ok post / ok stories / não).
+- [ ] Quando quiser começar: ligar os 4 workflows (Programação do dia 07h15, Stories 9h/12h30/15h30, Instagram
+  diário 18h, Agência semanal segunda 9h). Com a aprovação, ligados eles só montam e esperam o seu ok.
 
 **Atualizar o repositório depois de mexer na pasta**: `git add -A`, `git commit -m "..."`, `git push`.
