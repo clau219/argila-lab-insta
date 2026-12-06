@@ -58,14 +58,17 @@ imagens dos catálogos entraram no acervo, uma por produto. A cartela e os stori
 - [ ] Criar uma **chave de API** em console.anthropic.com → API Keys.
 - [ ] **Colocar crédito** na conta (estimativa: uns US$ 20–25/mês). Sem saldo, a agência para.
 
-## 6. GitHub
-- [ ] Criar um **repositório público** (ex.: `argila-lab-insta`) e enviar esta pasta `INSTAGRAM/` para ele.
-  Público é exigido pelo Pages grátis. Ficam visíveis o código, `dados/` e as mídias; as chaves não.
-- [ ] **Settings → Pages → Source: GitHub Actions**.
-- [ ] **Settings → Secrets and variables → Actions**: criar os 3 secrets `ANTHROPIC_API_KEY`, `IG_USER_ID` e
-  `IG_ACCESS_TOKEN` (o token da Página).
-- [ ] **Watch → Custom → Issues** no repositório. Sem isso, o e-mail com a programação do dia não chega.
-- [ ] Primeiro teste: Actions → **Instagram diário** → Run workflow em modo **ensaio** (gera sem postar; veja
-  em Artifacts). Só depois rode em modo **publicar**. Nada vai ao ar sem você ligar isso.
-- [ ] Ao ligar os workflows, os horários passam a valer sozinhos: 07h15 a prévia, stories às 9h, 12h30 e
-  15h30, post às 18h e relatório na segunda às 9h. Para pausar, use Actions → workflow → Disable.
+## 6. GitHub — repositório https://github.com/clau219/argila-lab-insta
+- [x] Repositório público criado e esta pasta enviada (06/12/2026).
+- [x] **Settings → Pages → Source: GitHub Actions**.
+- [x] **Watch → Custom → Issues**.
+- [x] Os 4 workflows estão **desligados** (Disabled) até você liberar: nada roda nem publica sozinho.
+- [ ] **Settings → Secrets and variables → Actions → New repository secret**: criar
+  `ANTHROPIC_API_KEY`, `IG_USER_ID` (17841412767086418) e `IG_ACCESS_TOKEN` (o token da Página).
+- [ ] Primeiro teste: Actions → **Instagram diário** → **Enable workflow** → Run workflow em modo **ensaio**
+  (gera sem postar; veja em Artifacts). Ao ligar o workflow, o horário das 18h passa a valer: se ainda não
+  quiser publicar, desligue de novo (… → Disable workflow) depois do ensaio.
+- [ ] Quando aprovar: ligar os outros 3 (Programação do dia 07h15, Stories 9h/12h30/15h30, Agência semanal
+  segunda 9h).
+
+**Atualizar o repositório depois de mexer na pasta**: `git add -A`, `git commit -m "..."`, `git push`.
