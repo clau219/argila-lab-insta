@@ -17,7 +17,16 @@
   ],
   "media_id": "17970289025984456",
   "permalink": "https://www.instagram.com/p/Dgm9_gTDvNp/",
-  "do_plano": "2026-12-06"
+  "do_plano": "2026-12-06",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  }
  },
  {
   "data": "2026-12-06T10:32:28.397176-03:00",
@@ -28,6 +37,10 @@
   "midias": [
    "rolo-boneco-de-neve.jpg"
   ],
-  "media_id": "18184900063445423"
+  "media_id": "18184900063445423",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  }
 ]

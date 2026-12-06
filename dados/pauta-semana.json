@@ -1,0 +1,103 @@
+{
+ "foco_da_semana": "Manter a contagem regressiva da coleção de Natal (seg, qui, sáb), porque ceramistas precisam de tempo para produzir e queimar antes de 25/12. Esta semana também testa Reels contra carrossel e posts úteis (cuidados e processo) contra posts de produto, para formar a primeira linha de base com 7 posts.",
+ "dias": [
+  {
+   "data": "2026-12-07",
+   "formato": "reels",
+   "pilar": "Peça pronta",
+   "linha": "cortador",
+   "tema": "Kit 13 Cortadores + Carimbos Vila de Natal (R$ 89,90): silhuetas com carimbo interno, fio de 0,30 mm e aba de 5 mm, mais cortadores natalinos do mesmo catálogo.",
+   "gancho_sugerido": "Faltam *18 dias*: a vila cabe numa placa",
+   "midias_sugeridas": [
+    "cortador-vila-de-natal.jpg",
+    "cortador-arvores-e-gnomos.jpg",
+    "cortador-arvore-de-natal-classica.jpg"
+   ],
+   "porque": "Continua a série 'Faltam X dias' (hipótese 4 do analista) e serve ao Natal: avisar cedo dá tempo de produzir e queimar. É o primeiro Reels da conta, para comparar com o carrossel de 06/12. Mídias inéditas. Preço só sobre a imagem do Kit Vila de Natal."
+  },
+  {
+   "data": "2026-12-08",
+   "formato": "carrossel",
+   "pilar": "Cuidados",
+   "linha": "marca",
+   "tema": "4 cuidados com a ferramenta de PLA: lavar logo após o uso com água morna e escova macia (sem lava-louças), secar à sombra, amido de milho se a argila grudar e guardar no saquinho de algodão.",
+   "gancho_sugerido": "PLA deforma acima de *55 °C*",
+   "midias_sugeridas": [
+    "cartao",
+    "embalagem-kit-sacola.jpg"
+   ],
+   "porque": "Testa o pilar educativo (hipótese 6), que tende a gerar salvamentos. Todos os fatos vêm de cuidados_com_a_ferramenta e do guia. Fecha com o saquinho do kit de entrega e o CTA 'salva para a sua próxima fornada'."
+  },
+  {
+   "data": "2026-12-09",
+   "formato": "reels",
+   "pilar": "Processo",
+   "linha": "rolo",
+   "tema": "Como usar o rolo Renda nordestina no guia: o rolo passa na placa, a estampa dá uma volta a cada 90,5 mm e emenda sem costura, com relevo de cerca de 1,5 mm.",
+   "gancho_sugerido": "Uma volta do rolo: *90,5 mm* de renda",
+   "midias_sugeridas": [
+    "rolo-renda-uso.jpg",
+    "rolo-guia-montado.jpg",
+    "rolo-renda-textura-argila.jpg",
+    "rolo-renda-pecas.jpg"
+   ],
+   "porque": "Satisfação visual da textura aparecendo é o que mais funciona em cerâmica. Também é conteúdo útil com número concreto. O rolo é autoral e fora do catálogo: sem preço, 'chama no WhatsApp'. As imagens são renders, não fotos. Mídias inéditas."
+  },
+  {
+   "data": "2026-12-10",
+   "formato": "reels",
+   "pilar": "Do catálogo",
+   "linha": "carimbo",
+   "tema": "Carimbos da coleção de Natal: Kit 10 Carimbos Redondos Clássicos 7 cm com 10 aros (R$ 74,90), Kit 12 Intercambiáveis Flocos (R$ 49,90), Cubo 6 Faces + Rolinho Natal II (R$ 59,90) e Kit 16 Ícones de Natal (R$ 69,90).",
+   "gancho_sugerido": "Faltam *15 dias*: 10 carimbos de 7 cm",
+   "midias_sugeridas": [
+    "carimbo-classicos-7-cm.jpg",
+    "carimbo-flocos.jpg",
+    "carimbo-natal-ii.jpg",
+    "carimbo-icones-de-natal.jpg"
+   ],
+   "porque": "Segundo post da contagem regressiva na semana, para comparar dentro da série. Serve ao Natal: os carimbos são da coleção. Cada preço vai só sobre a imagem do próprio kit, e prazo de 48 h. A linha de carimbos ainda não tinha aparecido."
+  },
+  {
+   "data": "2026-12-11",
+   "formato": "carrossel",
+   "pilar": "Como encomendar",
+   "linha": "marca",
+   "tema": "Como encomendar a coleção de Natal: escolher pelo código AL-, mandar a lista pelo WhatsApp (84) 99201-8148 ou direct, produção sob encomenda em 48 h, rota semanal para Natal (RN), envio para todo o Brasil com rastreio, Pix ou cartão.",
+   "gancho_sugerido": "Escolheu o código AL-? Pronto em *48 h*",
+   "midias_sugeridas": [
+    "cartao",
+    "embalagem-kit-sacola.jpg"
+   ],
+   "porque": "A dúvida de 'como pedir' tira atrito antes do Natal. Lembrar que tudo é sob encomenda ajuda o ceramista a pedir com antecedência. Não citar dia da rota nem valor de frete, que não foram definidos. 'Natal (RN)' sempre com o estado."
+  },
+  {
+   "data": "2026-12-12",
+   "formato": "reels",
+   "pilar": "Processo",
+   "linha": "molde",
+   "tema": "Moldes para gesso/barbotina Bola Lisa, Torcida e Facetada (R$ 79,90 cada, 3 partes + travas): montar o molde, vazar o gesso e usar a forma na fundição com barbotina; fecha com a Pinça de Esmaltação para Bolas de Natal (R$ 24,90).",
+   "gancho_sugerido": "Faltam *13 dias*: bolas em 3 partes",
+   "midias_sugeridas": [
+    "molde-bola-lisa.jpg",
+    "molde-bola-torcida.jpg",
+    "molde-bola-facetada.jpg",
+    "pinca-pinca-de-esmaltacao-interna-para-bolas-de-natal.jpg"
+   ],
+   "porque": "Terceiro post da contagem. Serve ao Natal: as bolas precisam de gesso, fundição e queima, então quanto antes melhor. O pilar é processo, com 'como funciona' só pelas descrições do catálogo. Preço sobre a imagem de cada molde. Sábado em outro horário (hipótese 9)."
+  },
+  {
+   "data": "2026-12-13",
+   "formato": "foto",
+   "pilar": "Pergunta ao seguidor",
+   "linha": "extrusora",
+   "tema": "Os 12 perfis de disco de extrusora (triângulo, gota, meia-lua, flor, hexágono, anel): pergunta qual o seguidor usaria primeiro, sem preço, porque a imagem não é a do item do catálogo.",
+   "gancho_sugerido": "Qual destes *12 perfis* você usaria?",
+   "midias_sugeridas": [
+    "extrusora-discos.jpg"
+   ],
+   "porque": "Domingo leve, para puxar comentários e formar a linha de base de interação. Fecha o rodízio de linhas com a extrusora, ainda inédita. Não citar o preço da Extrusora + 30 Discos sobre este render, porque não é o mesmo produto: 'chama no WhatsApp'."
+  }
+ ],
+ "criada_em": "2026-12-06T10:47:48.124101-03:00"
+}
