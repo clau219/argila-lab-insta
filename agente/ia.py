@@ -8,7 +8,11 @@ from pathlib import Path
 import anthropic
 from PIL import Image
 
-from .config import DADOS, ESTRATEGIA, MODELO
+from .config import DADOS, ESTRATEGIA, MODELO_DIARIO, agora
+
+USO = DADOS / "uso-api.jsonl"
+# US$ por milhão de tokens: entrada, saída, cache lido, cache gravado (5 min)
+PRECOS = {"opus-5-5": (4, 20, 0.20, 5), "sonnet-5-5": (2, 10, 0.10, 2.5)}
 
 _cliente = None
 
@@ -48,7 +52,7 @@ def contexto_marca():
     return "\n\n".join(partes)
 
 
-def imagem(caminho, lado=1280):
+def imagem(caminho, lado=900):
     """Bloco de imagem para o Claude ver (reduzida, JPEG)."""
     img = Image.open(caminho).convert("RGB")
     img.thumbnail((lado, lado))
@@ -58,22 +62,52 @@ def imagem(caminho, lado=1280):
                                         "data": base64.standard_b64encode(buf.getvalue()).decode()}}
 
 
-def perguntar(sistema, conteudo, esquema=None, esforco="high", max_tokens=16000):
+def _registrar_uso(modelo, uso, quem):
+    """Uma linha no log do Actions e em dados/uso-api.jsonl (o analista e você podem somar o gasto)."""
+    p = next((v for k, v in PRECOS.items() if k in modelo), PRECOS["opus-5-5"])
+    ent = getattr(uso, "input_tokens", 0) or 0
+    lido = getattr(uso, "cache_read_input_tokens", 0) or 0
+    gravado = getattr(uso, "cache_creation_input_tokens", 0) or 0
+    sai = getattr(uso, "output_tokens", 0) or 0
+    usd = (ent * p[0] + sai * p[1] + lido * p[2] + gravado * p[3]) / 1e6
+    linha = {"quando": agora().isoformat(timespec="seconds"), "quem": quem, "modelo": modelo, "entrada": ent,
+             "cache_lido": lido, "cache_gravado": gravado, "saida": sai, "usd": round(usd, 4)}
+    print(f"[uso] {quem} · {modelo} · entrada {ent} · cache lido {lido} · cache gravado {gravado} · saída {sai} · US$ {usd:.4f}")
+    try:
+        with open(USO, "a", encoding="utf-8") as f:
+            f.write(json.dumps(linha, ensure_ascii=False) + chr(10))
+    except OSError:
+        pass
+
+
+def _sistema_em_blocos(sistema):
+    """Briefing da marca primeiro, em cache: é o mesmo prefixo para redator, revisor e rodadas da mesma execução."""
+    ctx = contexto_marca()
+    if ctx and ctx in sistema:
+        papel = sistema.replace(ctx, "(o briefing da marca está no bloco anterior)").strip()
+        return [{"type": "text", "text": ctx, "cache_control": {"type": "ephemeral"}},
+                {"type": "text", "text": papel}]
+    return sistema
+
+
+def perguntar(sistema, conteudo, esquema=None, esforco="medium", max_tokens=16000, modelo=None, quem="agente"):
     """Uma chamada ao Claude. Com `esquema`, devolve o JSON já lido; sem, devolve o texto."""
+    modelo = modelo or MODELO_DIARIO
     output_config = {"effort": esforco}
     if esquema:
         output_config["format"] = {"type": "json_schema", "schema": esquema}
     if isinstance(conteudo, str):
         conteudo = [{"type": "text", "text": conteudo}]
+    extra = {"betas": ["server-side-fallback-2026-07-01"], "fallbacks": "default"} if "opus" in modelo else {}
     resp = cliente().beta.messages.create(
-        model=MODELO,
+        model=modelo,
         max_tokens=max_tokens,
-        betas=["server-side-fallback-2026-07-01"],
-        fallbacks="default",
-        system=sistema,
+        system=_sistema_em_blocos(sistema),
         output_config=output_config,
         messages=[{"role": "user", "content": conteudo}],
+        **extra,
     )
+    _registrar_uso(getattr(resp, "model", None) or modelo, resp.usage, quem)
     if resp.stop_reason == "refusal":
         raise RuntimeError(f"O modelo recusou o pedido: {resp.stop_details}")
     if resp.stop_reason == "max_tokens":

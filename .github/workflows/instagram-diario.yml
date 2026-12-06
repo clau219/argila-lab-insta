@@ -83,7 +83,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: historico
-          path: dados/historico.json
+          path: |
+            dados/historico.json
+            dados/uso-api.jsonl
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name == 'schedule' || inputs.modo == 'publicar'
         with:
@@ -131,6 +133,6 @@ jobs:
         run: |
           git config user.name "agente-instagram"
           git config user.email "agente-instagram@users.noreply.github.com"
-          git add dados/historico.json
+          git add dados/historico.json dados/uso-api.jsonl
           git diff --cached --quiet || git commit -m "Histórico: post de $(date +%F)"
           git push

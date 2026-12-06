@@ -78,6 +78,11 @@ jobs:
           name: story
           path: saida/
           retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: uso
+          path: dados/uso-api.jsonl
+          retention-days: 7
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name == 'schedule' || inputs.modo == 'publicar'
         with:
@@ -112,6 +117,10 @@ jobs:
           path: saida/
       - name: Pegar o histórico mais recente
         run: git pull -q --rebase origin "${GITHUB_REF_NAME}"
+      - uses: actions/download-artifact@v4
+        with:
+          name: uso
+          path: dados/
       - name: Publicar o story
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -123,6 +132,6 @@ jobs:
         run: |
           git config user.name "agente-instagram"
           git config user.email "agente-instagram@users.noreply.github.com"
-          git add dados/historico.json
+          git add dados/historico.json dados/uso-api.jsonl
           git diff --cached --quiet || git commit -m "Histórico: story de $(date +%F)"
           git push

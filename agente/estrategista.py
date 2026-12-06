@@ -7,7 +7,7 @@ import json
 import os
 from datetime import date, timedelta
 
-from .config import DADOS, HISTORICO, agora, gravar_json, ler_json
+from .config import DADOS, HISTORICO, MODELO, agora, gravar_json, ler_json
 from .ia import contexto_marca, perguntar
 from .marca import LINHAS
 from .planejar import catalogo_midia, resumo_historico
@@ -91,7 +91,7 @@ def planejar_semana(inicio=None):
 
 === HISTÓRICO (últimos 45 dias, com métricas) ===
 {hist_txt}"""
-    pauta = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="high")
+    pauta = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="high", modelo=MODELO, quem="estrategista")
     pauta["criada_em"] = agora().isoformat()
     gravar_json(PAUTA, pauta)
     return pauta

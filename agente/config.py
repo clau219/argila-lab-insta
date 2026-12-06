@@ -17,7 +17,8 @@ FONTES = RAIZ / "agente" / "fontes"
 HISTORICO = DADOS / "historico.json"
 ESTRATEGIA = RAIZ / "estrategia.md"
 
-MODELO = os.environ.get("CLAUDE_MODELO", "claude-opus-5-5")
+MODELO = os.environ.get("CLAUDE_MODELO", "claude-opus-5-5")                  # semanal: estrategista e analista
+MODELO_DIARIO = os.environ.get("CLAUDE_MODELO_DIARIO", "claude-sonnet-5-5")  # todo o resto (todo dia)
 IG_API = "https://graph.facebook.com/" + os.environ.get("IG_API_VERSION", "v27.0")
 
 BRT = timezone(timedelta(hours=-3))
