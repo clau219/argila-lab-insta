@@ -42,5 +42,17 @@
    "curtidas": 0,
    "comentarios": 0
   }
+ },
+ {
+  "data": "2026-12-06T19:27:04.021347-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-cuidado",
+  "gancho": "Ferramenta de PLA deforma acima de *55 °C*: seque à sombra, longe do sol.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "17941330260126619",
+  "slot": "2026-12-06 15:30"
  }
 ]
