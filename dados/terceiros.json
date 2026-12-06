@@ -1,0 +1,4 @@
+{
+ "_como_preencher": "Uma entrada por arquivo em midia/terceiros/ (ex.: foto de uma peça de cliente feita com a nossa ferramenta). Só entra na agência com 'autor' e 'autorizado_em' preenchidos. Guarde o print da autorização em pesquisa/autorizacoes/. Exemplo: {\"arquivo\": \"cliente-placa-renda.jpg\", \"autor\": \"@perfil_do_ateliê\", \"descricao\": \"prato queimado com a textura Renda nordestina\", \"autorizado_em\": \"2027-01-10\", \"como\": \"direct\", \"prova\": \"pesquisa/autorizacoes/perfil.png\"}",
+ "midias": []
+}

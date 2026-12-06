@@ -1,0 +1,27 @@
+{
+ "atualizado_em": "2026-12-05",
+ "_como_preencher": "A argila lab não tem estoque: tudo é sob encomenda (48 h). Aqui ficam só as datas que mudam: lançamentos, feiras e coleções sazonais em destaque. Preços: dados/catalogo_precos.json. Atualize a data acima quando mexer; depois de 30 dias sem atualizar, a equipe deixa de falar de lançamentos e feiras (catálogo, prazo e entrega continuam valendo).",
+ "colecoes_em_destaque": [
+  {
+   "nome": "Coleção de Natal 2026",
+   "de": "2026-12-02",
+   "ate": "2026-12-25",
+   "o_que_e": "27 ferramentas natalinas (moldes de bola para gesso/barbotina, cortadores + carimbos, rolos de textura e kits de carimbos) no catálogo de Natal, edição 02/12/2026.",
+   "observacao": "Natal aqui é a data comemorativa; a cidade é sempre 'Natal (RN)'."
+  }
+ ],
+ "lancamentos": [],
+ "_exemplo_lancamentos": {
+  "produto": "nome",
+  "data": "2027-01-15",
+  "o_que_e": "uma frase"
+ },
+ "feiras_e_datas": [],
+ "_exemplo_feiras_e_datas": {
+  "nome": "Feira X",
+  "inicio": "2027-03-01",
+  "fim": "2027-03-03",
+  "onde": "cidade, local"
+ },
+ "observacao": ""
+}

@@ -1,0 +1,124 @@
+{
+ "_como_usar": "Fatos da marca que a agência pode afirmar. O que não está aqui (ou está null) a equipe NÃO afirma. Campos null = pendência: preencha você (ver PENDENCIAS.md). Cada fato tem a fonte de onde foi tirado.",
+ "marca": {
+  "nome": "argila lab",
+  "escrita": "Sempre em minúsculas no texto: argila lab (nunca ARGILA LAB no corpo do texto).",
+  "o_que_e": "Ferramentas para cerâmica: rolos de textura, carimbos, cortadores, moldes, suportes e equipamentos para quem trabalha o barro à mão. Produção própria em impressão 3D (PLA), sob encomenda. A marca NÃO dá aulas e NÃO vende peças de cerâmica prontas.",
+  "assinatura_do_cartao": "de ateliê para ateliê",
+  "agradecimento_do_cartao": "obrigado por criar com a gente.",
+  "atributos": [
+   "técnica: medida, repetível, confiável; ferramenta, não enfeite",
+   "quente: para as mãos de quem trabalha o barro",
+   "direta: sem ornamento, sem promessa vaga"
+  ],
+  "voz": "Falar como quem conhece o ofício, não como quem vende. Número concreto no lugar de adjetivo: 'raio de 40 mm' vale mais que 'acabamento perfeito'.",
+  "cidade": "Pipa / Tibau do Sul (RN)",
+  "fontes": "manual de identidade (argila_lab_identidade_visual.md); cartões da embalagem (EMBALAGEM/fonte/gerar_adesivo_cartao.py)"
+ },
+ "contato": {
+  "instagram": "argila_lab",
+  "canal_de_encomenda_confirmado": "WhatsApp (84) 99201-8148 ou direct do @argila_lab. Como encomendar (catálogo de Natal): escolha as referências pelo código AL- e envie a lista pelo WhatsApp ou Direct; a marca confirma o prazo.",
+  "whatsapp": "5584992018148",
+  "whatsapp_exibicao": "(84) 99201-8148",
+  "site_ou_catalogo_online": null,
+  "link_na_bio": null,
+  "endereco_retirada": null,
+  "atende_presencialmente": null,
+  "_whatsapp_fonte": "informado pelo dono em 05/12/2026 (+55 84 9201-8148) e confirmado com o 9 extra: (84) 99201-8148",
+  "instagram_url": "https://www.instagram.com/argila_lab/"
+ },
+ "cta": {
+  "cartela": "Encomendas pelo WhatsApp",
+  "story": "WhatsApp (84) 99201-8148",
+  "_obs": "'link na bio' só depois de confirmar que a bio tem link (contato.link_na_bio)."
+ },
+ "linhas_de_produto": [
+  {
+   "linha": "rolo",
+   "nome": "Rolos de textura",
+   "o_que_e": "Rolo que imprime uma textura contínua na placa de argila. Usado com um guia (cabo com dois pinos) ou, na versão de mão, sem guia.",
+   "modelos_com_imagem": [
+    "Polvo",
+    "Renda nordestina",
+    "Rolo de mão Renda nordestina"
+   ],
+   "medidas_padrao": "Rolo padrão: 100 mm de comprimento, cilindro de Ø 25,8 mm com relevo de cerca de 1,5 mm (Ø 28,8 mm total) e furo de Ø 15,8 mm para o eixo do guia. A estampa dá uma volta a cada 90,5 mm e emenda sem costura. Rolo de mão Renda nordestina: Ø 86,4 mm externo, 100 mm de comprimento, gravação de 1,5 mm.",
+   "fonte": "ACESSORIOS/ROLO_POLVO, ROLO_RENDA_NORDESTINA, ROLO_MAO_RENDA_NORDESTINA, GUIA_ROLO_v2"
+  },
+  {
+   "linha": "carimbo",
+   "nome": "Carimbos",
+   "o_que_e": "Carimbos para marcar a argila: logos e assinaturas de ateliê (sob encomenda) e desenhos.",
+   "medidas_padrao": "Placa de 3 mm com relevo de 4 mm; paredes com saída de 5°, topo arredondado R 0,2 (não arranca a argila) e filete R 0,8 na base (a argila não gruda nos cantos). Relevo espelhado para a marca sair legível. Encaixe trapezoidal para um cabo padrão de 19,5 mm de altura, que só entra num sentido; uma seta no cabo aponta para o topo do desenho. Furos de respiro de Ø 1 mm evitam o efeito ventosa.",
+   "personalizado": "Sim, a marca faz carimbos com o logo ou a assinatura do ateliê do cliente. Não está no catálogo: preço sob consulta e prazo a combinar pelo WhatsApp.",
+   "fonte": "CARIMBOS/PADRAO CARIMBO + CABO.md"
+  },
+  {
+   "linha": "cortador",
+   "nome": "Cortadores",
+   "o_que_e": "Cortadores para placas de argila (ex.: círculo, molde de bolacha 240 x 120 mm com a marca argila lab).",
+   "medidas_padrao": "Padrão dos kits: 16 mm de altura, parede de 1,8 mm e lâmina de 0,9 mm.",
+   "fonte": "CORTADORES/, memória do padrão de kits"
+  },
+  {
+   "linha": "molde",
+   "nome": "Moldes",
+   "o_que_e": "Moldes de apoio para modelagem (ex.: kit de moldes de alças com 5 perfis: arco, domo, redondo, retangular e triângulo).",
+   "fonte": "MOLDES/kit_moldes_alcas"
+  },
+  {
+   "linha": "extrusora",
+   "nome": "Discos de extrusora",
+   "o_que_e": "Discos com perfis variados (formas geométricas e vazadas) para extrusora de argila.",
+   "fonte": "ACESSORIOS/DISCOS_EXTRUSORA"
+  }
+ ],
+ "embalagem": {
+  "o_que_vai": "Sacola kraft com o adesivo terracota da marca, saquinho de algodão para guardar a ferramenta, cartão com QR para o Instagram e cartão de agradecimento com as dicas de cuidado no verso.",
+  "fonte": "EMBALAGEM/Kit de Entrega Argila Lab - resumo.md (decisão de 05/12/2026: começar só com a versão sacola)"
+ },
+ "cuidados_com_a_ferramenta": [
+  [
+   "lave logo após o uso",
+   "água morna e escova macia; sem lava-louças"
+  ],
+  [
+   "seque à sombra",
+   "PLA deforma acima de ~55 °C: evite sol forte e carro"
+  ],
+  [
+   "argila grudando?",
+   "polvilhe amido de milho ou trabalhe a argila mais firme"
+  ],
+  [
+   "guarde no saquinho",
+   "protege o relevo de batidas e poeira"
+  ]
+ ],
+ "o_que_a_marca_nao_faz": [
+  "Não tem forno: não queima peças. Antes e depois da queima só com fotos de clientes que autorizaram (dados/terceiros.json).",
+  "Não dá aulas nem workshops.",
+  "Não vende peças de cerâmica prontas.",
+  "Não tem estoque / pronta-entrega."
+ ],
+ "precos": {
+  "onde": "dados/catalogo_precos.json (150 itens, com a fonte de cada um)",
+  "faixa_catalogo_geral": "de R$ 19,90 a R$ 299,00 (catálogo geral)",
+  "regra": "Preço só exatamente como está no catálogo; 'sob consulta' não tem preço. Rolos, carimbos e moldes que não estão no catálogo (ex.: Polvo, Renda nordestina, carimbo com logo do ateliê) não têm preço publicado: 'chama no WhatsApp'."
+ },
+ "prazo_de_producao": "48 horas. Tudo é produzido sob encomenda (não há estoque).",
+ "frete_e_envio": {
+  "natal_rn": "Entregas em Natal (RN) com rota 1 vez por semana.",
+  "urgencia": "Pedidos com urgência: entrega a combinar.",
+  "brasil": "Enviamos para todo o Brasil, com código de rastreio (confirmado pelo dono em 05/12/2026). Valor do frete não é divulgado.",
+  "_obs": "Valor de frete e dia da rota: não informados (não cite).",
+  "dia_da_rota_natal_rn": "ainda não definido: não citar dia da semana"
+ },
+ "formas_de_pagamento": [
+  "Pix",
+  "cartão"
+ ],
+ "aulas_e_workshops": false,
+ "_pendente": "contato.site_ou_catalogo_online, contato.link_na_bio, endereço de retirada, valor do frete; dia da rota para Natal (RN) ainda não definido.",
+ "estoque": "Não há estoque nem pronta-entrega: tudo sob encomenda, prazo de produção de 48 horas."
+}

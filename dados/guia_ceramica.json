@@ -1,0 +1,27 @@
+{
+ "_como_usar": "Guia de cerâmica para a agência (substitui o guia da região). Só fatos gerais e estáveis do ofício, escritos para quem está começando. Nada de preço, marca de terceiros ou promessa de resultado. REVISE antes de ligar a agência: o que estiver aqui vira 'fato' para a equipe. Itens com \"conferir\": true foram escritos pela IA a partir de conhecimento geral e ainda não foram conferidos por você.",
+ "glossario": [
+  ["Ponto de couro", "Argila parcialmente seca, firme mas ainda úmida: é o ponto bom para carimbar com detalhe, colar alças e cortar sem deformar.", true],
+  ["Barbotina", "Argila diluída em água até virar uma pasta; serve de 'cola' entre partes da peça (com riscos nas duas superfícies).", true],
+  ["Placa", "Argila aberta com rolo em espessura uniforme; base para cortadores, rolos de textura e construção com placas.", true],
+  ["Biscoito (ou biscoito/1ª queima)", "Primeira queima da peça, sem esmalte. Depois dela a peça fica porosa e pronta para esmaltar.", true],
+  ["Esmalte", "Camada vítrea aplicada depois do biscoito; funde na segunda queima.", true],
+  ["Extrusora", "Ferramenta que empurra a argila por um disco vazado e produz cordões com o perfil do disco (para alças, bordas e detalhes).", true],
+  ["Retração", "A argila encolhe ao secar e ao queimar; uma textura ou carimbo também diminui um pouco junto com a peça.", true]
+ ],
+ "tecnicas_com_ferramentas": [
+  ["Rolo de textura", "Passe o rolo sobre a placa com pressão uniforme, num só sentido, sem voltar. Com o guia, a profundidade fica igual em toda a placa.", true],
+  ["Carimbo", "Carimbe com a argila firme (perto do ponto de couro) e pressão reta; tire o carimbo na vertical para o relevo sair limpo.", true],
+  ["Argila grudando", "Polvilhe amido de milho na ferramenta ou trabalhe a argila mais firme.", false],
+  ["Cortador", "Apoie a placa numa superfície lisa, pressione reto e solte a peça com cuidado antes de levantar.", true]
+ ],
+ "impressao_3d_e_pla": [
+  ["Feito em impressão 3D", "As ferramentas são impressas em PLA, camada por camada, a partir de um desenho digital. Por isso dá para fazer carimbos com o logo de cada ateliê.", false],
+  ["Calor", "PLA deforma acima de cerca de 55 °C: não deixe a ferramenta no sol forte nem dentro do carro.", false],
+  ["Lavagem", "Água morna e escova macia logo após o uso; não vai na lava-louças.", false]
+ ],
+ "curiosidades": [
+  ["Corte do vaso", "O símbolo da argila lab é um vaso em corte, como no desenho técnico de um oleiro: a peça vista por dentro.", false],
+  ["Estampa sem emenda", "No rolo padrão, a estampa dá uma volta completa a cada 90,5 mm e foi desenhada para emendar sem costura.", false]
+ ]
+}

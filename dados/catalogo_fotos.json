@@ -1,0 +1,929 @@
+[
+ {
+  "arquivo": "rolo-polvo-textura-argila.jpg",
+  "linha": "rolo",
+  "descricao": "Placa de argila crua com a textura do rolo Polvo: polvo com tentáculos e algas em relevo, vista de cima (render 3D)"
+ },
+ {
+  "arquivo": "rolo-polvo-montado.jpg",
+  "linha": "rolo",
+  "descricao": "Rolo de textura Polvo montado no guia branco, fundo preto (render 3D)"
+ },
+ {
+  "arquivo": "rolo-polvo-cilindro.jpg",
+  "linha": "rolo",
+  "descricao": "Rolo Polvo sozinho, cilindro creme com o polvo gravado, em pé, fundo preto (render 3D)"
+ },
+ {
+  "arquivo": "rolo-renda-textura-argila.jpg",
+  "linha": "rolo",
+  "descricao": "Placa de argila crua com a textura do rolo Renda nordestina: flores e rendas em relevo (render 3D)"
+ },
+ {
+  "arquivo": "rolo-renda-detalhe-peca.jpg",
+  "linha": "rolo",
+  "descricao": "Detalhe de um copo branco com a textura Renda nordestina: flor grande e rendas (render 3D, peça ilustrativa)"
+ },
+ {
+  "arquivo": "rolo-renda-pecas.jpg",
+  "linha": "rolo",
+  "descricao": "Rolo Renda nordestina terracota ao lado de uma bandeja e de um copo com a textura (render 3D, peças ilustrativas)"
+ },
+ {
+  "arquivo": "rolo-renda-uso.jpg",
+  "linha": "rolo",
+  "descricao": "Rolo Renda nordestina no guia grafite passando sobre a placa de argila e deixando a textura (render 3D)"
+ },
+ {
+  "arquivo": "rolo-mao-renda.jpg",
+  "linha": "rolo",
+  "descricao": "Rolo de mão Renda nordestina, cilindro largo terracota, sem guia (render 3D)"
+ },
+ {
+  "arquivo": "rolo-guia-montado.jpg",
+  "linha": "rolo",
+  "descricao": "Guia grafite com o rolo terracota encaixado, visto de lado sobre fundo claro (render 3D)"
+ },
+ {
+  "arquivo": "extrusora-discos.jpg",
+  "linha": "extrusora",
+  "descricao": "12 discos de extrusora com perfis diferentes (triângulo, gota, meia-lua, flor, hexágono, anel), fundo preto (render 3D)"
+ },
+ {
+  "arquivo": "carimbo-marca-argila-lab.jpg",
+  "linha": "carimbo",
+  "descricao": "Carimbo cinza com o vaso da argila lab e o nome em relevo espelhado, visto de cima em ângulo (render 3D)"
+ },
+ {
+  "arquivo": "cortador-bolacha-geral.jpg",
+  "linha": "cortador",
+  "descricao": "Cortador oval de bolacha 240 x 120 mm, terracota claro, com barra central e a placa da marca argila lab (render 3D)"
+ },
+ {
+  "arquivo": "cortador-circulo.jpg",
+  "linha": "cortador",
+  "descricao": "Cortador redondo marrom, anel visto em perspectiva sobre fundo grafite (render 3D)"
+ },
+ {
+  "arquivo": "molde-alcas-kit.jpg",
+  "linha": "molde",
+  "descricao": "Kit de moldes de alças brancos com perfis diferentes sobre uma base (render 3D)"
+ },
+ {
+  "arquivo": "embalagem-kit-sacola.jpg",
+  "linha": "embalagem",
+  "descricao": "Kit de entrega: sacola kraft com adesivo terracota, saquinho de algodão, cartão QR e cartão de agradecimento, vista de cima (mockup 3D)"
+ },
+ {
+  "arquivo": "embalagem-kit-caixa.jpg",
+  "linha": "embalagem",
+  "descricao": "Kit de entrega na caixa branca com papel kraft, rolo Polvo e cartões, vista de cima (mockup 3D; a versão caixa é fase 2)"
+ },
+ {
+  "arquivo": "molde-bola-lisa.jpg",
+  "linha": "molde",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Molde para Gesso / Barbotina — Bola Lisa, R$ 79,90. Medidas: 11,6 × 5,9 × 6,4 cm (3 partes + travas). Molde rígido em 3 tacéis com alinhadores cônicos e travas em L para vazar formas de gesso destinadas à fundição com barbotina.",
+  "produto": "Molde para Gesso / Barbotina — Bola Lisa",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 2"
+ },
+ {
+  "arquivo": "molde-bola-torcida.jpg",
+  "linha": "molde",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Molde para Gesso / Barbotina — Bola Torcida, R$ 79,90. Medidas: 11,2 × 9,5 × 4,0 cm (3 partes + travas). Molde em 3 partes desmontáveis com encaixes guias e travas laterais para produzir gesso com relevo helicoidal.",
+  "produto": "Molde para Gesso / Barbotina — Bola Torcida",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 2"
+ },
+ {
+  "arquivo": "molde-bola-facetada.jpg",
+  "linha": "molde",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Molde para Gesso / Barbotina — Bola Facetada, R$ 79,90. Medidas: 11,2 × 9,5 × 4,2 cm (3 partes + travas). Molde rígido em 3 partes com chavetas de alinhamento para moldagem em gesso de esfera natalina facetada contemporânea.",
+  "produto": "Molde para Gesso / Barbotina — Bola Facetada",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 2"
+ },
+ {
+  "arquivo": "cortador-vila-de-natal.jpg",
+  "linha": "cortador",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Kit 13 Cortadores + Carimbos — Vila de Natal, R$ 89,90. Medidas: 13 peças + carimbos. Conjunto completo com 13 cortadores de silhueta natalina, carimbos internos e pino universal (fio 0,30 mm · aba 5 mm).",
+  "produto": "Kit 13 Cortadores + Carimbos — Vila de Natal",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 3"
+ },
+ {
+  "arquivo": "cortador-classicos-de-natal.jpg",
+  "linha": "cortador",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Kit 8 Cortadores + Carimbos — Clássicos de Natal, R$ 69,90. Medidas: 8 peças + carimbos. Jogo com 8 cortadores coordenados e carimbos embutidos com fio de corte de 0,30 mm e parede rígida de 1,0 mm.",
+  "produto": "Kit 8 Cortadores + Carimbos — Clássicos de Natal",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 3"
+ },
+ {
+  "arquivo": "cortador-arvores-e-gnomos.jpg",
+  "linha": "cortador",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Kit 3 Gabaritos Cone P/M/G — Árvores e Gnomos, R$ 59,90. Medidas: 3 gabaritos (13 / 16,5 / 25 cm). Três cortadores curvos em arco exato (Short, Medium e Tall) com parede estrutural de 2,0 mm para montar cones fechados em placa.",
+  "produto": "Kit 3 Gabaritos Cone P/M/G — Árvores e Gnomos",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 3"
+ },
+ {
+  "arquivo": "cortador-flocos-ornamentais.jpg",
+  "linha": "cortador",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Kit 3 Cortadores + Carimbos — Flocos Ornamentais, R$ 39,90. Medidas: 3 peças + carimbos. Trio de flocos rendados de alta definição com cortadores de fio 0,30 mm e carimbos de relevo interno simétrico.",
+  "produto": "Kit 3 Cortadores + Carimbos — Flocos Ornamentais",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 3"
+ },
+ {
+  "arquivo": "cortador-arvore-de-natal-classica.jpg",
+  "linha": "cortador",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Cortador e Carimbo — Árvore de Natal Clássica, R$ 29,90. Medidas: 1 peça + carimbo. Cortador clássico em formato de pinheiro natalino em camadas acompanhado de carimbo interno coordenado.",
+  "produto": "Cortador e Carimbo — Árvore de Natal Clássica",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 3"
+ },
+ {
+  "arquivo": "cortador-silhuetas-flocos-de-neve.jpg",
+  "linha": "cortador",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Kit 6 Cortadores — Silhuetas Flocos de Neve, R$ 44,90. Medidas: 6 cortadores. Conjunto com 6 silhuetas recortadas de flocos de neve em parede fina de 1,0 mm com aba de apoio de 5 mm.",
+  "produto": "Kit 6 Cortadores — Silhuetas Flocos de Neve",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 3"
+ },
+ {
+  "arquivo": "cortador-natalino.jpg",
+  "linha": "cortador",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Kit 8 Cortadores + Carimbos — Natalino, R$ 64,90. Medidas: 8 peças + carimbos. Seleção com 8 modelos natalinos de corte limpo e carimbos internos detalhados para produções sazonais em série.",
+  "produto": "Kit 8 Cortadores + Carimbos — Natalino",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 4"
+ },
+ {
+  "arquivo": "rolo-natal-classico-ii.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Natal Clássico II, R$ 59,90. Medidas: 10,3 × 2,8 cm. Rolo cilíndrico em relevo contínuo com pinheiros, sinos, embrulhos e flocos festivos para placas de argila. Ideal para canecas, travessas e enfeites natalinos.",
+  "produto": "Rolo de Textura Cerâmica — Natal Clássico II",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 4"
+ },
+ {
+  "arquivo": "rolo-ponto-trico-continuo.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Ponto Tricô Contínuo, R$ 59,90. Medidas: 8,0 × 2,8 cm. Rolo com trama profunda de ponto tricô entrelaçado em escala fina, criando efeito acolchoado contínuo na argila úmida.",
+  "produto": "Rolo de Textura Cerâmica — Ponto Tricô Contínuo",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 4"
+ },
+ {
+  "arquivo": "rolo-azevinho-e-bagas.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Azevinho e Bagas, R$ 59,90. Medidas: 12,0 × 3,8 cm. Rolo botânico com folhas de azevinho recortadas e bagas em alto-relevo limpo para estampar placas amplas de cerâmica.",
+  "produto": "Rolo de Textura Cerâmica — Azevinho e Bagas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 4"
+ },
+ {
+  "arquivo": "rolo-floresta-de-pinheiros.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Floresta de Pinheiros, R$ 59,90. Medidas: 10,3 × 2,8 cm. Rolo estampador com padrão delicado de árvores de Natal minimalistas distribuídas em ritmo harmônico sobre a placa.",
+  "produto": "Rolo de Textura Cerâmica — Floresta de Pinheiros",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 4"
+ },
+ {
+  "arquivo": "rolo-flocos-de-neve.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Flocos de Neve, R$ 59,90. Medidas: 10,3 × 2,8 cm. Rolo cilíndrico com diferentes geometrias de flocos de neve e poás gravados para acabamento natalino uniforme.",
+  "produto": "Rolo de Textura Cerâmica — Flocos de Neve",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 5"
+ },
+ {
+  "arquivo": "rolo-pinhas-de-inverno.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Pinhas de Inverno, R$ 59,90. Medidas: 18,0 × 3,8 cm. Rolo longo de 18 cm com estampa detalhada de pinhas e galhos de pinheiro para placas grandes sem emendas.",
+  "produto": "Rolo de Textura Cerâmica — Pinhas de Inverno",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 5"
+ },
+ {
+  "arquivo": "rolo-sueter-nordico.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Suéter Nórdico, R$ 59,90. Medidas: 10,3 × 2,8 cm. Rolo com faixas geométricas estilo tricô nórdico e estrelas de oito pontas para bordas contínuas na argila.",
+  "produto": "Rolo de Textura Cerâmica — Suéter Nórdico",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 5"
+ },
+ {
+  "arquivo": "rolo-natal-classico-iii.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Natal Clássico III, R$ 59,90. Medidas: 10,3 × 2,8 cm. Rolo ilustrado com anjos, renas, bengalas, sinos, bonecos e presentes em baixo-relevo nítido para composições festivas.",
+  "produto": "Rolo de Textura Cerâmica — Natal Clássico III",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 5"
+ },
+ {
+  "arquivo": "rolo-treno-e-renas.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Trenó e Renas, R$ 59,90. Medidas: 12,0 × 5,7 cm. Rolo amplo de 5,7 cm de diâmetro que estampa cena contínua de trenó, renas, lua crescente e estrelas.",
+  "produto": "Rolo de Textura Cerâmica — Trenó e Renas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 5"
+ },
+ {
+  "arquivo": "rolo-boneco-de-neve.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Boneco de Neve, R$ 59,90. Medidas: 12,0 × 3,8 cm. Rolo estampador com cena invernal de boneco de neve com cachecol, cartola e pinheiros ao fundo em alto-relevo.",
+  "produto": "Rolo de Textura Cerâmica — Boneco de Neve",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 5"
+ },
+ {
+  "arquivo": "carimbo-casinhas-e-janelas.jpg",
+  "linha": "carimbo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Kit 25 Carimbos Modulares — Casinhas e Janelas, R$ 69,90. Medidas: 25 peças. Conjunto completo com 25 mini carimbos arquitetônicos de portas, janelas, telhados e texturas de tijolo para vilas cerâmicas.",
+  "produto": "Kit 25 Carimbos Modulares — Casinhas e Janelas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 6"
+ },
+ {
+  "arquivo": "carimbo-flocos-de-neve-2.jpg",
+  "linha": "carimbo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Kit 9 Carimbos com Cabo — Flocos de Neve, R$ 54,90. Medidas: 9 peças. Coleção com 9 carimbos cilíndricos anatômicos de diferentes flocos de neve, oferecendo pega firme e estampa limpa.",
+  "produto": "Kit 9 Carimbos com Cabo — Flocos de Neve",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 6"
+ },
+ {
+  "arquivo": "carimbo-classicos-7-cm.jpg",
+  "linha": "carimbo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Kit 10 Carimbos Redondos — Clássicos 7 cm, R$ 74,90. Medidas: 10 carimbos Ø 7,0 cm + 10 aros. Conjunto com 10 carimbos circulares natalinos de 7 cm acompanhados de 10 aros guia para recorte simétrico.",
+  "produto": "Kit 10 Carimbos Redondos — Clássicos 7 cm",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 6"
+ },
+ {
+  "arquivo": "carimbo-flocos.jpg",
+  "linha": "carimbo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Kit 12 Carimbos Intercambiáveis — Flocos, R$ 49,90. Medidas: 12 pontas Ø 2,6 cm + cabo. Sistema prático com 12 carimbos rosqueáveis de flocos de neve de 2,6 cm e cabo compartilhado para troca rápida.",
+  "produto": "Kit 12 Carimbos Intercambiáveis — Flocos",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 6"
+ },
+ {
+  "arquivo": "carimbo-icones-de-natal.jpg",
+  "linha": "carimbo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Kit 16 Carimbos Alto-Relevo — Ícones de Natal, R$ 69,90. Medidas: 16 peças. Conjunto com 16 carimbos figurativos natalinos em alto-relevo para composição livre de cenas e apliques.",
+  "produto": "Kit 16 Carimbos Alto-Relevo — Ícones de Natal",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 6"
+ },
+ {
+  "arquivo": "carimbo-natal-ii.jpg",
+  "linha": "carimbo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Cubo Carimbo 6 Faces + Rolinho — Natal II, R$ 59,90. Medidas: Cubo 4 cm e 6 cm + rolinho 3,5 cm. Ferramenta multifacetada com cubo de 6 estampas natalinas distintas acompanhado de rolinho coordenado de textura.",
+  "produto": "Cubo Carimbo 6 Faces + Rolinho — Natal II",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 6"
+ },
+ {
+  "arquivo": "pinca-pinca-de-esmaltacao-interna-para-bolas-de-natal.jpg",
+  "linha": "",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Pinça de Esmaltação Interna para Bolas de Natal, R$ 24,90. Medidas: 8,1 × 2,2 × 0,5 cm (par 2 peças). Pinça de encaixe interno leve e firme para segurar esferas e enfeites cerâmicos pelo bocal durante esmaltação por imersão ou pincel.",
+  "produto": "Pinça de Esmaltação Interna para Bolas de Natal",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo Natal.pdf, p. 7"
+ },
+ {
+  "arquivo": "rolo-azulejo-marroquino.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Azulejo Marroquino, R$ 59,90. Este rolo de textura apresenta um padrão intrincado inspirado nos clássicos azulejos marroquinos, ideal para adicionar um toque de elegância geométrica às suas",
+  "produto": "Rolo de Textura Cerâmica — Azulejo Marroquino",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 2"
+ },
+ {
+  "arquivo": "rolo-folhas-de-bordo-espalhadas.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Folhas de Bordo Espalhadas, R$ 59,90. Medidas: 17,5 x 6 cm. Este rolo de textura reproduz a beleza natural das folhas de bordo espalhadas, criando um padrão elegante e inspirado na natureza. Ideal para adicionar um toque",
+  "produto": "Rolo de Textura Cerâmica — Folhas de Bordo Espalhadas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 2"
+ },
+ {
+  "arquivo": "rolo-roseira-e-vinhas.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Roseira e Vinhas, R$ 59,90. Este rolo de textura apresenta um padrão contínuo de rosas em flor e vinhas delicadas, ideal para adicionar um toque romântico e natural às suas peças de argila",
+  "produto": "Rolo de Textura Cerâmica — Roseira e Vinhas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 2"
+ },
+ {
+  "arquivo": "rolo-raminhos-de-folhas.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Raminhos de Folhas, R$ 59,90. Este rolo de textura apresenta um padrão repetitivo de delicados raminhos de folhas, dispostos em um layout botânico equilibrado. Cria uma textura natural e ele",
+  "produto": "Rolo de Textura Cerâmica — Raminhos de Folhas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 2"
+ },
+ {
+  "arquivo": "rolo-vinhas-florescentes.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Vinhas Florescentes, R$ 59,90. Medidas: 17,5 x 6 cm. Este rolo apresenta um design contínuo de vinhas fluidas e elementos florais em plena floração. Sua composição orgânica cria uma textura botânica elegante, idea",
+  "produto": "Rolo de Textura Cerâmica — Vinhas Florescentes",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 3"
+ },
+ {
+  "arquivo": "rolo-xadrez-flores-e-coracoes.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Xadrez Flores e Corações, R$ 59,90. Este rolo apresenta um design quadriculado repetitivo, combinando elementos românticos inspirados em corações com detalhes florais em plena floração. Sua dispos",
+  "produto": "Rolo de Textura Cerâmica — Xadrez Flores e Corações",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 3"
+ },
+ {
+  "arquivo": "rolo-suporte-organizador-para-6-rolos-de-textura.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Suporte Organizador para 6 Rolos de Textura, R$ 40,00. Medidas: 17,5 x 6 cm. Mantenha sua coleção de rolos de textura organizada e pronta para uso. Este suporte foi projetado para acomodar até seis rolos em um espaço compacto e organizad",
+  "produto": "Suporte Organizador para 6 Rolos de Textura",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 3"
+ },
+ {
+  "arquivo": "rolo-sistema-de-cabos-ergonomicos-para-rolo-de-textura.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Sistema de Cabos Ergonômicos para Rolo de Textura, R$ 40,00. Medidas: 17,5 x 6 cm. Este sistema de cabos foi desenvolvido para oferecer controle preciso e aplicação uniforme de pressão ao utilizar rolos de textura em argila. Com design ergonôm",
+  "produto": "Sistema de Cabos Ergonômicos para Rolo de Textura",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 3"
+ },
+ {
+  "arquivo": "rolo-guia-para-rolos-de-textura-ceramica.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Guia para Rolos de Textura Cerâmica, R$ 40,00. Esta ferramenta simples e eficaz foi projetada para auxiliar na aplicação de rolos de textura, garantindo alinhamento e consistência. Facilita a criação de padr",
+  "produto": "Guia para Rolos de Textura Cerâmica",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 3"
+ },
+ {
+  "arquivo": "rolo-sarja-jeans.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Sarja Jeans, R$ 59,90. Este rolo de textura apresenta um padrão detalhado e repetitivo, inspirado na trama diagonal clássica do tecido jeans. Ele cria uma superfície com efeito têxtil",
+  "produto": "Rolo de Textura Cerâmica — Sarja Jeans",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 3"
+ },
+ {
+  "arquivo": "rolo-arabesco.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Arabesco, R$ 59,90. Este rolo de textura apresenta um design geométrico elegante e repetitivo, inspirado em padrões tradicionais de azulejos arabescos. Sua estrutura ornamental equ",
+  "produto": "Rolo de Textura Cerâmica — Arabesco",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 4"
+ },
+ {
+  "arquivo": "rolo-onda-organica.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Onda Orgânica, R$ 59,90. Este rolo de textura cria padrões suaves e naturais com ondas irregulares que fluem pela superfície da argila. Ideal para projetos modernos, abstratos e inspira",
+  "produto": "Rolo de Textura Cerâmica — Onda Orgânica",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 4"
+ },
+ {
+  "arquivo": "rolo-padrao-abobora.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Padrão Abóbora, R$ 59,90. Este rolo de textura apresenta um padrão contínuo de abóboras, ideal para criar superfícies com temática de outono e Halloween. Perfeito para aplicar em placas",
+  "produto": "Rolo de Textura Cerâmica — Padrão Abóbora",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 4"
+ },
+ {
+  "arquivo": "rolo-fitas-fluidas.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Fitas Fluídas, R$ 59,90. Este rolo cria texturas elegantes com curvas suaves que se entrelaçam, evocando movimento e profundidade. Ideal para projetos modernos, abstratos e decorativos",
+  "produto": "Rolo de Textura Cerâmica — Fitas Fluídas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 4"
+ },
+ {
+  "arquivo": "rolo-escrita-love-e-coracoes.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Escrita 'Love' e Corações, R$ 59,90. O padrão apresenta um design repetitivo que combina a escrita fluida 'Love' com corações decorativos. Cria uma textura romântica e lúdica, ideal para projetos t",
+  "produto": "Rolo de Textura Cerâmica — Escrita 'Love' e Corações",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 4"
+ },
+ {
+  "arquivo": "rolo-folhas-de-outono.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Folhas de Outono, R$ 59,90. Este rolo de textura apresenta um padrão detalhado e repetitivo inspirado em belas folhas de outono. Ideal para adicionar uma textura sazonal e acolhedora a peç",
+  "produto": "Rolo de Textura Cerâmica — Folhas de Outono",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 4"
+ },
+ {
+  "arquivo": "rolo-trama-de-la.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Trama de Lã, R$ 59,90. Este rolo de textura reproduz a trama suave e entrelaçada de um tecido de lã, criando uma superfície com efeito têxtil acolhedor. Ideal para adicionar um toque",
+  "produto": "Rolo de Textura Cerâmica — Trama de Lã",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 5"
+ },
+ {
+  "arquivo": "rolo-meandro-grego.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Meandro Grego, R$ 59,90. Rolo texturizador com padrão geométrico de meandro grego em disposição de ladrilhos, oferecendo ritmo linear e visual arquitetônico clássico. Indicado para grav",
+  "produto": "Rolo de Textura Cerâmica — Meandro Grego",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 5"
+ },
+ {
+  "arquivo": "rolo-petalas-entrelacadas.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Pétalas Entrelaçadas, R$ 59,90. Medidas: 17,5 x 6 cm. Este rolo de textura apresenta um padrão contínuo de pétalas elegantemente entrelaçadas. Sua disposição geométrica fluida cria uma textura floral refinada, idea",
+  "produto": "Rolo de Textura Cerâmica — Pétalas Entrelaçadas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 5"
+ },
+ {
+  "arquivo": "rolo-lacos-e-estrelas.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Laços e Estrelas, R$ 59,90. Medidas: 17,5 x 6 cm. Este rolo de textura apresenta um padrão repetitivo de laços e estrelas, ideal para adicionar um toque decorativo e charmoso a peças de cerâmica. Cria impressõe",
+  "produto": "Rolo de Textura Cerâmica — Laços e Estrelas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 5"
+ },
+ {
+  "arquivo": "rolo-xadrez-bufalo.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Xadrez Búfalo, R$ 59,90. Crie texturas clássicas e marcantes de xadrez em suas peças de cerâmica. Este padrão estilo xadrez búfalo confere um acabamento limpo, estruturado e distintivo",
+  "produto": "Rolo de Textura Cerâmica — Xadrez Búfalo",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 5"
+ },
+ {
+  "arquivo": "rolo-padrao-losangos-argyle.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Padrão Losangos Argyle, R$ 59,90. Medidas: 17,5 x 6 cm. Crie texturas elegantes com este rolo de padrão geométrico de losangos. O design de losangos repetidos confere às superfícies de argila um visual estruturado e",
+  "produto": "Rolo de Textura Cerâmica — Padrão Losangos Argyle",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 5"
+ },
+ {
+  "arquivo": "rolo-ondas-entrelacadas.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Ondas Entrelaçadas, R$ 59,90. Crie texturas fluidas e dinâmicas com este padrão de ondas entrelaçadas, que confere um movimento suave à superfície. Ideal para projetos modernos, abstratos e",
+  "produto": "Rolo de Textura Cerâmica — Ondas Entrelaçadas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 6"
+ },
+ {
+  "arquivo": "rolo-espiral-botanica.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Espiral Botânica, R$ 59,90. Este rolo de textura cria padrões botânicos fluidos, combinando folhas graciosas, videiras e formas orgânicas em espiral. Ideal para projetos de cerâmica com in",
+  "produto": "Rolo de Textura Cerâmica — Espiral Botânica",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 6"
+ },
+ {
+  "arquivo": "rolo-damasco-classico.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Damasco Clássico, R$ 59,90. Crie texturas elegantes e atemporais com o padrão Damasco Clássico. Este desenho ornamental repetitivo, inspirado em motivos tradicionais, confere um acabamento",
+  "produto": "Rolo de Textura Cerâmica — Damasco Clássico",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 6"
+ },
+ {
+  "arquivo": "rolo-renda-palaciana.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Renda Palaciana, R$ 59,90. Desenvolvido para transferir padrões ornamentais clássicos de renda com alta definição em placas de argila. Proporciona acabamento sofisticado e repetição homog",
+  "produto": "Rolo de Textura Cerâmica — Renda Palaciana",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 6"
+ },
+ {
+  "arquivo": "rolo-folha-trancada.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Folha Trançada, R$ 59,90. Medidas: 10 cm (altura) x 3 cm (diâmetro). Este rolo de textura cria um visual artesanal de tricô na argila. O padrão apresenta formas repetidas de folhas trançadas, resultando em uma textura suave e aco",
+  "produto": "Rolo de Textura Cerâmica — Folha Trançada",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 6"
+ },
+ {
+  "arquivo": "rolo-fluxo-ascendente.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Fluxo Ascendente, R$ 59,90. Crie uma textura moderna e fluida com o Rolo de Textura Fluxo Ascendente. Este padrão dinâmico confere movimento, profundidade e ritmo visual a suas peças de ar",
+  "produto": "Rolo de Textura Cerâmica — Fluxo Ascendente",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 6"
+ },
+ {
+  "arquivo": "rolo-tracos-diagonais.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Traços Diagonais, R$ 59,90. Rolo de textura com padrão geométrico de traços diagonais, desenvolvido para transferir dinamismo e ritmo visual a placas cerâmicas. Proporciona estampa contínu",
+  "produto": "Rolo de Textura Cerâmica — Traços Diagonais",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 7"
+ },
+ {
+  "arquivo": "rolo-padrao-celestial.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Padrão Celestial, R$ 59,90. Este rolo de textura apresenta um padrão repetitivo inspirado em estrelas, luas e formas celestiais decorativas. Cria uma superfície equilibrada com um toque má",
+  "produto": "Rolo de Textura Cerâmica — Padrão Celestial",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 7"
+ },
+ {
+  "arquivo": "rolo-mini-coracoes.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Mini Corações, R$ 59,90. Este rolo de textura apresenta um padrão contínuo de mini corações, ideal para adicionar um toque doce e charmoso a peças de cerâmica artesanal. Cria uma superf",
+  "produto": "Rolo de Textura Cerâmica — Mini Corações",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 7"
+ },
+ {
+  "arquivo": "rolo-circulos-concentricos.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Círculos Concêntricos, R$ 59,90. Este rolo de textura apresenta um padrão de círculos concêntricos repetidos, criando uma textura geométrica ousada e visualmente equilibrada. Ideal para adicion",
+  "produto": "Rolo de Textura Cerâmica — Círculos Concêntricos",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 7"
+ },
+ {
+  "arquivo": "rolo-blocos-fragmentados.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Blocos Fragmentados, R$ 59,90. Este rolo de textura apresenta um padrão geométrico de blocos fragmentados, conferindo uma superfície moderna e abstrata às suas peças. Ideal para criar um visu",
+  "produto": "Rolo de Textura Cerâmica — Blocos Fragmentados",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 7"
+ },
+ {
+  "arquivo": "rolo-eco-de-diamante.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Eco de Diamante, R$ 59,90. Crie uma textura geométrica limpa e moderna com o padrão Eco de Diamante. Este rolo apresenta um design repetitivo inspirado em diamantes, com um fluxo visual q",
+  "produto": "Rolo de Textura Cerâmica — Eco de Diamante",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 7"
+ },
+ {
+  "arquivo": "rolo-trevo-delicado.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Trevo Delicado, R$ 59,90. Este rolo de textura apresenta um padrão botânico suave inspirado em trevos, conferindo um toque delicado e elegante a projetos de cerâmica. Ideal para criar te",
+  "produto": "Rolo de Textura Cerâmica — Trevo Delicado",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 8"
+ },
+ {
+  "arquivo": "rolo-flor-estrela.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Flor Estrela, R$ 59,90. Este rolo de textura combina formas inspiradas em estrelas com detalhes florais suaves, criando uma superfície decorativa equilibrada com caráter geométrico e b",
+  "produto": "Rolo de Textura Cerâmica — Flor Estrela",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 8"
+ },
+ {
+  "arquivo": "rolo-folha-salpicada.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Folha Salpicada, R$ 59,90. Medidas: 17,5 x 6 cm. Este rolo de textura apresenta um padrão orgânico inspirado em folhas, com um fluxo natural que remete a respingos. Ideal para criar uma superfície botânica vib",
+  "produto": "Rolo de Textura Cerâmica — Folha Salpicada",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 8"
+ },
+ {
+  "arquivo": "rolo-trelica-de-medina.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Treliça de Medina, R$ 59,90. Este rolo de textura apresenta um padrão geométrico limpo inspirado em treliças, evocando uma estética arquitetônica elegante e atemporal. Ideal para criar supe",
+  "produto": "Rolo de Textura Cerâmica — Treliça de Medina",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 8"
+ },
+ {
+  "arquivo": "rolo-estrela-islamica.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Estrela Islâmica, R$ 59,90. Este rolo de textura apresenta um padrão de estrela islâmica, conferindo um visual geométrico atemporal a peças de argila. Ideal para criar relevos elegantes em",
+  "produto": "Rolo de Textura Cerâmica — Estrela Islâmica",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 8"
+ },
+ {
+  "arquivo": "rolo-matelasse-luxo.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Matelassê Luxo, R$ 59,90. Este rolo de textura cria um padrão matelassê elegante e refinado, ideal para conferir um efeito de superfície costurada a peças de argila. Perfeito para cerâmi",
+  "produto": "Rolo de Textura Cerâmica — Matelassê Luxo",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 8"
+ },
+ {
+  "arquivo": "rolo-prisma-geometrico.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Prisma Geométrico, R$ 59,90. Este rolo de textura apresenta um padrão geométrico inspirado em prismas, conferindo às peças de argila uma superfície nítida, estruturada e contemporânea. Idea",
+  "produto": "Rolo de Textura Cerâmica — Prisma Geométrico",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 9"
+ },
+ {
+  "arquivo": "rolo-onda-marcante.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Onda Marcante, R$ 59,90. Este rolo de textura cria um padrão de onda fluida e marcante, ideal para superfícies dinâmicas e modernas em argila. Seu design limpo e com movimento ousado é",
+  "produto": "Rolo de Textura Cerâmica — Onda Marcante",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 9"
+ },
+ {
+  "arquivo": "rolo-trevo-diamante.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Trevo Diamante, R$ 59,90. Este rolo de textura combina um padrão de grade de losangos com formas suaves inspiradas em trevos, oferecendo um visual geométrico e floral equilibrado. Ideal",
+  "produto": "Rolo de Textura Cerâmica — Trevo Diamante",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 9"
+ },
+ {
+  "arquivo": "rolo-cipo-ornamental.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Cipó Ornamental, R$ 59,90. Este rolo de textura apresenta um padrão ornamental inspirado em cipós, ideal para criar uma superfície botânica elegante com toque artesanal. É perfeito para a",
+  "produto": "Rolo de Textura Cerâmica — Cipó Ornamental",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 9"
+ },
+ {
+  "arquivo": "rolo-trama-de-cesta-continua.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Trama de Cesta Contínua, R$ 59,90. Este rolo de textura apresenta um padrão de trama de cesta projetado para repetição suave e contínua, ideal para placas de argila mais longas. Ele cria uma text",
+  "produto": "Rolo de Textura Cerâmica — Trama de Cesta Contínua",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 9"
+ },
+ {
+  "arquivo": "rolo-folha-de-samambaia.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Folha de Samambaia, R$ 59,90. Este rolo de textura apresenta um padrão limpo de folhas de samambaia, ideal para adicionar um toque botânico natural a projetos de cerâmica. Cria uma textura o",
+  "produto": "Rolo de Textura Cerâmica — Folha de Samambaia",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 9"
+ },
+ {
+  "arquivo": "rolo-mosaico-de-seixos.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Mosaico de Seixos, R$ 59,90. Este rolo de textura cria um padrão de seixos limpo, evocando a estética de um mosaico de pedras naturais. Ideal para adicionar um toque orgânico e decorativo a",
+  "produto": "Rolo de Textura Cerâmica — Mosaico de Seixos",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 10"
+ },
+ {
+  "arquivo": "rolo-flores-barrocas.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Flores Barrocas, R$ 59,90. Este rolo apresenta um rico padrão floral inspirado na decoração barroca clássica, ideal para adicionar um toque ornamental elegante às suas peças de argila. Cr",
+  "produto": "Rolo de Textura Cerâmica — Flores Barrocas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 10"
+ },
+ {
+  "arquivo": "rolo-botoes-de-rosa.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Botões de Rosa, R$ 59,90. Este rolo de textura cria um padrão floral elegante, inspirado em pétalas de rosa desabrochando. Sua repetição adiciona um toque decorativo suave a peças de arg",
+  "produto": "Rolo de Textura Cerâmica — Botões de Rosa",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 10"
+ },
+ {
+  "arquivo": "rolo-tracos-inclinados.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Traços Inclinados, R$ 59,90. Medidas: 17,5 x 6 cm. Este rolo de textura cria um padrão rítmico e moderno de traços inclinados, ideal para superfícies em argila. Seu design direcional simples é perfeito para proj",
+  "produto": "Rolo de Textura Cerâmica — Traços Inclinados",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 10"
+ },
+ {
+  "arquivo": "rolo-hibisco-flutuante.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Hibisco Flutuante, R$ 59,90. Medidas: 17,5 x 6 cm. Este rolo de textura cria um padrão floral suave, inspirado em pétalas de hibisco e movimento natural. Ideal para adicionar uma textura botânica elegante a plac",
+  "produto": "Rolo de Textura Cerâmica — Hibisco Flutuante",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 10"
+ },
+ {
+  "arquivo": "rolo-folha-de-flecha.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Folha de Flecha, R$ 59,90. Medidas: 17,5 x 6 cm. Este rolo de textura cria um padrão contínuo inspirado em folhas pontiagudas e formas que remetem a flechas. Seu design combina fluidez natural com direção geom",
+  "produto": "Rolo de Textura Cerâmica — Folha de Flecha",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 10"
+ },
+ {
+  "arquivo": "rolo-trelica-de-arcos.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Treliça de Arcos, R$ 59,90. Este rolo de textura cria um padrão geométrico limpo, formado por arcos curvos repetidos e interseções em estilo treliça. Seu design equilibrado é ideal para ad",
+  "produto": "Rolo de Textura Cerâmica — Treliça de Arcos",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 11"
+ },
+ {
+  "arquivo": "rolo-estampa-safari.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Estampa Safari, R$ 59,90. Medidas: 17,5 x 6 cm. Este rolo de textura cria um padrão orgânico e ousado inspirado em estampa safari, ideal para adicionar um toque selvagem a peças de cerâmica. Perfeito para det",
+  "produto": "Rolo de Textura Cerâmica — Estampa Safari",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 11"
+ },
+ {
+  "arquivo": "rolo-trevo-pontilhado.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Trevo Pontilhado, R$ 59,90. Medidas: 17,5 x 6 cm. Este rolo de textura apresenta um padrão de pontos inspirado em trevos, criando um efeito floral geométrico suave e limpo. Ideal para adicionar um toque lúdico",
+  "produto": "Rolo de Textura Cerâmica — Trevo Pontilhado",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 11"
+ },
+ {
+  "arquivo": "rolo-espinha-de-peixe.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Espinha de Peixe, R$ 59,90. O Rolo de Textura Cerâmica Espinha de Peixe cria um padrão clássico de trama, com linhas diagonais que conferem um movimento visual nítido e elegante. Ideal par",
+  "produto": "Rolo de Textura Cerâmica — Espinha de Peixe",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 11"
+ },
+ {
+  "arquivo": "rolo-chama-de-vinha.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Chama de Vinha, R$ 59,90. Este rolo de textura apresenta um padrão de vinha inspirado em chamas, com curvas orgânicas fluidas e um movimento ornamental marcante. Ideal para criar superfí",
+  "produto": "Rolo de Textura Cerâmica — Chama de Vinha",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 11"
+ },
+ {
+  "arquivo": "rolo-elo-hexagonal.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Elo Hexagonal, R$ 59,90. Este rolo de textura apresenta um padrão geométrico moderno de elos hexagonais, com formas limpas e conectadas em um design estruturado e repetitivo. Ideal para",
+  "produto": "Rolo de Textura Cerâmica — Elo Hexagonal",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 11"
+ },
+ {
+  "arquivo": "rolo-listras-fluidas.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Listras Fluídas, R$ 59,90. Este rolo de textura apresenta um padrão de listras fluídas com movimento orgânico e um ritmo limpo e repetitivo. Ideal para criar superfícies decorativas em pe",
+  "produto": "Rolo de Textura Cerâmica — Listras Fluídas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 12"
+ },
+ {
+  "arquivo": "rolo-arabesco-de-vinhas.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Arabesco de Vinhas, R$ 59,90. Este rolo de textura apresenta um elegante padrão de arabesco de vinhas, com curvas fluidas e detalhes ornamentais clássicos. Ideal para adicionar um toque deco",
+  "produto": "Rolo de Textura Cerâmica — Arabesco de Vinhas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 12"
+ },
+ {
+  "arquivo": "rolo-fluxo-zebra.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Fluxo Zebra, R$ 59,90. Este rolo de textura apresenta um padrão fluido inspirado em zebras, com movimento orgânico e linhas limpas. Ideal para criar relevos contínuos em peças de argi",
+  "produto": "Rolo de Textura Cerâmica — Fluxo Zebra",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 12"
+ },
+ {
+  "arquivo": "rolo-mosaico-catavento.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Mosaico Catavento, R$ 59,90. Medidas: 17,5 x 6 cm. Este rolo de textura apresenta um padrão geométrico de mosaico catavento, com um fluxo equilibrado e detalhes repetitivos. É ideal para criar superfícies decora",
+  "produto": "Rolo de Textura Cerâmica — Mosaico Catavento",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 12"
+ },
+ {
+  "arquivo": "rolo-celulas-liquidas.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Células Líquidas, R$ 59,90. Medidas: 17,5 x 6 cm. Este rolo de textura apresenta um padrão dinâmico inspirado em estruturas celulares orgânicas e formações líquidas fluidas. Ele cria uma textura moderna que sim",
+  "produto": "Rolo de Textura Cerâmica — Células Líquidas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 12"
+ },
+ {
+  "arquivo": "rolo-zigue-zague-grego.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Zigue-Zague Grego, R$ 59,90. Combina faixas geométricas de meandro grego com linhas em zigue-zague contínuo, criando um contraste rítmico clássico em placas de cerâmica.",
+  "produto": "Rolo de Textura Cerâmica — Zigue-Zague Grego",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 12"
+ },
+ {
+  "arquivo": "rolo-trelica-de-diamantes.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Treliça de Diamantes, R$ 59,90. Malha simétrica de losangos interligados por molduras chanfradas que valoriza o jogo de luz e sombra em placas de argila ou massa polimérica.",
+  "produto": "Rolo de Textura Cerâmica — Treliça de Diamantes",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 13"
+ },
+ {
+  "arquivo": "rolo-trama-chevron.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Trama Chevron, R$ 59,90. Este rolo apresenta um padrão de trama chevron ousado e contínuo, inspirado na geometria têxtil clássica. Ideal para criar relevos e baixo- relevos nítidos, com",
+  "produto": "Rolo de Textura Cerâmica — Trama Chevron",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 13"
+ },
+ {
+  "arquivo": "rolo-trihex-interligado.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Trihex Interligado, R$ 59,90. Este rolo de textura apresenta uma geometria hexagonal precisa e interligada, criando uma superfície moderna e marcante. Inspirado na repetição geométrica, o de",
+  "produto": "Rolo de Textura Cerâmica — Trihex Interligado",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 13"
+ },
+ {
+  "arquivo": "rolo-ondas-fluidas.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Ondas Fluídas, R$ 59,90. Este rolo apresenta um padrão de ondas suaves e contínuas, criando uma sensação natural de movimento e profundidade. Seu design sem emendas garante uma textura",
+  "produto": "Rolo de Textura Cerâmica — Ondas Fluídas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 13"
+ },
+ {
+  "arquivo": "rolo-entrelacado-continuo.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Entrelaçado Contínuo, R$ 59,90. Este rolo de textura apresenta um padrão geométrico contínuo de laços entrelaçados, inspirado em formas trançadas. Ele confere movimento, suavidade e profundida",
+  "produto": "Rolo de Textura Cerâmica — Entrelaçado Contínuo",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 13"
+ },
+ {
+  "arquivo": "rolo-labirinto-diamante.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Labirinto Diamante, R$ 59,90. Padrão intrincado que alterna losangos concêntricos e entrelaçamentos em labirinto, garantindo relevo profundo em trabalhos de cerâmica artesanal.",
+  "produto": "Rolo de Textura Cerâmica — Labirinto Diamante",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 13"
+ },
+ {
+  "arquivo": "rolo-chevron-pixelado.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Chevron Pixelado, R$ 59,90. Microtextura em degraus escalonados formando espinhas geométricas de estética pixelada, ideal para superfícies contemporâneas e táteis.",
+  "produto": "Rolo de Textura Cerâmica — Chevron Pixelado",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 14"
+ },
+ {
+  "arquivo": "rolo-cubos-listrados-3d.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Cubos Listrados 3D, R$ 59,90. Ilusão isométrica de cubos formados por feixes de listras paralelas em três direções, trazendo efeito tridimensional imediato à argila.",
+  "produto": "Rolo de Textura Cerâmica — Cubos Listrados 3D",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 14"
+ },
+ {
+  "arquivo": "rolo-estrela-de-belem.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Estrela de Belém, R$ 59,90. Este rolo de textura apresenta o padrão Estrela de Belém, inspirado na tradicional tapeçaria Tatreez palestina. Seu design geométrico e simétrico é ideal para c",
+  "produto": "Rolo de Textura Cerâmica — Estrela de Belém",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 14"
+ },
+ {
+  "arquivo": "rolo-grade-floral-geometrica.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Grade Floral Geométrica, R$ 59,90. Composição contínua de pétalas elípticas dispostas em treliça floral simétrica, unindo delicadeza orgânica e precisão geométrica.",
+  "produto": "Rolo de Textura Cerâmica — Grade Floral Geométrica",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 14"
+ },
+ {
+  "arquivo": "rolo-muro-de-tijolos.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Muro de Tijolos, R$ 59,90. Reproduz alvenaria rústica com tijolos irregulares e microfissuras naturais, conferindo realismo arquitetônico a miniaturas e peças autorais.",
+  "produto": "Rolo de Textura Cerâmica — Muro de Tijolos",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 14"
+ },
+ {
+  "arquivo": "rolo-mosaico-estrela-marroquina.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Mosaico Estrela Marroquina, R$ 59,90. Estrelas de quatro pontas entrelaçadas por arcos pontiagudos inspirados na azulejaria do norte da África, com relevo limpo e simétrico.",
+  "produto": "Rolo de Textura Cerâmica — Mosaico Estrela Marroquina",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 14"
+ },
+ {
+  "arquivo": "rolo-grade-waffle-aberta.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Grade Waffle Aberta, R$ 59,90. Malha quadriculada em diagonal com espaçamento aberto e filetes bem marcados, gerando textura clássica de colmeia estruturada.",
+  "produto": "Rolo de Textura Cerâmica — Grade Waffle Aberta",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 15"
+ },
+ {
+  "arquivo": "rolo-grade-waffle-fechada.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Grade Waffle Fechada, R$ 59,90. Trama quadriculada em malha diagonal fechada e compacta, perfeita para criar aderência sutil e acabamento técnico repetitivo na argila.",
+  "produto": "Rolo de Textura Cerâmica — Grade Waffle Fechada",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 15"
+ },
+ {
+  "arquivo": "rolo-flor-geometrica.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Flor Geométrica, R$ 59,90. Este rolo de textura apresenta um padrão floral geométrico moderno e contínuo, ideal para enriquecer superfícies de argila. Seu design forma uma grade de flores",
+  "produto": "Rolo de Textura Cerâmica — Flor Geométrica",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 15"
+ },
+ {
+  "arquivo": "rolo-flor-moderna.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Flor Moderna, R$ 59,90. Grid ortogonal de pétalas ovais alternadas que forma motivos florais minimalistas com ritmo limpo e estética contemporânea.",
+  "produto": "Rolo de Textura Cerâmica — Flor Moderna",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 15"
+ },
+ {
+  "arquivo": "rolo-xadrez-pied-de-poule.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Xadrez Pied-de-Poule, R$ 59,90. Medidas: 10 cm (altura) x 3 cm (diâmetro). Este rolo de textura apresenta o clássico padrão Xadrez Pied-de-Poule, ideal para adicionar um toque de elegância atemporal às suas peças. Cria impressões nítid",
+  "produto": "Rolo de Textura Cerâmica — Xadrez Pied-de-Poule",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 15"
+ },
+ {
+  "arquivo": "rolo-monograma-g-classico.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Monograma G Clássico, R$ 59,90. Medalhões circulares conectados por faixas diagonais em estilo clássico de alta costura, imprimindo sofisticação simétrica à cerâmica.",
+  "produto": "Rolo de Textura Cerâmica — Monograma G Clássico",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 15"
+ },
+ {
+  "arquivo": "rolo-pixel-asteca.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Pixel Asteca, R$ 59,90. Losangos escalonados de inspiração pré-colombiana que compõem uma textura étnica geométrica vigorosa em placas de barro ou grés.",
+  "produto": "Rolo de Textura Cerâmica — Pixel Asteca",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 16"
+ },
+ {
+  "arquivo": "rolo-trelica-de-petalas.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Treliça de Pétalas, R$ 59,90. Rosetas estilizadas dentro de molduras lobadas que se encaixam em rede contínua, unindo delicadeza floral e ritmo ornamental.",
+  "produto": "Rolo de Textura Cerâmica — Treliça de Pétalas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 16"
+ },
+ {
+  "arquivo": "rolo-leopardo-luxo.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Leopardo Luxo, R$ 59,90. Medidas: 17,5 x 6 cm. Este rolo de textura reproduz o padrão clássico de leopardo, conferindo um toque selvagem e sofisticado às suas peças de cerâmica. Ideal para criar superfícies",
+  "produto": "Rolo de Textura Cerâmica — Leopardo Luxo",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 16"
+ },
+ {
+  "arquivo": "rolo-padrao-heranca-levantine.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Padrão Herança Levantine, R$ 59,90. Este rolo de textura apresenta um padrão geométrico contínuo, inspirado na arte tradicional do bordado do Levante. Ideal para adicionar um toque de herança cult",
+  "produto": "Rolo de Textura Cerâmica — Padrão Herança Levantine",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 16"
+ },
+ {
+  "arquivo": "rolo-azulejos-andaluzes.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Azulejos Andaluzes, R$ 59,90. Florões de oito pétalas emoldurados por arcos tradicionais inspirados na azulejaria histórica da Andaluzia.",
+  "produto": "Rolo de Textura Cerâmica — Azulejos Andaluzes",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 16"
+ },
+ {
+  "arquivo": "rolo-naipes-de-baralho.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Naipes de Baralho, R$ 59,90. Grade em losangos que alterna os quatro naipes clássicos — copas, espadas, ouros e paus — para peças lúdicas e criativas.",
+  "produto": "Rolo de Textura Cerâmica — Naipes de Baralho",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 16"
+ },
+ {
+  "arquivo": "rolo-charme-casablanca.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Charme Casablanca, R$ 59,90. Rosáceas marroquinas de quatro pontas entrelaçadas por navetes ovais simétricas, oferecendo refinamento geométrico contínuo.",
+  "produto": "Rolo de Textura Cerâmica — Charme Casablanca",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 17"
+ },
+ {
+  "arquivo": "rolo-tela-alambrado.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Tela Alambrado, R$ 59,90. Trama metálica trançada com elos diagonais realistas, perfeita para texturas urbanas, industriais ou cenários em miniatura.",
+  "produto": "Rolo de Textura Cerâmica — Tela Alambrado",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 17"
+ },
+ {
+  "arquivo": "rolo-monograma-classico-luxo.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Monograma Clássico Luxo, R$ 59,90. Padrão floral e geométrico de quatro pétalas em estilo boutique de luxo, conferindo acabamento sofisticado a peças autorais.",
+  "produto": "Rolo de Textura Cerâmica — Monograma Clássico Luxo",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 17"
+ },
+ {
+  "arquivo": "rolo-arabesco-elegante.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Arabesco Elegante, R$ 59,90. Entrelaces geométricos em estrelas poligonais de inspiração islâmica, criando desenho arquitetônico denso e harmonioso.",
+  "produto": "Rolo de Textura Cerâmica — Arabesco Elegante",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 17"
+ },
+ {
+  "arquivo": "rolo-jardim-de-borboletas.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Jardim de Borboletas, R$ 59,90. Distribuição leve de borboletas em diferentes ângulos entre delicados elementos florais, ideal para peças poéticas e botânicas.",
+  "produto": "Rolo de Textura Cerâmica — Jardim de Borboletas",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 17"
+ },
+ {
+  "arquivo": "rolo-redemoinho-ondulado.jpg",
+  "linha": "rolo",
+  "descricao": "Imagem ilustrativa do catálogo (não é foto real): Rolo de Textura Cerâmica — Redemoinho Ondulado, R$ 59,90. Este rolo de textura apresenta um padrão dinâmico de redemoinhos ondulados, ideal para adicionar movimento e fluidez a peças de cerâmica. Cria efeitos de relevo",
+  "produto": "Rolo de Textura Cerâmica — Redemoinho Ondulado",
+  "fonte": "catálogo PDF ARGILA LAB — Catálogo e Custos rolos.pdf, p. 17"
+ }
+]
