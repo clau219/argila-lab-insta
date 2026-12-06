@@ -63,8 +63,9 @@ imagens dos catálogos entraram no acervo, uma por produto. A cartela e os stori
 - [x] **Settings → Pages → Source: GitHub Actions**.
 - [x] **Watch → Custom → Issues**.
 - [x] Os 4 workflows estão **desligados** (Disabled) até você liberar: nada roda nem publica sozinho.
+- [x] Secret `IG_USER_ID` (17841412767086418) criado (06/12/2026).
 - [ ] **Settings → Secrets and variables → Actions → New repository secret**: criar
-  `ANTHROPIC_API_KEY`, `IG_USER_ID` (17841412767086418) e `IG_ACCESS_TOKEN` (o token da Página).
+  `IG_ACCESS_TOKEN` (o token da Página) e `ANTHROPIC_API_KEY`. Você mesmo cola os valores.
 - [ ] Primeiro teste: Actions → **Instagram diário** → **Enable workflow** → Run workflow em modo **ensaio**
   (gera sem postar; veja em Artifacts). Ao ligar o workflow, o horário das 18h passa a valer: se ainda não
   quiser publicar, desligue de novo (… → Disable workflow) depois do ensaio.
