@@ -7,13 +7,20 @@ from .ia import contexto_marca, perguntar
 ESQUEMA = {
     "type": "object",
     "additionalProperties": False,
-    "required": ["aprovado", "problemas"],
+    "required": ["problemas"],
     "properties": {
-        "aprovado": {"type": "boolean", "description": "true só se não houver NENHUM problema grave"},
         "problemas": {
             "type": "array",
             "description": "Cada problema: onde está (gancho, cena N, legenda, story), o que está errado e como corrigir",
-            "items": {"type": "string"},
+            "items": {
+                "type": "object",
+                "additionalProperties": False,
+                "required": ["grave", "texto"],
+                "properties": {
+                    "grave": {"type": "boolean", "description": "true só se quebra uma regra marcada como grave acima"},
+                    "texto": {"type": "string"},
+                },
+            },
         },
     },
 }
@@ -45,8 +52,9 @@ entende sozinho; cartão só de texto citando um lugar ou evento sem contexto.
 7. TOM: técnico e quente, direto, número concreto no lugar de adjetivo; sem "imperdível", "venha conferir", \
 "garanta já", "perfeito"; "argila lab" sempre em minúsculas.
 
-Aprove (aprovado=true) quando não houver nada grave; ajustes de gosto não reprovam, mas pode listá-los. \
-Seja específico em cada problema para o redator conseguir corrigir sem adivinhar.
+Marque cada problema com grave=true ou false. Só reprova o que for grave: fato não conferido, regra quebrada, \
+texto que não se entende, imagem que não combina. Ajuste de gosto, de palavra ou de "baixa gravidade" é \
+grave=false: não reprova, vira observação. Plano sem nada grave sai. Seja específico em cada problema para o redator conseguir corrigir sem adivinhar.
 
 {contexto}
 """
@@ -65,4 +73,8 @@ def revisar(plano, catalogo):
 {json.dumps({k: plano[k] for k in ("pilar", "post", "story")}, ensure_ascii=False)}
 
 Revise."""
-    return perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="medium", quem="revisor")
+    r = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="medium", quem="revisor")
+    graves = [p["texto"] for p in r["problemas"] if p["grave"]]
+    leves = [p["texto"] for p in r["problemas"] if not p["grave"]]
+    # aprovado = nenhum problema grave; se reprovar, o redator recebe só os graves (os leves vão de observação)
+    return {"aprovado": not graves, "problemas": graves or leves}
