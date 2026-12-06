@@ -48,27 +48,26 @@ imagens dos catálogos entraram no acervo, uma por produto. A cartela e os stori
 - [x] Token de usuário gerado no Graph API Explorer com as 6 permissões.
 - [x] **IG_USER_ID = 17841412767086418** (é este valor que vai no secret `IG_USER_ID`).
 - [x] Token estendido e **token da Página** gerado (06/12/2026): tipo Page, **Expira: Nunca**, 6 escopos ok.
-- [ ] Copiar o token da Página (Graph API Explorer, campo "Token de acesso" com "Usuário ou Página" =
-  Argila lab) para o secret `IG_ACCESS_TOKEN` no GitHub. Não cole em nenhum arquivo.
+- [x] Token da Página copiado para o secret `IG_ACCESS_TOKEN` no GitHub (06/12/2026).
 - [ ] **Até ~06/03/2027**: o "acesso aos dados" vence em 90 dias se ninguém renovar. Para renovar, abra o
   Graph API Explorer com o app Agente Argila Lab e clique em Generate Access Token (autorize de novo).
   Se a agência começar a falhar com erro de token, é isso.
 
 ## 5. Anthropic (Claude)
-- [ ] Criar uma **chave de API** em console.anthropic.com → API Keys.
-- [ ] **Colocar crédito** na conta (estimativa: uns US$ 20–25/mês). Sem saldo, a agência para.
+- [x] Chave de API **argila-lab-insta** criada (06/12/2026), sem expiração, e guardada só no secret
+  `ANTHROPIC_API_KEY`. Se vazar, apague no console e crie outra.
+- [ ] **Acompanhar o saldo** da conta (estimativa: uns US$ 20–25/mês). Sem saldo, a agência para.
 
 ## 6. GitHub — repositório https://github.com/clau219/argila-lab-insta
 - [x] Repositório público criado e esta pasta enviada (06/12/2026).
 - [x] **Settings → Pages → Source: GitHub Actions**.
 - [x] **Watch → Custom → Issues**.
 - [x] Os 4 workflows estão **desligados** (Disabled) até você liberar: nada roda nem publica sozinho.
-- [x] Secret `IG_USER_ID` (17841412767086418) criado (06/12/2026).
-- [ ] **Settings → Secrets and variables → Actions → New repository secret**: criar
-  `IG_ACCESS_TOKEN` (o token da Página) e `ANTHROPIC_API_KEY`. Você mesmo cola os valores.
-- [ ] Primeiro teste: Actions → **Instagram diário** → **Enable workflow** → Run workflow em modo **ensaio**
-  (gera sem postar; veja em Artifacts). Ao ligar o workflow, o horário das 18h passa a valer: se ainda não
-  quiser publicar, desligue de novo (… → Disable workflow) depois do ensaio.
+- [x] Os 3 secrets criados (06/12/2026): `IG_USER_ID`, `IG_ACCESS_TOKEN`, `ANTHROPIC_API_KEY`.
+- [x] Primeiro ensaio (06/12/2026, run #1): sucesso em 2 min. Carrossel "Do catálogo" com 6 rolos de Natal,
+  aprovado pelo revisor e pelo diretor de arte (8/10); preços e medidas conferidos com o catálogo. Nada foi
+  publicado. O workflow voltou a ficar desligado.
+- [ ] Ver as imagens do ensaio: run #1 → Artifacts → **conteudo-do-dia** (fica 14 dias).
 - [ ] Quando aprovar: ligar os outros 3 (Programação do dia 07h15, Stories 9h/12h30/15h30, Agência semanal
   segunda 9h).
 
