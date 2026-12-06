@@ -10,7 +10,7 @@ adaptada à **argila lab, de ferramentas para cerâmica**. **Antes de ligar, vej
 | Analista | `agente/analista.py` | segunda 9h | Lê as métricas, escreve o relatório da semana (`relatorios/`) e os aprendizados (`dados/aprendizados.md`) |
 | Estrategista | `agente/estrategista.py` | segunda 9h | Monta a pauta dos próximos 7 dias (`dados/pauta-semana.json`), por pilar e linha de produto |
 | Redator | `agente/planejar.py` | todo dia | Escreve o post do dia: gancho, cenas, legenda, hashtags, story |
-| Revisor | `agente/revisor.py` | todo dia | Confere fatos, preços, prazos e regras; na 3ª reprovação **nada é publicado** |
+| Revisor | `agente/revisor.py` | todo dia | Confere fatos, preços, prazos e regras; na 4ª reprovação **nada é publicado** |
 | Diretor de arte | `agente/diretor_arte.py` | todo dia | Olha as peças prontas e pede ajustes se algo ficou feio |
 | Publicador | `agente/publicar.py` | 18h | Posta no Instagram e registra no histórico |
 | Redator de stories | `agente/stories.py` | de manhã (9h, 12h30, 15h30) | Bom dia do ateliê, processo, detalhe da ferramenta, do catálogo (preço), entrega, pergunta, dica de cuidado |

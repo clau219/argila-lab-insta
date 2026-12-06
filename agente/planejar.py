@@ -4,7 +4,7 @@ import json
 from collections import Counter
 from datetime import datetime, timedelta
 
-from .config import DADOS, agora, ler_json
+from .config import DADOS, MODELO, agora, ler_json
 
 ESQUEMA = {
     "type": "object",
@@ -139,7 +139,7 @@ Planeje o post e o story de hoje."""
 
 Reescreva o plano completo corrigindo esses pontos e mantendo o que estava bom."""
 
-    plano = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="high", quem="redator")
+    plano = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="high", modelo=MODELO, quem="redator")  # Opus: no Sonnet estourava limites de palavras
     return validar(plano, catalogo)
 
 
