@@ -8,20 +8,17 @@ from .ia import contexto_marca, perguntar
 ESQUEMA = {
     "type": "object",
     "additionalProperties": False,
-    "required": ["problemas"],
+    "required": ["graves", "ajustes"],
     "properties": {
-        "problemas": {
+        "graves": {
             "type": "array",
-            "description": "Cada problema: onde está (gancho, cena N, legenda, story), o que está errado e como corrigir",
-            "items": {
-                "type": "object",
-                "additionalProperties": False,
-                "required": ["grave", "texto"],
-                "properties": {
-                    "grave": {"type": "boolean", "description": "true só se quebra uma regra marcada como grave acima"},
-                    "texto": {"type": "string"},
-                },
-            },
+            "description": "Só o que quebra as regras (barra o post). Cada item: onde está (gancho, cena N, legenda, story), o que está errado e como corrigir",
+            "items": {"type": "string"},
+        },
+        "ajustes": {
+            "type": "array",
+            "description": "Gosto e melhorias: não barram o post",
+            "items": {"type": "string"},
         },
     },
 }
@@ -53,9 +50,7 @@ entende sozinho; cartão só de texto citando um lugar ou evento sem contexto.
 7. TOM: técnico e quente, direto, número concreto no lugar de adjetivo; sem "imperdível", "venha conferir", \
 "garanta já", "perfeito"; "argila lab" sempre em minúsculas.
 
-Marque cada problema com grave=true ou false. Só reprova o que for grave: fato não conferido, regra quebrada, \
-texto que não se entende, imagem que não combina. Ajuste de gosto, de palavra ou de "baixa gravidade" é \
-grave=false: não reprova, vira observação. Plano sem nada grave sai. Seja específico em cada problema para o redator conseguir corrigir sem adivinhar.
+Separe bem: em "graves" entra só o que quebra as regras acima (fato fora dos DADOS, regra da estratégia, texto que não combina com a imagem, forma acima do limite, falta grave de clareza, tom proibido). Tudo o que for gosto, melhoria ou "poderia ficar melhor" vai em "ajustes" e NÃO barra o post. Não liste itens que estão certos. Seja específico em cada problema para o redator conseguir corrigir sem adivinhar.
 
 {contexto}
 """
@@ -74,8 +69,6 @@ def revisar(plano, catalogo):
 {json.dumps({k: plano[k] for k in ("pilar", "post", "story")}, ensure_ascii=False)}
 
 Revise."""
-    r = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="medium", modelo=MODELO, quem="revisor")  # trava de veto: Opus (pouco texto novo, barato)
-    graves = [p["texto"] for p in r["problemas"] if p["grave"]]
-    leves = [p["texto"] for p in r["problemas"] if not p["grave"]]
-    # aprovado = nenhum problema grave; se reprovar, o redator recebe só os graves (os leves vão de observação)
-    return {"aprovado": not graves, "problemas": graves or leves}
+    r = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="high", modelo=MODELO,
+                  quem="revisor")  # trava de veto: Opus (no Sonnet barrava até o que dizia estar certo)
+    return {"aprovado": not r["graves"], "problemas": r["graves"] or r["ajustes"]}
