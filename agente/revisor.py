@@ -2,6 +2,7 @@
 """Agente REVISOR: confere fatos, regras e tom do plano antes de qualquer coisa ir ao ar."""
 import json
 
+from .config import MODELO
 from .ia import contexto_marca, perguntar
 
 ESQUEMA = {
@@ -73,7 +74,7 @@ def revisar(plano, catalogo):
 {json.dumps({k: plano[k] for k in ("pilar", "post", "story")}, ensure_ascii=False)}
 
 Revise."""
-    r = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="medium", quem="revisor")
+    r = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="medium", modelo=MODELO, quem="revisor")  # trava de veto: Opus (pouco texto novo, barato)
     graves = [p["texto"] for p in r["problemas"] if p["grave"]]
     leves = [p["texto"] for p in r["problemas"] if not p["grave"]]
     # aprovado = nenhum problema grave; se reprovar, o redator recebe só os graves (os leves vão de observação)
