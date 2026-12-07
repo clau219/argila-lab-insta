@@ -54,5 +54,17 @@
   ],
   "media_id": "17941330260126619",
   "slot": "2026-12-06 15:30"
+ },
+ {
+  "data": "2026-12-06T21:32:24.742924-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Que textura você poria num *prato*? Responde este story e conta pra gente.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18361732171264080",
+  "slot": "2026-12-06 15:30"
  }
 ]
