@@ -4,3 +4,12 @@
 {"quando": "2026-12-06T19:26:13-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1624, "cache_lido": 18435, "cache_gravado": 0, "saida": 668, "usd": 0.0235}
 {"quando": "2026-12-06T21:31:27-03:00", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 26628, "cache_lido": 0, "cache_gravado": 18726, "saida": 127, "usd": 0.1013}
 {"quando": "2026-12-06T21:31:35-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1609, "cache_lido": 0, "cache_gravado": 18435, "saida": 696, "usd": 0.1125}
+{"quando": "2026-12-07T20:49:43-03:00", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 28014, "cache_lido": 0, "cache_gravado": 19245, "saida": 3377, "usd": 0.2758}
+{"quando": "2026-12-07T20:50:20-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 3103, "cache_lido": 0, "cache_gravado": 18435, "saida": 3978, "usd": 0.1841}
+{"quando": "2026-12-07T20:50:34-03:00", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 29532, "cache_lido": 19245, "cache_gravado": 0, "saida": 1830, "usd": 0.1586}
+{"quando": "2026-12-07T20:51:02-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 3107, "cache_lido": 18435, "cache_gravado": 0, "saida": 3157, "usd": 0.0793}
+{"quando": "2026-12-07T20:51:52-03:00", "quem": "diretor de arte", "modelo": "claude-sonnet-5-5", "entrada": 29770, "cache_lido": 0, "cache_gravado": 0, "saida": 796, "usd": 0.0675}
+{"quando": "2026-12-07T20:52:11-03:00", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 30025, "cache_lido": 19245, "cache_gravado": 0, "saida": 2205, "usd": 0.168}
+{"quando": "2026-12-07T20:52:35-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 3014, "cache_lido": 18435, "cache_gravado": 0, "saida": 2581, "usd": 0.0674}
+{"quando": "2026-12-07T20:52:52-03:00", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 29407, "cache_lido": 19245, "cache_gravado": 0, "saida": 2052, "usd": 0.1625}
+{"quando": "2026-12-07T20:53:23-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 3007, "cache_lido": 18435, "cache_gravado": 0, "saida": 3468, "usd": 0.0851}

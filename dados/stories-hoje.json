@@ -1,0 +1,26 @@
+{
+ "data": "2026-12-07",
+ "stories": [
+  {
+   "horario": "09:00",
+   "tipo": "-",
+   "midia": "",
+   "texto": "",
+   "passou": true
+  },
+  {
+   "horario": "12:30",
+   "tipo": "-",
+   "midia": "",
+   "texto": "",
+   "passou": true
+  },
+  {
+   "horario": "15:30",
+   "tipo": "-",
+   "midia": "",
+   "texto": "",
+   "passou": true
+  }
+ ]
+}
