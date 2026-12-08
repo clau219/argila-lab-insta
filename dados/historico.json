@@ -81,5 +81,17 @@
    "curtidas": 0,
    "comentarios": 0
   }
+ },
+ {
+  "data": "2026-12-08T01:32:10.006048-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: bom-dia-do-atelie",
+  "gancho": "Bom dia. Uma volta do rolo, uma *renda* inteira na argila.",
+  "midias": [
+   "rolo-renda-uso.jpg"
+  ],
+  "media_id": "18356605066280818",
+  "slot": "2026-12-08 09:00"
  }
 ]
