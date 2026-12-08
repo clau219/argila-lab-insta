@@ -93,5 +93,17 @@
   ],
   "media_id": "18356605066280818",
   "slot": "2026-12-08 09:00"
+ },
+ {
+  "data": "2026-12-08T03:14:18.547965-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-ferramenta",
+  "gancho": "Rolo padrão: relevo de *1,5 mm*, 100 mm de comprimento",
+  "midias": [
+   "rolo-polvo-montado.jpg"
+  ],
+  "media_id": "18135303853693910",
+  "slot": "2026-12-08 09:00"
  }
 ]
