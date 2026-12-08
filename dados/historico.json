@@ -105,5 +105,17 @@
   ],
   "media_id": "18135303853693910",
   "slot": "2026-12-08 09:00"
+ },
+ {
+  "data": "2026-12-08T19:54:06.120981-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: do-catalogo",
+  "gancho": "Rolo Flocos de Neve: *R$ 59,90*. Sob encomenda, pronto em 48 h.",
+  "midias": [
+   "rolo-flocos-de-neve.jpg"
+  ],
+  "media_id": "18103765898455255",
+  "slot": "2026-12-08 15:30"
  }
 ]
