@@ -19,13 +19,13 @@
   "permalink": "https://www.instagram.com/p/Dgm9_gTDvNp/",
   "do_plano": "2026-12-06",
   "metricas": {
-   "curtidas": 1,
+   "curtidas": 5,
    "comentarios": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 31,
+   "views": 71,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 1
+   "total_interactions": 6
   }
  },
  {
@@ -38,10 +38,7 @@
    "rolo-boneco-de-neve.jpg"
   ],
   "media_id": "18184900063445423",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-06T19:27:04.021347-03:00",
@@ -53,7 +50,8 @@
    "cartao"
   ],
   "media_id": "17941330260126619",
-  "slot": "2026-12-06 15:30"
+  "slot": "2026-12-06 15:30",
+  "metricas": {}
  },
  {
   "data": "2026-12-06T21:32:24.742924-03:00",
@@ -65,7 +63,8 @@
    "cartao"
   ],
   "media_id": "18361732171264080",
-  "slot": "2026-12-06 15:30"
+  "slot": "2026-12-06 15:30",
+  "metricas": {}
  },
  {
   "data": "2026-12-07T22:02:15.307347-03:00",
@@ -77,6 +76,10 @@
    "cartao"
   ],
   "media_id": "18012958463781807",
-  "slot": "2026-12-07 15:30"
+  "slot": "2026-12-07 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  }
 ]

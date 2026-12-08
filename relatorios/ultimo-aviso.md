@@ -1,38 +1,40 @@
-# Relatório semanal — 06/12/2026
+# Relatório semanal — 07/12/2026
 
-# Relatório semanal – @argila_lab
-**Semana até 06/12/2026**
+# Relatório semanal – @argila_lab (semana até 07/12/2026)
 
 ## Resumo em 3 linhas
-- Esta foi a primeira semana com post publicado: um carrossel de Natal, que saiu hoje (06/12) de manhã.
-- Ele foi medido poucas horas depois de ir ao ar, então os números ainda não mostram o resultado real.
-- Ainda não dá para tirar conclusões. Na próxima semana o foco é publicar com regularidade e ter números confiáveis.
+- Publicamos 1 post nesta semana, o carrossel da contagem regressiva de Natal. Ele chegou a 31 pessoas e teve 5 curtidas.
+- Ninguém salvou, compartilhou ou comentou. Esse é o ponto a melhorar.
+- Ainda é cedo para tirar conclusões. A partir de hoje entram 7 posts planejados, e com eles vamos começar a saber o que funciona.
 
 ## Números da semana
 
-| | Esta semana | Semana anterior |
+| Indicador | Esta semana | Semana anterior |
 |---|---|---|
 | Posts | 1 | 0 |
-| Alcance (pessoas que viram) | 0* | sem dados |
-| Salvamentos | 0 | sem dados |
-| Compartilhamentos | 0 | sem dados |
-| Comentários | 0 | sem dados |
-| Curtidas | 1 | sem dados |
+| Pessoas alcançadas | 31 | – |
+| Visualizações | 71 | – |
+| Curtidas | 5 | – |
+| Salvamentos | 0 | – |
+| Compartilhamentos | 0 | – |
+| Comentários | 0 | – |
 
-*O alcance aparece como 0, mas o post tem 1 curtida, então alguém viu. Ou o Instagram ainda não calculou esse número, ou falta alguma permissão de acesso aos dados da Meta. Por isso não vamos usar esse 0 como resultado.
+Na semana anterior não houve posts, então ainda não há com o que comparar. Os números foram coletados cerca de 1 dia depois da publicação e podem crescer um pouco nos próximos dias.
 
 ## O que funcionou
-- Começamos a contagem regressiva de Natal com o post **"Faltam 19 dias: o Natal em relevo"** (carrossel com produtos do catálogo): https://www.instagram.com/p/Dgm9_gTDvNp/
-- O tema conversa com uma data de compra forte. Ainda é cedo para saber se o público respondeu bem.
+- **"Faltam 19 dias: o Natal em relevo"** (carrossel, 06/12): https://www.instagram.com/p/Dgm9_gTDvNp/
+  - Chegou a 31 pessoas e somou 71 visualizações. Em média, cada pessoa olhou o post mais de 2 vezes, o que sugere que passaram pelas imagens do carrossel.
+  - Cerca de 1 em cada 6 pessoas que viram o post curtiu (5 de 31).
+  - Agora os números aparecem normalmente. No relatório passado eles estavam zerados porque ainda não tinham sido processados.
 
 ## O que não funcionou
-- Foi só 1 post na semana e não havia um plano de posts definido. Com tão pouco conteúdo, o perfil aparece pouco e fica difícil aprender o que dá certo.
-- O post foi medido no mesmo dia em que saiu. Esse resultado ainda não é a avaliação final dele.
+- O mesmo post teve **0 salvamentos, 0 compartilhamentos e 0 comentários**. As pessoas gostaram, mas não guardaram o post, não mandaram para ninguém e não puxaram conversa.
+- Ainda não dá para saber se isso aconteceu por causa do tema (produto), do formato (carrossel) ou simplesmente porque a conta está começando. Os testes desta semana servem para descobrir isso.
 
 ## O que vamos fazer na próxima semana
-1. **Montar e cumprir um plano de posts** até o Natal, com pelo menos 3 posts por semana, mantendo a contagem regressiva.
-2. **Conferir o acesso aos números do Instagram**, para que o alcance e as visualizações apareçam corretamente. No próximo relatório revisamos este post com os dados completos.
-3. **Variar os tipos de post**: além de mostrar produtos, testar um vídeo curto (Reels) e um post com dica de uso das ferramentas, para descobrir o que o público mais salva e compartilha.
+1. **Publicar os 7 posts planejados** (07 a 13/12). A contagem regressiva de Natal sai na segunda, na quinta e no sábado, e será o primeiro vídeo curto (Reels) da conta, para comparar com o carrossel.
+2. **Testar posts úteis contra posts de produto.** Vamos publicar os cuidados com a ferramenta de PLA e o uso do rolo de renda, sempre pedindo no final para a pessoa salvar ou comentar. No domingo entra uma pergunta direta aos seguidores ("Qual destes 12 perfis você usaria?"), para puxar comentários.
+3. **Medir cada post 2 a 3 dias depois de publicado**, incluindo uma nova medição do carrossel de 06/12. Assim a comparação fica justa.
 
 
 ---
