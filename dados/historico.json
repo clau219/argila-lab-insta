@@ -21,8 +21,8 @@
   "metricas": {
    "curtidas": 5,
    "comentarios": 0,
-   "reach": 31,
-   "views": 71,
+   "reach": 36,
+   "views": 81,
    "saved": 0,
    "shares": 0,
    "total_interactions": 6
@@ -77,10 +77,7 @@
   ],
   "media_id": "18012958463781807",
   "slot": "2026-12-07 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-08T01:32:10.006048-03:00",
@@ -92,7 +89,8 @@
    "rolo-renda-uso.jpg"
   ],
   "media_id": "18356605066280818",
-  "slot": "2026-12-08 09:00"
+  "slot": "2026-12-08 09:00",
+  "metricas": {}
  },
  {
   "data": "2026-12-08T03:14:18.547965-03:00",
@@ -104,7 +102,15 @@
    "rolo-polvo-montado.jpg"
   ],
   "media_id": "18135303853693910",
-  "slot": "2026-12-08 09:00"
+  "slot": "2026-12-08 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 14,
+   "views": 19,
+   "shares": 0,
+   "total_interactions": 1
+  }
  },
  {
   "data": "2026-12-08T19:54:06.120981-03:00",
@@ -116,7 +122,15 @@
    "rolo-flocos-de-neve.jpg"
   ],
   "media_id": "18103765898455255",
-  "slot": "2026-12-08 15:30"
+  "slot": "2026-12-08 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 6,
+   "views": 6,
+   "shares": 0,
+   "total_interactions": 2
+  }
  },
  {
   "data": "2026-12-08T22:23:03.010389-03:00",
@@ -128,7 +142,11 @@
    "cartao"
   ],
   "media_id": "18475616791189748",
-  "slot": "2026-12-08 15:30"
+  "slot": "2026-12-08 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-09T00:54:48.324926-03:00",
@@ -140,6 +158,39 @@
    "cartao"
   ],
   "media_id": "17917013601475772",
-  "slot": "2026-12-09 09:00"
+  "slot": "2026-12-09 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-09T02:30:42.299611-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Processo",
+  "gancho": "Uma volta do rolo: *90,5 mm* de renda",
+  "legenda": "Uma volta do rolo, 90,5 mm de renda na placa.\n\nO rolo de textura Renda nordestina é desenhado aqui e impresso em 3D, em PLA. Como ele trabalha:\n\n1. O rolo encaixa no eixo do guia (o cabo com dois pinos) pelo furo de Ø 15,8 mm.\n2. Você passa o rolo sobre a placa de argila.\n3. A cada 90,5 mm a estampa",
+  "midias": [
+   "rolo-renda-uso.jpg",
+   "cartao",
+   "rolo-guia-montado.jpg",
+   "rolo-renda-textura-argila.jpg",
+   "rolo-renda-pecas.jpg"
+  ],
+  "media_id": "18122283464106005",
+  "permalink": "https://www.instagram.com/reel/Dgt1OJUznKH/",
+  "do_plano": null
+ },
+ {
+  "data": "2026-12-09T02:30:53.249017-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Rolo Renda nordestina: relevo de *1,5 mm*",
+  "midias": [
+   "rolo-renda-detalhe-peca.jpg"
+  ],
+  "media_id": "18126097139020107"
  }
 ]
