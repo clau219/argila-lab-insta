@@ -216,5 +216,17 @@
   ],
   "media_id": "18154737082579370",
   "slot": "2026-12-10 09:00"
+ },
+ {
+  "data": "2026-12-10T04:50:44.142974-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-cuidado",
+  "gancho": "Lave logo após o uso, com água morna e escova macia. *Lava-louças* não: o PLA deforma.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18014418998778526",
+  "slot": "2026-12-10 09:00"
  }
 ]
