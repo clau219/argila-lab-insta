@@ -21,8 +21,8 @@
   "metricas": {
    "curtidas": 5,
    "comentarios": 0,
-   "reach": 36,
-   "views": 81,
+   "reach": 38,
+   "views": 83,
    "saved": 0,
    "shares": 0,
    "total_interactions": 6
@@ -103,14 +103,7 @@
   ],
   "media_id": "18135303853693910",
   "slot": "2026-12-08 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 14,
-   "views": 19,
-   "shares": 0,
-   "total_interactions": 1
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-08T19:54:06.120981-03:00",
@@ -123,14 +116,7 @@
   ],
   "media_id": "18103765898455255",
   "slot": "2026-12-08 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 6,
-   "views": 6,
-   "shares": 0,
-   "total_interactions": 2
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-08T22:23:03.010389-03:00",
@@ -143,10 +129,7 @@
   ],
   "media_id": "18475616791189748",
   "slot": "2026-12-08 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-09T00:54:48.324926-03:00",
@@ -159,10 +142,7 @@
   ],
   "media_id": "17917013601475772",
   "slot": "2026-12-09 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-09T02:30:42.299611-03:00",
@@ -180,7 +160,16 @@
   ],
   "media_id": "18122283464106005",
   "permalink": "https://www.instagram.com/reel/Dgt1OJUznKH/",
-  "do_plano": null
+  "do_plano": null,
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 28,
+   "views": 39,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  }
  },
  {
   "data": "2026-12-09T02:30:53.249017-03:00",
@@ -191,7 +180,8 @@
   "midias": [
    "rolo-renda-detalhe-peca.jpg"
   ],
-  "media_id": "18126097139020107"
+  "media_id": "18126097139020107",
+  "metricas": {}
  },
  {
   "data": "2026-12-09T23:02:34.360470-03:00",
@@ -203,7 +193,11 @@
    "cartao"
   ],
   "media_id": "17979736410153580",
-  "slot": "2026-12-09 15:30"
+  "slot": "2026-12-09 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-10T02:51:57.550891-03:00",
@@ -215,7 +209,11 @@
    "rolo-renda-uso.jpg"
   ],
   "media_id": "18154737082579370",
-  "slot": "2026-12-10 09:00"
+  "slot": "2026-12-10 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-10T04:50:44.142974-03:00",
@@ -227,6 +225,39 @@
    "cartao"
   ],
   "media_id": "18014418998778526",
-  "slot": "2026-12-10 09:00"
+  "slot": "2026-12-10 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-10T06:20:53.430353-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Do catálogo",
+  "gancho": "Faltam *15 dias*: o Natal em carimbo",
+  "legenda": "Faltam 15 dias para o Natal. Entre carimbar, secar e queimar, a fornada natalina pede tempo. Por isso falamos disso agora.\n\n4 kits de carimbos da coleção de Natal:\n\n• Kit 10 Carimbos Redondos Clássicos 7 cm: 10 carimbos de Ø 7,0 cm + 10 aros guia para recorte simétrico. R$ 74,90\n• Kit 12 Carimbos In",
+  "midias": [
+   "carimbo-classicos-7-cm.jpg",
+   "carimbo-flocos.jpg",
+   "carimbo-natal-ii.jpg",
+   "carimbo-icones-de-natal.jpg",
+   "cartao"
+  ],
+  "media_id": "17924639706466508",
+  "permalink": "https://www.instagram.com/reel/Dgw0WZNopsF/",
+  "do_plano": null
+ },
+ {
+  "data": "2026-12-10T06:21:10.671398-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Flocos ou ícones de Natal: qual carimbo você usaria *primeiro*?",
+  "midias": [
+   "carimbo-flocos.jpg"
+  ],
+  "media_id": "18142318303648803"
  }
 ]
