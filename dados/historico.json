@@ -192,5 +192,17 @@
    "rolo-renda-detalhe-peca.jpg"
   ],
   "media_id": "18126097139020107"
+ },
+ {
+  "data": "2026-12-09T23:02:34.360470-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: entrega",
+  "gancho": "Sob encomenda, pronto em *48 h*. Rota semanal para Natal (RN) e envio para todo o Brasil com rastreio.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "17979736410153580",
+  "slot": "2026-12-09 15:30"
  }
 ]
