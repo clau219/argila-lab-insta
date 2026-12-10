@@ -204,5 +204,17 @@
   ],
   "media_id": "17979736410153580",
   "slot": "2026-12-09 15:30"
+ },
+ {
+  "data": "2026-12-10T02:51:57.550891-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: bom-dia-do-atelie",
+  "gancho": "Bom dia, ateliê. Uma passada do rolo, a *textura* inteira na placa.",
+  "midias": [
+   "rolo-renda-uso.jpg"
+  ],
+  "media_id": "18154737082579370",
+  "slot": "2026-12-10 09:00"
  }
 ]
