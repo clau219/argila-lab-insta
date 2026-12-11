@@ -271,5 +271,17 @@
   ],
   "media_id": "18489845149117038",
   "slot": "2026-12-11 09:00"
+ },
+ {
+  "data": "2026-12-11T06:23:46.163174-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: bom-dia-do-atelie",
+  "gancho": "Bom dia, ateliê. Flores e rendas em *relevo* na placa de argila.",
+  "midias": [
+   "rolo-renda-textura-argila.jpg"
+  ],
+  "media_id": "18135559345832434",
+  "slot": "2026-12-11 09:00"
  }
 ]
