@@ -259,5 +259,17 @@
    "carimbo-flocos.jpg"
   ],
   "media_id": "18142318303648803"
+ },
+ {
+  "data": "2026-12-11T02:04:24.961851-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-ferramenta",
+  "gancho": "A cada *90,5 mm*, a estampa do rolo emenda sem costura.",
+  "midias": [
+   "rolo-guia-montado.jpg"
+  ],
+  "media_id": "18489845149117038",
+  "slot": "2026-12-11 09:00"
  }
 ]
