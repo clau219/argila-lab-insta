@@ -95,3 +95,12 @@
 {"quando": "2026-12-11T00:29:11-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 3888, "cache_lido": 18760, "cache_gravado": 0, "saida": 4360, "usd": 0.1065}
 {"quando": "2026-12-11T06:22:38-03:00", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 27107, "cache_lido": 0, "cache_gravado": 19051, "saida": 153, "usd": 0.1034}
 {"quando": "2026-12-11T06:22:47-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1587, "cache_lido": 0, "cache_gravado": 18760, "saida": 877, "usd": 0.1177}
+{"quando": "2026-12-11T07:50:30-03:00", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 29105, "cache_lido": 0, "cache_gravado": 19570, "saida": 3392, "usd": 0.2821}
+{"quando": "2026-12-11T07:51:03-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2824, "cache_lido": 0, "cache_gravado": 18760, "saida": 3612, "usd": 0.1773}
+{"quando": "2026-12-11T07:51:21-03:00", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 30777, "cache_lido": 19570, "cache_gravado": 0, "saida": 2137, "usd": 0.1698}
+{"quando": "2026-12-11T07:51:50-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2816, "cache_lido": 18760, "cache_gravado": 0, "saida": 3220, "usd": 0.0794}
+{"quando": "2026-12-11T07:52:03-03:00", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 30593, "cache_lido": 19570, "cache_gravado": 0, "saida": 1750, "usd": 0.1613}
+{"quando": "2026-12-11T07:52:41-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2819, "cache_lido": 18760, "cache_gravado": 0, "saida": 4104, "usd": 0.0971}
+{"quando": "2026-12-11T07:52:56-03:00", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 30738, "cache_lido": 19570, "cache_gravado": 0, "saida": 1920, "usd": 0.1653}
+{"quando": "2026-12-11T07:53:24-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2824, "cache_lido": 18760, "cache_gravado": 0, "saida": 3039, "usd": 0.0758}
+{"quando": "2026-12-11T07:53:30-03:00", "quem": "diretor de arte", "modelo": "claude-sonnet-5-5", "entrada": 34702, "cache_lido": 0, "cache_gravado": 0, "saida": 257, "usd": 0.072}

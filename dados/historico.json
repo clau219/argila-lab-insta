@@ -21,8 +21,8 @@
   "metricas": {
    "curtidas": 5,
    "comentarios": 0,
-   "reach": 38,
-   "views": 83,
+   "reach": 39,
+   "views": 84,
    "saved": 0,
    "shares": 0,
    "total_interactions": 6
@@ -164,7 +164,7 @@
   "metricas": {
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 28,
+   "reach": 29,
    "views": 39,
    "saved": 0,
    "shares": 0,
@@ -194,10 +194,7 @@
   ],
   "media_id": "17979736410153580",
   "slot": "2026-12-09 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-10T02:51:57.550891-03:00",
@@ -210,10 +207,7 @@
   ],
   "media_id": "18154737082579370",
   "slot": "2026-12-10 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-10T04:50:44.142974-03:00",
@@ -226,10 +220,7 @@
   ],
   "media_id": "18014418998778526",
   "slot": "2026-12-10 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-10T06:20:53.430353-03:00",
@@ -247,7 +238,16 @@
   ],
   "media_id": "17924639706466508",
   "permalink": "https://www.instagram.com/reel/Dgw0WZNopsF/",
-  "do_plano": null
+  "do_plano": null,
+  "metricas": {
+   "curtidas": 2,
+   "comentarios": 0,
+   "reach": 15,
+   "views": 23,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2
+  }
  },
  {
   "data": "2026-12-10T06:21:10.671398-03:00",
@@ -258,7 +258,8 @@
   "midias": [
    "carimbo-flocos.jpg"
   ],
-  "media_id": "18142318303648803"
+  "media_id": "18142318303648803",
+  "metricas": {}
  },
  {
   "data": "2026-12-11T02:04:24.961851-03:00",
@@ -270,7 +271,11 @@
    "rolo-guia-montado.jpg"
   ],
   "media_id": "18489845149117038",
-  "slot": "2026-12-11 09:00"
+  "slot": "2026-12-11 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-11T06:23:46.163174-03:00",
@@ -282,6 +287,43 @@
    "rolo-renda-textura-argila.jpg"
   ],
   "media_id": "18135559345832434",
-  "slot": "2026-12-11 09:00"
+  "slot": "2026-12-11 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-11T07:55:01.392272-03:00",
+  "tipo": "post",
+  "formato": "carrossel",
+  "pilar": "Como encomendar",
+  "gancho": "Como encomendar: pronto em *48 h*",
+  "legenda": "Faltam 14 dias para o Natal (25/12). Na sua bancada ainda vêm modelagem, secagem e queima, por isso o pedido da ferramenta precisa sair antes.\n\nComo encomendar a coleção natalina da argila lab:\n1. No catálogo natalino (27 ferramentas), escolha as referências pelo código AL-.\n2. Mande a lista pelo Wh",
+  "midias": [
+   "embalagem-kit-sacola.jpg",
+   "cartao",
+   "cartao",
+   "cartao",
+   "cartao",
+   "cartao",
+   "cartao",
+   "cartao",
+   "cartao"
+  ],
+  "media_id": "18102215714122425",
+  "permalink": "https://www.instagram.com/p/Dgzj9z6EcE3/",
+  "do_plano": null
+ },
+ {
+  "data": "2026-12-11T07:55:10.066886-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Encomenda natalina pelo WhatsApp (84) 99201-8148: pronto em *48 h*",
+  "midias": [
+   "embalagem-kit-sacola.jpg"
+  ],
+  "media_id": "18166629151494479"
  }
 ]
