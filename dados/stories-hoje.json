@@ -1,26 +1,50 @@
 {
- "data": "2026-12-09",
+ "data": "2026-12-11",
  "stories": [
   {
+   "tipo": "detalhe-da-ferramenta",
+   "porque": "Manhã de sexta, sem story de detalhe técnico nos últimos dias; o número do rolo padrão (estampa que emenda sem costura) é útil e não repete o post de encomenda das 18h.",
+   "midia": "rolo-guia-montado.jpg",
+   "rotulo": "",
+   "texto": "A cada *90,5 mm*, a estampa do rolo emenda sem costura.",
    "horario": "09:00",
-   "tipo": "-",
-   "midia": "",
-   "texto": "",
-   "passou": true
+   "ata": [
+    "Redator de stories: detalhe-da-ferramenta · \"Uma volta do rolo a cada *90,5 mm*: a estampa emenda sem costura.\"",
+    "Revisor (rodada 1): REPROVOU — Story: o texto tem 13 palavras ('Uma volta do rolo a cada 90,5 mm: a estampa emenda sem costura.'), acima do limite de 12 para story com imagem (a mídia é render, não cartão). Encurte mantendo o fato e a ênfase. Sugestões: 'A cada *90,5 mm*, a estampa emenda sem costura.' (8 palavras) ou 'Uma volta do rolo: *90,5 mm*, sem emenda visível.' (9 palavras).",
+    "Redator reescreveu: \"A cada *90,5 mm*, a estampa do rolo emenda sem costura.\"",
+    "Revisor (rodada 2): aprovou — obs.: Story: 'a cada 90,5 mm, a estampa emenda' dá a entender que há uma emenda visível a cada 90,5 mm. O dado diz que a estampa dá uma volta completa a cada 90,5 mm e emenda sem costura. Sugestão, com 11 palavras: 'Uma volta do rolo, *90,5 mm* de estampa, sem costura.' | Story: o fato vale para o rolo padrão (Polvo e Renda nordestina), que não tem preço publicado. Se o story levar um adesivo ou link de contato, use 'WhatsApp (84) 99201-8148' e nunca um valor."
+   ],
+   "previa": "relatorios/previas/2026-12-11/story-0900.jpg"
   },
   {
+   "tipo": "do-catalogo",
+   "porque": "A coleção de Natal é a prioridade do mês e o story das 12h30 mostra um item dela com preço exato, sem repetir o tipo nem a mídia dos stories de hoje.",
+   "midia": "cortador-classicos-de-natal.jpg",
+   "rotulo": "",
+   "texto": "8 cortadores + carimbos de Natal: *R$ 69,90*, sob encomenda em 48 h",
    "horario": "12:30",
-   "tipo": "-",
-   "midia": "",
-   "texto": "",
-   "passou": true
+   "ata": [
+    "Redator de stories: do-catalogo · \"Kit 8 cortadores + carimbos: *R$ 69,90*. Sob encomenda em 48 h. WhatsApp (84) 99201-8148\"",
+    "Revisor (rodada 1): REPROVOU — Story (texto): passa do limite de 12 palavras. 'Kit 8 cortadores + carimbos: R$ 69,90. Sob encomenda em 48 h. WhatsApp (84) 99201-8148' tem cerca de 14 a 15 palavras. Enxugue para até 12. Sugestão: 'Clássicos de Natal: 8 cortadores + carimbos, *R$ 69,90*. WhatsApp (84) 99201-8148' (12 palavras, com uma só ênfase). Se preferir manter o prazo, troque o número pelo CTA curto: 'Clássicos de Natal: 8 cortadores + carimbos, *R$ 69,90*, em 48 h'.",
+    "Redator reescreveu: \"Clássicos de Natal: 8 cortadores + carimbos, *R$ 69,90*, sob encomenda em 48 h\"",
+    "Revisor (rodada 2): REPROVOU — Story (texto): passa do limite de 12 palavras. 'Clássicos de Natal: 8 cortadores + carimbos, *R$ 69,90*, sob encomenda em 48 h' tem cerca de 13 a 14 palavras. Encurte mantendo o preço exato e uma única ênfase. Sugestões: 'Kit Clássicos de Natal: 8 cortadores + carimbos, *R$ 69,90*' (9 palavras) ou '8 cortadores + carimbos de Natal: *R$ 69,90*, em 48 h' (cerca de 11 palavras).",
+    "Redator reescreveu: \"8 cortadores + carimbos de Natal: *R$ 69,90*, sob encomenda em 48 h\"",
+    "Revisor (rodada 3): aprovou — obs.: Story: com 12 palavras (contando 'R$' e '69,90' separados), o texto está no limite. Se quiser folga, encurte. Exemplo: 'Kit 8 cortadores + carimbos natalinos: *R$ 69,90*, pronto em 48 h'. | Story: troque 'de Natal' por 'natalinos'. A marca faz rota semanal para Natal (RN), e o adjetivo tira qualquer chance de alguém ler o nome como a cidade. O uso atual não é erro, porque a imagem mostra formas natalinas. | Story: não há canal de encomenda no texto. Se o story não recebe a cartela automática, inclua o CTA de story dos DADOS: 'WhatsApp (84) 99201-8148', como figurinha ou link. Isso também atende à hipótese 7 do analista: sem pedido explícito, não há ação. | Story: vale nomear o kit como no catálogo ('Clássicos de Natal'). Assim, quem chamar no WhatsApp pede a referência certa, e o catálogo tem outro kit de 8 cortadores ('Natalino', R$ 64,90) que pode causar confusão."
+   ],
+   "previa": "relatorios/previas/2026-12-11/story-1230.jpg"
   },
   {
+   "tipo": "dica-de-cuidado",
+   "porque": "Com a coleção de Natal chegando, lembrar de secar a ferramenta à sombra evita deformar o PLA, e a dica é útil para salvar; tipo e mídia ainda não saíram hoje.",
+   "midia": "cartao",
+   "rotulo": "Cuidado com o PLA",
+   "texto": "Seque à sombra. O PLA deforma acima de *55 °C*: nada de sol forte nem dentro do carro.",
    "horario": "15:30",
-   "tipo": "-",
-   "midia": "",
-   "texto": "",
-   "passou": true
+   "ata": [
+    "Redator de stories: dica-de-cuidado · \"Seque à sombra. O PLA deforma acima de *55 °C*: nada de sol forte nem dentro do carro.\"",
+    "Revisor (rodada 1): aprovou — obs.: Story (cartão), precisão do número: os DADOS dizem \"~55 °C\" e o GUIA diz \"cerca de 55 °C\". O texto afirma \"acima de 55 °C\" como valor exato. Sugestão sem passar do limite de 18 palavras: \"Seque à sombra. O PLA deforma acima de *~55 °C*: evite sol forte e carro.\" | Story (cartão), clareza para quem não conhece o material: quem vê o cartão por 3 segundos pode não saber que PLA é o material da ferramenta. Considere \"Sua ferramenta é de PLA: deforma acima de *~55 °C*. Seque à sombra, longe do carro.\" (16 palavras). | Story (cartão), fluidez: \"nada de sol forte nem dentro do carro\" mistura um substantivo com uma locução de lugar e soa truncado. \"evite sol forte e carro fechado\" ou \"nem sol forte, nem carro\" lê melhor. | Rodízio dos stories: confirme que nenhum outro story avulso de hoje (9h, 12h30, 15h30) usa o tipo \"dica de cuidado\" ou a mídia \"cartao\". A estratégia proíbe repetir o tipo ou a mídia no mesmo dia."
+   ],
+   "previa": "relatorios/previas/2026-12-11/story-1530.jpg"
   }
  ]
 }

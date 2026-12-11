@@ -1,15 +1,21 @@
-## Programação de hoje — quarta, 09/12/2026
+## Programação de hoje — sexta, 11/12/2026
 
 | Horário | O quê |
 |---|---|
-| 09h00 | (horário já tinha passado quando a programação foi feita) |
-| 12h30 | (horário já tinha passado quando a programação foi feita) |
-| 15h30 | (horário já tinha passado quando a programação foi feita) |
-| **18h00** | **Reels · Rolos de textura** — "Uma volta do rolo: 90,5 mm de renda" + story do post |
+| 09h00 | Story · Detalhe da ferramenta: "A cada 90,5 mm, a estampa do rolo emenda sem costura." |
+| 12h30 | Story · Do catalogo: "8 cortadores + carimbos de Natal: R$ 69,90, sob encomenda em 48 h" |
+| 15h30 | Story · Dica de cuidado: "Seque à sombra. O PLA deforma acima de 55 °C: nada de sol forte nem dentro do carro." |
+| **18h00** | **Carrossel · marca / ateliê** — "Escolheu o código AL-? Pronto em 48 h" + story do post |
 
-**Tema do post:** Como usar o rolo Renda nordestina no guia: o rolo passa na placa, a estampa dá uma volta a cada 90,5 mm e emenda sem costura, com relevo de cerca de 1,5 mm.
+### Prévia dos stories
 
-**Por quê:** Satisfação visual da textura aparecendo é o que mais funciona em cerâmica. Também é conteúdo útil com número concreto. O rolo é autoral e fora do catálogo: sem preço, 'chama no WhatsApp'. As imagens são renders, não fotos. Mídias inéditas.
+| 09h00 | 12h30 | 15h30 |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/clau219/argila-lab-insta/main/relatorios/previas/2026-12-11/story-0900.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/argila-lab-insta/main/relatorios/previas/2026-12-11/story-1230.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/argila-lab-insta/main/relatorios/previas/2026-12-11/story-1530.jpg" width="200"> |
+
+**Tema do post:** Como encomendar a coleção de Natal: escolher pelo código AL-, mandar a lista pelo WhatsApp (84) 99201-8148 ou direct, produção sob encomenda em 48 h, rota semanal para Natal (RN), envio para todo o Brasil com rastreio, Pix ou cartão.
+
+**Por quê:** A dúvida de 'como pedir' tira atrito antes do Natal. Lembrar que tudo é sob encomenda ajuda o ceramista a pedir com antecedência. Não citar dia da rota nem valor de frete, que não foram definidos. 'Natal (RN)' sempre com o estado.
 
 **Foco da semana:** Manter a contagem regressiva da coleção de Natal (seg, qui, sáb), porque ceramistas precisam de tempo para produzir e queimar antes de 25/12. Esta semana também testa Reels contra carrossel e posts úteis (cuidados e processo) contra posts de produto, para formar a primeira linha de base com 7 posts.
 
@@ -18,10 +24,10 @@ O post das 18h ainda vai ser montado pela equipe (sem prévia hoje).
 ### Publicação automática
 Tudo acima já passou pelo revisor e pelo diretor de arte e **sai sozinho** nos horários. Para barrar o que ainda não saiu hoje, responda a esta Issue (ou ao e-mail) com **não**.
 
-### O que saiu ontem (08/12)
-- 01:32 · Story (bom-dia-do-atelie): "Bom dia. Uma volta do rolo, uma renda inteira na argila."
-- 03:14 · Story (detalhe-da-ferramenta): "Rolo padrão: relevo de 1,5 mm, 100 mm de comprimento"
-- 19:54 · Story (do-catalogo): "Rolo Flocos de Neve: R$ 59,90. Sob encomenda, pronto em 48 h."
-- 22:23 · Story (pergunta): "Que textura você poria num prato? Responde este story e conta qual rolo de textura escolheria."
+### O que saiu ontem (10/12)
+- 02:51 · Story (bom-dia-do-atelie): "Bom dia, ateliê. Uma passada do rolo, a textura inteira na placa."
+- 04:50 · Story (dica-de-cuidado): "Lave logo após o uso, com água morna e escova macia. Lava-louças não: o PLA deforma."
+- 06:20 · Reels: "Faltam 15 dias: o Natal em carimbo" — [ver](https://www.instagram.com/reel/Dgw0WZNopsF/)
+- 06:21 · Story (story): "Flocos ou ícones de Natal: qual carimbo você usaria primeiro?"
 
 Para pedir um post específico hoje: Actions → Instagram diário → Run workflow → campo "pedido".
