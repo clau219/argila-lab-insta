@@ -337,5 +337,17 @@
   ],
   "media_id": "18424315978081767",
   "slot": "2026-12-12 09:00"
+ },
+ {
+  "data": "2026-12-12T04:48:11.318700-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-cuidado",
+  "gancho": "Ferramenta de PLA deforma acima de cerca de *55 °C*. Seque à sombra, longe do carro.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18394473115230148",
+  "slot": "2026-12-12 09:00"
  }
 ]
