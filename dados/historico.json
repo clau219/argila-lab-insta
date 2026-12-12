@@ -325,5 +325,17 @@
    "embalagem-kit-sacola.jpg"
   ],
   "media_id": "18166629151494479"
+ },
+ {
+  "data": "2026-12-12T01:55:26.859438-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: bom-dia-do-atelie",
+  "gancho": "Bom dia, ateliê. Uma volta do rolo, *renda* na argila.",
+  "midias": [
+   "rolo-renda-uso.jpg"
+  ],
+  "media_id": "18424315978081767",
+  "slot": "2026-12-12 09:00"
  }
 ]
