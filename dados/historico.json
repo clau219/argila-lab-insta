@@ -349,5 +349,17 @@
   ],
   "media_id": "18394473115230148",
   "slot": "2026-12-12 09:00"
+ },
+ {
+  "data": "2026-12-12T06:53:47.645313-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: do-catalogo",
+  "gancho": "Rolo Floresta de Pinheiros: R$ 59,90, *48 h*. WhatsApp (84) 99201-8148",
+  "midias": [
+   "rolo-floresta-de-pinheiros.jpg"
+  ],
+  "media_id": "18081556967740894",
+  "slot": "2026-12-12 09:00"
  }
 ]
