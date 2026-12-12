@@ -164,8 +164,8 @@
   "metricas": {
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 29,
-   "views": 39,
+   "reach": 31,
+   "views": 44,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -242,8 +242,8 @@
   "metricas": {
    "curtidas": 2,
    "comentarios": 0,
-   "reach": 15,
-   "views": 23,
+   "reach": 16,
+   "views": 24,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2
@@ -272,10 +272,7 @@
   ],
   "media_id": "18489845149117038",
   "slot": "2026-12-11 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-11T06:23:46.163174-03:00",
@@ -288,10 +285,7 @@
   ],
   "media_id": "18135559345832434",
   "slot": "2026-12-11 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-11T07:55:01.392272-03:00",
@@ -313,7 +307,16 @@
   ],
   "media_id": "18102215714122425",
   "permalink": "https://www.instagram.com/p/Dgzj9z6EcE3/",
-  "do_plano": null
+  "do_plano": null,
+  "metricas": {
+   "curtidas": 3,
+   "comentarios": 0,
+   "reach": 14,
+   "views": 25,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 3
+  }
  },
  {
   "data": "2026-12-11T07:55:10.066886-03:00",
@@ -324,7 +327,8 @@
   "midias": [
    "embalagem-kit-sacola.jpg"
   ],
-  "media_id": "18166629151494479"
+  "media_id": "18166629151494479",
+  "metricas": {}
  },
  {
   "data": "2026-12-12T01:55:26.859438-03:00",
@@ -336,7 +340,11 @@
    "rolo-renda-uso.jpg"
   ],
   "media_id": "18424315978081767",
-  "slot": "2026-12-12 09:00"
+  "slot": "2026-12-12 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-12T04:48:11.318700-03:00",
@@ -348,7 +356,11 @@
    "cartao"
   ],
   "media_id": "18394473115230148",
-  "slot": "2026-12-12 09:00"
+  "slot": "2026-12-12 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-12T06:53:47.645313-03:00",
@@ -360,6 +372,40 @@
    "rolo-floresta-de-pinheiros.jpg"
   ],
   "media_id": "18081556967740894",
-  "slot": "2026-12-12 09:00"
+  "slot": "2026-12-12 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-12T08:03:29.742884-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Processo",
+  "gancho": "Faltam *13 dias* para a bola de Natal",
+  "legenda": "Faltam 13 dias para o Natal. A bola de Natal em cerâmica pede tempo: gesso, fundição e queima. Por isso ela começa agora.\n\nComo o molde funciona:\n1. Monte as 3 partes. Encaixes de alinhamento e travas seguram tudo no lugar.\n2. Vaze o gesso. O molde em PLA dá a forma de gesso.\n3. Use a forma de gesso",
+  "midias": [
+   "molde-bola-lisa.jpg",
+   "molde-bola-torcida.jpg",
+   "molde-bola-facetada.jpg",
+   "cartao",
+   "cartao",
+   "cartao"
+  ],
+  "media_id": "18116688359147180",
+  "permalink": "https://www.instagram.com/reel/Dg2JrvPyKbc/",
+  "do_plano": null
+ },
+ {
+  "data": "2026-12-12T08:03:37.455601-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Lisa, torcida ou facetada: qual bola de Natal você vazaria *primeiro*?",
+  "midias": [
+   "molde-bola-torcida.jpg"
+  ],
+  "media_id": "17916766299657518"
  }
 ]
