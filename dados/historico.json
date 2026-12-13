@@ -164,8 +164,8 @@
   "metricas": {
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 31,
-   "views": 44,
+   "reach": 32,
+   "views": 45,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -242,8 +242,8 @@
   "metricas": {
    "curtidas": 2,
    "comentarios": 0,
-   "reach": 16,
-   "views": 24,
+   "reach": 17,
+   "views": 25,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2
@@ -312,7 +312,7 @@
    "curtidas": 3,
    "comentarios": 0,
    "reach": 14,
-   "views": 25,
+   "views": 26,
    "saved": 0,
    "shares": 0,
    "total_interactions": 3
@@ -341,10 +341,7 @@
   ],
   "media_id": "18424315978081767",
   "slot": "2026-12-12 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-12T04:48:11.318700-03:00",
@@ -357,10 +354,7 @@
   ],
   "media_id": "18394473115230148",
   "slot": "2026-12-12 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-12T06:53:47.645313-03:00",
@@ -395,7 +389,16 @@
   ],
   "media_id": "18116688359147180",
   "permalink": "https://www.instagram.com/reel/Dg2JrvPyKbc/",
-  "do_plano": null
+  "do_plano": null,
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 82,
+   "views": 96,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  }
  },
  {
   "data": "2026-12-12T08:03:37.455601-03:00",
@@ -406,7 +409,11 @@
   "midias": [
    "molde-bola-torcida.jpg"
   ],
-  "media_id": "17916766299657518"
+  "media_id": "17916766299657518",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-13T00:39:37.656367-03:00",
@@ -418,7 +425,11 @@
    "rolo-guia-montado.jpg"
   ],
   "media_id": "18099801686145863",
-  "slot": "2026-12-13 09:00"
+  "slot": "2026-12-13 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-13T03:02:17.961301-03:00",
@@ -430,7 +441,11 @@
    "carimbo-marca-argila-lab.jpg"
   ],
   "media_id": "18017664314972170",
-  "slot": "2026-12-13 09:00"
+  "slot": "2026-12-13 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-13T04:42:17.115873-03:00",
@@ -442,6 +457,35 @@
    "cartao"
   ],
   "media_id": "17919534363484324",
-  "slot": "2026-12-13 09:00"
+  "slot": "2026-12-13 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-13T06:03:59.635316-03:00",
+  "tipo": "post",
+  "formato": "foto",
+  "pilar": "Pergunta ao seguidor",
+  "gancho": "Qual destes *12 perfis* você usaria primeiro?",
+  "legenda": "Domingo de pergunta, de ateliê para ateliê.\n\nNa imagem (render 3D) estão 12 discos de extrusora, cada um com um perfil diferente, como triângulo, gota, meia-lua, flor, hexágono e anel. São formas geométricas e vazadas para extrusora de argila.\n\nSe amanhã você só pudesse colocar um deles na extrusora",
+  "midias": [
+   "extrusora-discos.jpg"
+  ],
+  "media_id": "18102520781396538",
+  "permalink": "https://www.instagram.com/p/Dg4g19Cj6sl/",
+  "do_plano": null
+ },
+ {
+  "data": "2026-12-13T06:04:17.715326-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo: qual dos 12 discos de *extrusora* você usaria primeiro?",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18108192272638757"
  }
 ]
