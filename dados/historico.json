@@ -407,5 +407,17 @@
    "molde-bola-torcida.jpg"
   ],
   "media_id": "17916766299657518"
+ },
+ {
+  "data": "2026-12-13T00:39:37.656367-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-ferramenta",
+  "gancho": "Estampa do rolo emenda sem costura: uma volta a cada *90,5 mm*",
+  "midias": [
+   "rolo-guia-montado.jpg"
+  ],
+  "media_id": "18099801686145863",
+  "slot": "2026-12-13 09:00"
  }
 ]
