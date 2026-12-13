@@ -431,5 +431,17 @@
   ],
   "media_id": "18017664314972170",
   "slot": "2026-12-13 09:00"
+ },
+ {
+  "data": "2026-12-13T04:42:17.115873-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: entrega",
+  "gancho": "Produção sob encomenda em *48 h*. Rota semanal para Natal (RN) e envio para todo o Brasil.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "17919534363484324",
+  "slot": "2026-12-13 09:00"
  }
 ]
