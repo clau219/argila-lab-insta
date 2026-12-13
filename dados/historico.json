@@ -419,5 +419,17 @@
   ],
   "media_id": "18099801686145863",
   "slot": "2026-12-13 09:00"
+ },
+ {
+  "data": "2026-12-13T03:02:17.961301-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: processo-do-dia",
+  "gancho": "Relevo *espelhado* no carimbo: a marca sai legível na argila.",
+  "midias": [
+   "carimbo-marca-argila-lab.jpg"
+  ],
+  "media_id": "18017664314972170",
+  "slot": "2026-12-13 09:00"
  }
 ]

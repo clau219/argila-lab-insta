@@ -152,3 +152,7 @@
 {"quando": "2026-12-12T23:03:50-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 3446, "cache_lido": 18760, "cache_gravado": 0, "saida": 2907, "usd": 0.0757}
 {"quando": "2026-12-13T00:38:39-03:00", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 27096, "cache_lido": 0, "cache_gravado": 19051, "saida": 153, "usd": 0.1033}
 {"quando": "2026-12-13T00:38:48-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1581, "cache_lido": 0, "cache_gravado": 18760, "saida": 758, "usd": 0.1153}
+{"quando": "2026-12-13T03:01:07-03:00", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 27180, "cache_lido": 0, "cache_gravado": 19051, "saida": 152, "usd": 0.1035}
+{"quando": "2026-12-13T03:01:16-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1592, "cache_lido": 0, "cache_gravado": 18760, "saida": 895, "usd": 0.1181}
+{"quando": "2026-12-13T03:01:18-03:00", "quem": "redator de stories", "modelo": "claude-sonnet-5-5", "entrada": 27560, "cache_lido": 19051, "cache_gravado": 0, "saida": 149, "usd": 0.0585}
+{"quando": "2026-12-13T03:01:26-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 1589, "cache_lido": 18760, "cache_gravado": 0, "saida": 692, "usd": 0.0239}
