@@ -499,5 +499,17 @@
   ],
   "media_id": "18124004450098402",
   "slot": "2026-12-14 09:00"
+ },
+ {
+  "data": "2026-12-14T05:09:30.752774-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: do-catalogo",
+  "gancho": "Rolo Flocos de Neve: *R$ 59,90*, em 48 h. WhatsApp (84) 99201-8148",
+  "midias": [
+   "rolo-flocos-de-neve.jpg"
+  ],
+  "media_id": "17918064279284322",
+  "slot": "2026-12-14 09:00"
  }
 ]
