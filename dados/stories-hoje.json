@@ -1,48 +1,26 @@
 {
- "data": "2026-12-12",
+ "data": "2026-12-13",
  "stories": [
   {
-   "tipo": "bom-dia-do-atelie",
-   "porque": "Sábado de manhã pede um story leve e bonito; mostra o rolo Renda nordestina em uso na argila, sem repetir o tipo nem a mídia de ontem e sem antecipar o Reels das 18h.",
-   "midia": "rolo-renda-uso.jpg",
-   "rotulo": "",
-   "texto": "Bom dia, ateliê. Uma volta do rolo, *renda* na argila.",
    "horario": "09:00",
-   "ata": [
-    "Redator de stories: bom-dia-do-atelie · \"Bom dia, ateliê. Uma volta do rolo e a *renda* fica na argila.\"",
-    "Revisor (rodada 1): REPROVOU — Story (texto): 13 palavras ('Bom dia, ateliê. Uma volta do rolo e a *renda* fica na argila.'), acima do limite de 12 para story com imagem. Corte para até 12 e mantenha só uma ênfase. Exemplo de 10 palavras: 'Bom dia, ateliê. Uma volta do rolo, *renda* na argila.'",
-    "Redator reescreveu: \"Bom dia, ateliê. Uma volta do rolo, *renda* na argila.\"",
-    "Revisor (rodada 2): aprovou — obs.: Story: a imagem rolo-renda-uso.jpg é horizontal (2100x1400) e o story é vertical. Confira se o recorte mantém o rolo e a faixa de textura visíveis e se o texto não cobre a marca na placa. | Story: dá para trocar o adjetivo implícito por um número concreto do guia, como pede a voz da marca. Exemplo: 'Bom dia, ateliê. Uma volta do rolo: *90,5 mm* de renda.' São 11 palavras, dentro do limite de 12. | Story: 'renda' sozinha funciona, mas 'renda nordestina' dá identidade ao modelo, que é um dos dois renders exclusivos. Exemplo: 'Bom dia, ateliê. Uma volta do rolo, *renda nordestina* na argila.' São 11 palavras. | Story: o bom dia não tem canal de encomenda. Se o sticker ou o rodapé permitir, inclua 'WhatsApp (84) 99201-8148' (CTA de story dos DADOS). Para este modelo, que não está no catálogo, use 'chama no WhatsApp'. Não cite preço."
-   ],
-   "previa": "relatorios/previas/2026-12-12/story-0900.jpg"
+   "tipo": "-",
+   "midia": "",
+   "texto": "",
+   "passou": true
   },
   {
-   "tipo": "do-catalogo",
-   "porque": "Meio-dia de sábado, Natal a 13 dias: um item da coleção natalina com preço exato, sem repetir o tipo e a mídia do story das 9h nem os moldes do post das 18h.",
-   "midia": "cortador-arvore-de-natal-classica.jpg",
-   "rotulo": "",
-   "texto": "Cortador de árvore de Natal + carimbo: *R$ 29,90*. WhatsApp (84) 99201-8148",
    "horario": "12:30",
-   "ata": [
-    "Redator de stories: do-catalogo · \"Cortador e carimbo de árvore de Natal: *R$ 29,90*. Sob encomenda em 48 h. WhatsApp (84) 99201-8148\"",
-    "Revisor (rodada 1): REPROVOU — Story (texto): cerca de 17 palavras, acima do limite de 12 para story. Corte para no máximo 12. Opção A, com o canal: \"Cortador de árvore de Natal + carimbo: *R$ 29,90*. WhatsApp (84) 99201-8148\" (11 palavras). Opção B, com o prazo: \"Cortador + carimbo de árvore de Natal: *R$ 29,90*, pronto em 48 h\" (12 palavras). Na opção B, o WhatsApp vai num sticker de link ou de menção, fora do texto de tela.",
-    "Redator reescreveu: \"Cortador de árvore de Natal + carimbo: *R$ 29,90*. WhatsApp (84) 99201-8148\"",
-    "Revisor (rodada 2): aprovou — obs.: O texto tem cerca de 11 a 12 palavras, no limite do story. Se quiser incluir o prazo, que o pilar Do catálogo pede junto com o preço, troque o número do WhatsApp pelo prazo e deixe o contato na figurinha ou no link do story. Exemplo: \"Cortador e carimbo de árvore de Natal: *R$ 29,90*, pronto em 48 h\". Outra opção é manter o número e encurtar o nome: \"Árvore de Natal, cortador + carimbo: *R$ 29,90*. WhatsApp (84) 99201-8148\". | Para ficar mais técnico e no tom da marca, dá para citar um dado concreto da descrição do catálogo, como \"carimbo interno coordenado\" ou \"pinheiro em camadas\", desde que o texto não passe de 12 palavras. | Como a coleção de Natal pede antecedência, vale lembrar o tempo de queima em outro story do dia ou na legenda do post. Use só fatos dos dados, sem inventar prazo de queima."
-   ],
-   "previa": "relatorios/previas/2026-12-12/story-1230.jpg"
+   "tipo": "-",
+   "midia": "",
+   "texto": "",
+   "passou": true
   },
   {
-   "tipo": "dica-de-cuidado",
-   "porque": "Sábado à tarde, um cartão útil e salvável sobre calor e PLA, que ainda não saiu hoje e dá respiro entre o catálogo de Natal e o post de moldes das 18h.",
-   "midia": "cartao",
-   "rotulo": "Cuidado com o PLA",
-   "texto": "O PLA deforma acima de *55 °C*. Seque a ferramenta à sombra e não deixe no carro.",
    "horario": "15:30",
-   "ata": [
-    "Redator de stories: dica-de-cuidado · \"O PLA deforma acima de *55 °C*. Seque a ferramenta à sombra e não deixe no carro.\"",
-    "Revisor (rodada 1): aprovou — obs.: Precisão do número: os DADOS dizem 'acima de ~55 °C' e o GUIA diz 'acima de cerca de 55 °C'. O cartão tira o 'cerca de' e deixa o limite exato demais. Sugestão sem passar de 18 palavras: 'O PLA deforma perto de *55 °C*. Seque a ferramenta à sombra e não deixe no carro.' | Clareza para quem não conhece a marca: 'PLA' fica solto, e o leitor pode não saber que é o material da ferramenta. Ligue o termo à peça, por exemplo: 'Sua ferramenta é de PLA: deforma perto de *55 °C*. Seque à sombra, longe do carro.' (17 palavras). | O cuidado original cita 'sol forte' e 'carro'. O cartão cobre o carro e a sombra. Se couber, 'longe do sol forte e do carro' deixa a dica mais completa e mais fiel aos DADOS."
-   ],
-   "previa": "relatorios/previas/2026-12-12/story-1530.jpg"
+   "tipo": "-",
+   "midia": "",
+   "texto": "",
+   "passou": true
   }
  ]
 }
