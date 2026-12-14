@@ -487,5 +487,17 @@
    "cartao"
   ],
   "media_id": "18108192272638757"
+ },
+ {
+  "data": "2026-12-14T00:01:23.143608-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: bom-dia-do-atelie",
+  "gancho": "Bom dia, ateliê. Uma volta do rolo, uma *renda* inteira na placa.",
+  "midias": [
+   "rolo-renda-uso.jpg"
+  ],
+  "media_id": "18124004450098402",
+  "slot": "2026-12-14 09:00"
  }
 ]
