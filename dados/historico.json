@@ -576,5 +576,17 @@
   ],
   "media_id": "17983610543922078",
   "slot": "2026-12-15 09:00"
+ },
+ {
+  "data": "2026-12-15T11:20:15.092321-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: entrega",
+  "gancho": "Sob encomenda, produzido em *48 h*. Rota semanal para Natal (RN). WhatsApp (84) 99201-8148",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "17932694562430710",
+  "slot": "2026-12-15 12:30"
  }
 ]
