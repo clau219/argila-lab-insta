@@ -1,103 +1,100 @@
 {
- "foco_da_semana": "Manter a contagem regressiva da coleção de Natal (seg, qui, sáb), porque ceramistas precisam de tempo para produzir e queimar antes de 25/12. Esta semana também testa Reels contra carrossel e posts úteis (cuidados e processo) contra posts de produto, para formar a primeira linha de base com 7 posts.",
+ "foco_da_semana": "Faltam 10 dias para o Natal. A semana vai testar o que o analista apontou: dois Reels de processo em dias úteis (quarta e sexta), para separar o efeito do tema do efeito do sábado, e o carrossel de Cuidados com CTA de salvamento, que ainda está pendente. A coleção natalina segue com mídias ainda não usadas, e na segunda abrimos a pauta pós-25/12.",
  "dias": [
   {
-   "data": "2026-12-07",
-   "formato": "reels",
-   "pilar": "Peça pronta",
-   "linha": "cortador",
-   "tema": "Kit 13 Cortadores + Carimbos Vila de Natal (R$ 89,90): silhuetas com carimbo interno, fio de 0,30 mm e aba de 5 mm, mais cortadores natalinos do mesmo catálogo.",
-   "gancho_sugerido": "Faltam *18 dias*: a vila cabe numa placa",
-   "midias_sugeridas": [
-    "cortador-vila-de-natal.jpg",
-    "cortador-arvores-e-gnomos.jpg",
-    "cortador-arvore-de-natal-classica.jpg"
-   ],
-   "porque": "Continua a série 'Faltam X dias' (hipótese 4 do analista) e serve ao Natal: avisar cedo dá tempo de produzir e queimar. É o primeiro Reels da conta, para comparar com o carrossel de 06/12. Mídias inéditas. Preço só sobre a imagem do Kit Vila de Natal."
-  },
-  {
-   "data": "2026-12-08",
+   "data": "2026-12-15",
    "formato": "carrossel",
    "pilar": "Cuidados",
    "linha": "marca",
-   "tema": "4 cuidados com a ferramenta de PLA: lavar logo após o uso com água morna e escova macia (sem lava-louças), secar à sombra, amido de milho se a argila grudar e guardar no saquinho de algodão.",
-   "gancho_sugerido": "PLA deforma acima de *55 °C*",
+   "tema": "Os 4 cuidados com a ferramenta de PLA: lavar logo após o uso (água morna e escova macia, sem lava-louças), secar à sombra (deforma acima de ~55 °C), amido de milho se a argila grudar e guardar no saquinho.",
+   "gancho_sugerido": "Sua ferramenta odeia *sol forte*",
    "midias_sugeridas": [
-    "cartao",
-    "embalagem-kit-sacola.jpg"
+    "cartao"
    ],
-   "porque": "Testa o pilar educativo (hipótese 6), que tende a gerar salvamentos. Todos os fatos vêm de cuidados_com_a_ferramenta e do guia. Fecha com o saquinho do kit de entrega e o CTA 'salva para a sua próxima fornada'."
+   "porque": "Este carrossel ficou pendente desde 08/12 e é a prioridade nº 7 do analista: testa se conteúdo útil gera salvamento. Use o CTA \"salva para a sua próxima fornada\" e registre o CTA usado. São cartões com uma ideia cada, todos tirados de cuidados_com_a_ferramenta. Na legenda, pode citar \"faltam 10 dias\" para manter a série."
   },
   {
-   "data": "2026-12-09",
+   "data": "2026-12-16",
    "formato": "reels",
    "pilar": "Processo",
    "linha": "rolo",
-   "tema": "Como usar o rolo Renda nordestina no guia: o rolo passa na placa, a estampa dá uma volta a cada 90,5 mm e emenda sem costura, com relevo de cerca de 1,5 mm.",
-   "gancho_sugerido": "Uma volta do rolo: *90,5 mm* de renda",
+   "tema": "Do cilindro à placa: o rolo Polvo (100 mm, relevo de 1,5 mm, estampa que emenda sem costura) montado no guia e a textura que ele deixa. Fecha com uma pergunta ao seguidor: polvo ou renda?",
+   "gancho_sugerido": "O polvo que cabe em *100 mm*",
    "midias_sugeridas": [
-    "rolo-renda-uso.jpg",
-    "rolo-guia-montado.jpg",
-    "rolo-renda-textura-argila.jpg",
-    "rolo-renda-pecas.jpg"
+    "rolo-polvo-montado.jpg",
+    "rolo-polvo-cilindro.jpg",
+    "rolo-polvo-textura-argila.jpg",
+    "cartao"
    ],
-   "porque": "Satisfação visual da textura aparecendo é o que mais funciona em cerâmica. Também é conteúdo útil com número concreto. O rolo é autoral e fora do catálogo: sem preço, 'chama no WhatsApp'. As imagens são renders, não fotos. Mídias inéditas."
+   "porque": "É o 1º dos 2 Reels de processo em dia útil: os de Processo tiveram 32 e 93 de alcance, contra 16 e 17 dos Reels Do catálogo. A pergunta volta num post que alcança mais, como pede o aprendizado 8. As imagens do Polvo estão quase sem uso. Use na capa rolo-polvo-montado.jpg (as outras duas têm baixa resolução). O Polvo não tem preço publicado: \"chama no WhatsApp\". Chamar de render 3D, nunca de foto."
   },
   {
-   "data": "2026-12-10",
+   "data": "2026-12-17",
+   "formato": "carrossel",
+   "pilar": "Do catálogo",
+   "linha": "rolo",
+   "tema": "Três rolos natalinos para placas de argila: Natal Clássico II, Natal Clássico III e Ponto Tricô Contínuo, cada um com medida e R$ 59,90 sobre a própria imagem, mais o Guia para Rolos (R$ 40,00) e o prazo de 48 h.",
+   "gancho_sugerido": "Faltam *8 dias*: três rolos natalinos",
+   "midias_sugeridas": [
+    "rolo-natal-classico-ii.jpg",
+    "rolo-natal-classico-iii.jpg",
+    "rolo-ponto-trico-continuo.jpg",
+    "rolo-guia-para-rolos-de-textura-ceramica.jpg"
+   ],
+   "porque": "Mantém a coleção de Natal com 3 rolos que nunca foram usados e continua a série \"Faltam X dias\", sem contar com ela para gerar alcance. O carrossel tem 2,1 views por pessoa, então vale manter. A legenda lembra que o ceramista precisa de tempo para produzir e queimar. Não citar data-limite de pedido sem confirmação do dono: pedir essa data a ele hoje, para a \"última chamada\"."
+  },
+  {
+   "data": "2026-12-18",
+   "formato": "reels",
+   "pilar": "Processo",
+   "linha": "carimbo",
+   "tema": "Como um carimbo é desenhado para sair limpo: relevo espelhado de 4 mm sobre placa de 3 mm, paredes com saída de 5°, topo R 0,2, filete R 0,8 e furos de respiro de Ø 1 mm contra o efeito ventosa. No fim, o carimbo com o logo do ateliê (preço sob consulta).",
+   "gancho_sugerido": "Furos de *1 mm* contra a ventosa",
+   "midias_sugeridas": [
+    "carimbo-marca-argila-lab.jpg",
+    "cartao"
+   ],
+   "porque": "É o 2º Reels de processo em dia útil, para confirmar se o que traz alcance é a ferramenta explicada em uso, e não o sábado. Todos os números vêm de marca.json, um por cena. Leva para o carimbo personalizado: \"chama no WhatsApp\". Mostrar só o carimbo da própria marca, nunca carimbo de cliente sem autorização."
+  },
+  {
+   "data": "2026-12-19",
    "formato": "reels",
    "pilar": "Do catálogo",
    "linha": "carimbo",
-   "tema": "Carimbos da coleção de Natal: Kit 10 Carimbos Redondos Clássicos 7 cm com 10 aros (R$ 74,90), Kit 12 Intercambiáveis Flocos (R$ 49,90), Cubo 6 Faces + Rolinho Natal II (R$ 59,90) e Kit 16 Ícones de Natal (R$ 69,90).",
-   "gancho_sugerido": "Faltam *15 dias*: 10 carimbos de 7 cm",
+   "tema": "Carimbos natalinos para montar uma vila e decorar: Kit 25 Carimbos Modulares Casinhas e Janelas (R$ 69,90), Kit 9 Carimbos com Cabo Flocos de Neve (R$ 54,90) e Kit 16 Ícones de Natal (R$ 69,90), cada preço sobre a própria imagem, prontos em 48 h.",
+   "gancho_sugerido": "Uma vila inteira em *25 carimbos*",
    "midias_sugeridas": [
-    "carimbo-classicos-7-cm.jpg",
-    "carimbo-flocos.jpg",
-    "carimbo-natal-ii.jpg",
+    "carimbo-casinhas-e-janelas.jpg",
+    "carimbo-flocos-de-neve-2.jpg",
     "carimbo-icones-de-natal.jpg"
    ],
-   "porque": "Segundo post da contagem regressiva na semana, para comparar dentro da série. Serve ao Natal: os carimbos são da coleção. Cada preço vai só sobre a imagem do próprio kit, e prazo de 48 h. A linha de carimbos ainda não tinha aparecido."
+   "porque": "É um Reels Do catálogo num sábado, de propósito. Se alcançar perto de 93, o sábado pesa; se ficar perto da mediana de 17, o que destacou o post de 12/12 foi o tema e o processo. Usa 2 mídias inéditas e continua a série (faltam 6 dias, na legenda). Registrar o dia e a hora da publicação."
   },
   {
-   "data": "2026-12-11",
-   "formato": "carrossel",
-   "pilar": "Como encomendar",
-   "linha": "marca",
-   "tema": "Como encomendar a coleção de Natal: escolher pelo código AL-, mandar a lista pelo WhatsApp (84) 99201-8148 ou direct, produção sob encomenda em 48 h, rota semanal para Natal (RN), envio para todo o Brasil com rastreio, Pix ou cartão.",
-   "gancho_sugerido": "Escolheu o código AL-? Pronto em *48 h*",
+   "data": "2026-12-20",
+   "formato": "foto",
+   "pilar": "Bastidores",
+   "linha": "embalagem",
+   "tema": "O que chega na encomenda: sacola kraft com o adesivo terracota, saquinho de algodão para guardar a ferramenta, cartão com QR e cartão de agradecimento com as dicas de cuidado no verso.",
+   "gancho_sugerido": "Do arquivo à *sacola kraft*",
    "midias_sugeridas": [
-    "cartao",
     "embalagem-kit-sacola.jpg"
    ],
-   "porque": "A dúvida de 'como pedir' tira atrito antes do Natal. Lembrar que tudo é sob encomenda ajuda o ceramista a pedir com antecedência. Não citar dia da rota nem valor de frete, que não foram definidos. 'Natal (RN)' sempre com o estado."
+   "porque": "Serve à data do Natal, como presente para quem faz cerâmica: mostra a ferramenta já embalada, sem prometer prazo de entrega. É a foto única da semana, num domingo, dia mais leve. Liga com o carrossel de Cuidados (o cartão traz as dicas). Usar só a versão sacola: a caixa é fase 2. Chamar de mockup 3D. Se citar entrega: rota semanal para Natal (RN) e envio com rastreio para todo o Brasil, sem dia da rota nem valor de frete."
   },
   {
-   "data": "2026-12-12",
+   "data": "2026-12-21",
    "formato": "reels",
-   "pilar": "Processo",
+   "pilar": "Peça pronta",
    "linha": "molde",
-   "tema": "Moldes para gesso/barbotina Bola Lisa, Torcida e Facetada (R$ 79,90 cada, 3 partes + travas): montar o molde, vazar o gesso e usar a forma na fundição com barbotina; fecha com a Pinça de Esmaltação para Bolas de Natal (R$ 24,90).",
-   "gancho_sugerido": "Faltam *13 dias*: bolas em 3 partes",
+   "tema": "O kit de moldes de alças com 5 perfis (arco, domo, redondo, retangular e triângulo): uma base, cinco formatos de alça para as canecas do próximo ano.",
+   "gancho_sugerido": "Cinco perfis de alça, um *kit*",
    "midias_sugeridas": [
-    "molde-bola-lisa.jpg",
-    "molde-bola-torcida.jpg",
-    "molde-bola-facetada.jpg",
-    "pinca-pinca-de-esmaltacao-interna-para-bolas-de-natal.jpg"
+    "molde-alcas-kit.jpg",
+    "cartao"
    ],
-   "porque": "Terceiro post da contagem. Serve ao Natal: as bolas precisam de gesso, fundição e queima, então quanto antes melhor. O pilar é processo, com 'como funciona' só pelas descrições do catálogo. Preço sobre a imagem de cada molde. Sábado em outro horário (hipótese 9)."
-  },
-  {
-   "data": "2026-12-13",
-   "formato": "foto",
-   "pilar": "Pergunta ao seguidor",
-   "linha": "extrusora",
-   "tema": "Os 12 perfis de disco de extrusora (triângulo, gota, meia-lua, flor, hexágono, anel): pergunta qual o seguidor usaria primeiro, sem preço, porque a imagem não é a do item do catálogo.",
-   "gancho_sugerido": "Qual destes *12 perfis* você usaria?",
-   "midias_sugeridas": [
-    "extrusora-discos.jpg"
-   ],
-   "porque": "Domingo leve, para puxar comentários e formar a linha de base de interação. Fecha o rodízio de linhas com a extrusora, ainda inédita. Não citar o preço da Extrusora + 30 Discos sobre este render, porque não é o mesmo produto: 'chama no WhatsApp'."
+   "porque": "Abre a pauta pós-25/12, que o analista pediu para planejar já nesta semana: faltando 4 dias, quase não há tempo de produzir e queimar peças natalinas, então começamos a falar de peças de uso para janeiro. A mídia nunca foi usada e a linha de moldes fora das bolas também não. O kit não tem preço no catálogo: \"chama no WhatsApp\". Não confundir com o Kit Molde de Canecas + Alças, que é outro produto."
   }
  ],
- "criada_em": "2026-12-06T10:47:48.124101-03:00"
+ "criada_em": "2026-12-15T06:58:03.481458-03:00"
 }

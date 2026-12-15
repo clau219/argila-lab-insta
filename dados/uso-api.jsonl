@@ -203,3 +203,5 @@
 {"quando": "2026-12-15T04:40:31-03:00", "quem": "redator", "modelo": "claude-opus-5-5", "entrada": 30953, "cache_lido": 19570, "cache_gravado": 0, "saida": 1687, "usd": 0.1615}
 {"quando": "2026-12-15T04:40:49-03:00", "quem": "revisor", "modelo": "claude-opus-5-5", "entrada": 2894, "cache_lido": 18760, "cache_gravado": 0, "saida": 1977, "usd": 0.0549}
 {"quando": "2026-12-15T04:40:53-03:00", "quem": "diretor de arte", "modelo": "claude-sonnet-5-5", "entrada": 31950, "cache_lido": 0, "cache_gravado": 0, "saida": 279, "usd": 0.0667}
+{"quando": "2026-12-15T06:57:01-03:00", "quem": "analista", "modelo": "claude-opus-5-5", "entrada": 6571, "cache_lido": 0, "cache_gravado": 0, "saida": 9874, "usd": 0.2238}
+{"quando": "2026-12-15T06:58:03-03:00", "quem": "estrategista", "modelo": "claude-opus-5-5", "entrada": 29367, "cache_lido": 0, "cache_gravado": 19609, "saida": 6286, "usd": 0.3412}

@@ -464,8 +464,8 @@
   "metricas": {
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 10,
-   "views": 18,
+   "reach": 13,
+   "views": 22,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -494,10 +494,7 @@
   ],
   "media_id": "18124004450098402",
   "slot": "2026-12-14 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-14T05:09:30.752774-03:00",
@@ -510,10 +507,7 @@
   ],
   "media_id": "17918064279284322",
   "slot": "2026-12-14 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-14T06:33:37.165886-03:00",
@@ -532,7 +526,16 @@
   ],
   "media_id": "18006427280806359",
   "permalink": "https://www.instagram.com/reel/Dg7I-oZxcXe/",
-  "do_plano": null
+  "do_plano": null,
+  "metricas": {
+   "curtidas": 2,
+   "comentarios": 0,
+   "reach": 16,
+   "views": 18,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2
+  }
  },
  {
   "data": "2026-12-14T06:33:47.296703-03:00",
@@ -543,7 +546,8 @@
   "midias": [
    "cortador-classicos-de-natal.jpg"
   ],
-  "media_id": "18092086325546729"
+  "media_id": "18092086325546729",
+  "metricas": {}
  },
  {
   "data": "2026-12-15T06:15:26.641757-03:00",
@@ -555,6 +559,10 @@
    "rolo-mao-renda.jpg"
   ],
   "media_id": "17996007828087823",
-  "slot": "2026-12-15 09:00"
+  "slot": "2026-12-15 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  }
 ]

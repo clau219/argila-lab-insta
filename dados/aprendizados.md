@@ -1,16 +1,16 @@
-Atualizado em 07/12/2026.
+Atualizado em 15/12/2026.
 
-# Aprendizados – @argila_lab (atualizado em 07/12/2026)
+# Aprendizados – @argila_lab (atualizado em 15/12/2026)
 
-Temos 1 post, medido cerca de 24h após a publicação. Tudo abaixo continua sendo **hipótese**, exceto as correções de fato (itens 2 e 10).
+Temos 7 posts (06 a 14/12). Ainda é pouco: quase tudo abaixo é **hipótese**.
 
-1. **Medir só depois de 48–72h (mantido).** O carrossel de 06/12 foi medido com cerca de 24h. Ele deve ser remedido no próximo relatório antes de entrar na linha de base.
-2. **CORRIGIDO: o alcance zerado era atraso, não falta de permissão.** Com cerca de 24h já apareceram 31 de alcance e 71 views, então as permissões de insights estão funcionando. Se algum número vier 0 com curtidas, esperar 24h antes de investigar.
-3. **Primeiro ponto da linha de base (provisório).** Carrossel de produto com ~24h: 31 de alcance, 71 views, 5 curtidas, 0 salvamentos, 0 compartilhamentos e 0 comentários. As interações totais somam 6, mas só 5 estão explicadas pelas métricas detalhadas. Não interpretar essa diferença.
-4. **Hipótese: a série "Faltam X dias" gera recorrência (mantida).** Temos o primeiro ponto (19 dias = 31 de alcance). Comparar com os posts de 18, 15 e 13 dias desta semana.
-5. **Hipótese: formato (mantida, teste começa agora).** O carrossel teve cerca de 2,3 views por pessoa, o que sugere que as pessoas passaram pelos slides. Comparar alcance e views dos Reels de 07/12, 09/12, 10/12 e 12/12 com o carrossel de 06/12.
-6. **Hipótese: pilar útil gera salvamento (reforçada pela ausência).** O post de produto teve 0 salvamentos. Verificar se "Cuidados" (08/12) e "Processo" (09/12 e 12/12) saem do zero.
-7. **Nova hipótese: sem pedido explícito, não há comentário nem salvamento.** Testar CTAs diretos ("salva para a sua próxima fornada", pergunta no domingo 13/12) e registrar qual CTA cada post usou.
-8. **Volume mínimo: 3 posts por semana (mantido).** A pauta de 07 a 13/12 prevê 7 posts, o que é suficiente para a primeira comparação real.
-9. **Registrar a pauta antes de publicar (mantido).** A pauta da semana foi criada 15 min depois do post de 06/12, então esse post ficou sem planejamento prévio. Daqui em diante, a pauta vem antes do post.
-10. **CORRIGIDO: o post de 06/12 saiu num domingo às 10h30, não num sábado.** Anotar dia da semana e hora de cada post. O sábado 12/12 vai testar outro horário.
+1. **Medir só depois de 48–72h (CONFIRMADO).** O post de 06/12 foi remedido e passou de 31 para 39 de alcance (+26%) e de 71 para 84 views. Os posts de 13/12 e 14/12 foram medidos com 2 dias ou menos. Remedir os dois no próximo relatório.
+2. **Linha de base (7 posts).** O alcance por post foi de 13, 14, 16, 17, 32, 39 e 93: **mediana 17**. Tratar acima de 30 como bom e o 93 como ponto fora da curva até se repetir. Comparar posts pela mediana, não pela soma semanal, porque a soma cresce só com o volume de posts.
+3. **Interação = só curtidas.** Foram 0 salvamentos, 0 compartilhamentos e 0 comentários em 7 de 7 posts. A diferença de 6 interações contra 5 curtidas no post de 06/12 continua após a remedição. Não interpretar essa diferença.
+4. **CORRIGIDO: a série “Faltam X dias” não mostrou recorrência.** Os posts da série tiveram 39 (19 dias), 17 (15 dias), 93 (13 dias) e 16 (11 dias) de alcance, sem tendência de alta. O que destoou foi o tema (bolas/molde, pilar Processo) ou o dia (sábado), não a série em si. Continuar a série até 25/12, mas não contar com ela para gerar alcance.
+5. **Nova hipótese: ferramenta em uso > produto parado.** Os Reels de Processo tiveram 32 e 93 de alcance. Os Reels Do catálogo tiveram 17 e 16. Testar 2 Reels de processo em dias diferentes para separar o efeito do tema do efeito do sábado.
+6. **Formato: ainda inconclusivo.** Os Reels tiveram 32, 17, 93 e 16 de alcance; os carrosséis, 39 e 14. O carrossel mantém cerca de 2,1–2,2 views por pessoa, contra 1,1–1,5 dos Reels, então as pessoas passam pelos slides. Não abandonar o carrossel.
+7. **Hipótese “conteúdo útil gera salvamento”: ainda não testada.** O Processo sozinho não gerou nenhum salvamento. O carrossel de Cuidados (08/12) não foi publicado e é prioridade, com o CTA “salva para a sua próxima fornada”. Registrar o CTA usado em cada post, porque o dado atual não traz essa informação.
+8. **Pergunta ao seguidor: amostra pequena.** O post com pergunta chegou a 13 pessoas e teve 0 comentários, o que não basta para concluir. Repetir uma pergunta num post de processo, que alcança mais, antes de descartar o formato.
+9. **Execução e registro (mantido e ampliado).** Dos 7 posts da pauta, 07/12 e 08/12 não saíram e o de 14/12 entrou fora da pauta. Os ganchos também foram trocados, por exemplo “10 carimbos de 7 cm” virou “o Natal em carimbo”. Anotar toda mudança e o motivo, senão o teste se perde. Anotar dia e hora de cada post: o de 09/12 saiu às 02h30, então conferir o agendamento. A hora não explica os resultados até aqui: 07h55 deu 14 e 08h03 deu 93. Manter no mínimo 3 posts por semana.
+10. **Natal e prazos.** Faltam 10 dias. Pedir ao dono uma data-limite de pedido (48 h de produção + envio + tempo do ceramista) antes de publicar a “última chamada”. Nunca inventar prazo, dia de rota ou frete. Planejar a pauta pós-25/12 já nesta semana.
