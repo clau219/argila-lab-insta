@@ -465,7 +465,7 @@
    "curtidas": 1,
    "comentarios": 0,
    "reach": 13,
-   "views": 22,
+   "views": 23,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -562,7 +562,11 @@
   "slot": "2026-12-15 09:00",
   "metricas": {
    "curtidas": 0,
-   "comentarios": 0
+   "comentarios": 0,
+   "reach": 6,
+   "views": 8,
+   "shares": 0,
+   "total_interactions": 0
   }
  },
  {
@@ -575,7 +579,11 @@
    "rolo-renda-uso.jpg"
   ],
   "media_id": "17983610543922078",
-  "slot": "2026-12-15 09:00"
+  "slot": "2026-12-15 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-15T11:20:15.092321-03:00",
@@ -587,6 +595,40 @@
    "cartao"
   ],
   "media_id": "17932694562430710",
-  "slot": "2026-12-15 12:30"
+  "slot": "2026-12-15 12:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-15T12:23:07.749764-03:00",
+  "tipo": "post",
+  "formato": "carrossel",
+  "pilar": "Cuidados",
+  "gancho": "4 cuidados com a sua ferramenta de *PLA*",
+  "legenda": "Ferramenta boa é a que continua marcando igual na centésima placa.\n\nNossas ferramentas são impressas em PLA, camada por camada. É um material firme na mão, mas tem um limite: acima de cerca de 55 °C ele deforma. Por isso, quatro cuidados simples:\n\n1. Lave logo após o uso, com água morna e escova mac",
+  "midias": [
+   "rolo-mao-renda.jpg",
+   "cartao",
+   "cartao",
+   "cartao",
+   "cartao",
+   "embalagem-kit-sacola.jpg"
+  ],
+  "media_id": "18093665225284142",
+  "permalink": "https://www.instagram.com/p/Dg-V1MWicqQ/",
+  "do_plano": "2026-12-15"
+ },
+ {
+  "data": "2026-12-15T12:23:17.249261-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo: 4 cuidados com a ferramenta. *Salva* para a fornada.",
+  "midias": [
+   "rolo-guia-montado.jpg"
+  ],
+  "media_id": "18077867225769463"
  }
 ]
