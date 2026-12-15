@@ -1,26 +1,50 @@
 {
- "data": "2026-12-13",
+ "data": "2026-12-15",
  "stories": [
   {
+   "tipo": "bom-dia-do-atelie",
+   "porque": "Manhã de terça, 15/12: um bom dia leve com o rolo de mão, que não apareceu nos stories de ontem e mostra a textura que o ceramista vai imprimir.",
+   "midia": "rolo-mao-renda.jpg",
+   "rotulo": "",
+   "texto": "Bom dia, ateliê. Rolo de mão: relevo de *1,5 mm*.",
    "horario": "09:00",
-   "tipo": "-",
-   "midia": "",
-   "texto": "",
-   "passou": true
+   "ata": [
+    "Redator de stories: bom-dia-do-atelie · \"Bom dia, ateliê. Rolo de mão com *1,5 mm* de relevo para a placa de hoje.\"",
+    "Revisor (rodada 1): REPROVOU — Story (texto): 16 palavras, acima do limite de 12 para story com imagem. Corte para até 12 mantendo o fato e a ênfase única. Sugestão: \"Bom dia, ateliê. Rolo de mão: relevo de *1,5 mm*.\" (10 palavras).",
+    "Redator reescreveu: \"Bom dia, ateliê. Rolo de mão: relevo de *1,5 mm*.\"",
+    "Revisor (rodada 2): aprovou — obs.: Nomeie a textura, porque a imagem é do rolo de mão Renda nordestina e o texto não diz qual é. Sugestão, com 10 palavras: \"Bom dia, ateliê. Renda nordestina no rolo de mão: *1,5 mm*.\" | Os DADOS chamam a medida do rolo de mão de \"gravação de 1,5 mm\". \"Relevo\" não está errado, mas \"gravação de *1,5 mm*\" fica idêntico à fonte. | Outro número concreto também caberia: Ø 86,4 mm externo, ou 100 mm de comprimento. Mantenha uma só ênfase. | Confira se o CTA do story (\"WhatsApp (84) 99201-8148\") entra sozinho no design. Se não entrar, o story fica sem canal de encomenda. Esse produto não tem preço publicado, então o caminho é \"chama no WhatsApp\"."
+   ],
+   "previa": "relatorios/previas/2026-12-15/story-0900.jpg"
   },
   {
+   "tipo": "entrega",
+   "porque": "Ao meio-dia, ceramistas planejam a fornada de Natal; lembrar o prazo de 48 h e a rota semanal para Natal (RN) ajuda a decidir a encomenda cedo.",
+   "midia": "cartao",
+   "rotulo": "Como encomendar",
+   "texto": "Sob encomenda, produzido em *48 h*. Rota semanal para Natal (RN). WhatsApp (84) 99201-8148",
    "horario": "12:30",
-   "tipo": "-",
-   "midia": "",
-   "texto": "",
-   "passou": true
+   "ata": [
+    "Redator de stories: entrega · \"Tudo sob encomenda, pronto em *48 h*. Rota semanal para Natal (RN) e envio com rastreio para todo o Brasil. WhatsApp (84) 99201-8148\"",
+    "Revisor (rodada 1): REPROVOU — Story (cartão): o texto tem cerca de 23 palavras e passa do limite de 6 a 18 palavras do cartão tipográfico. Corte para no máximo 18. Opção A, com foco na rota (16 palavras): \"Sob encomenda, produzido em *48 h*. Rota semanal para Natal (RN). WhatsApp (84) 99201-8148\". Opção B, com foco no Brasil (16 palavras): \"Sob encomenda, produzido em *48 h*. Envio com rastreio para todo o Brasil. WhatsApp (84) 99201-8148\".",
+    "Redator reescreveu: \"Sob encomenda, produzido em *48 h*. Rota semanal para Natal (RN). WhatsApp (84) 99201-8148\"",
+    "Revisor (rodada 2): aprovou — obs.: O cartão junta três ideias (prazo, rota e contato), mas a estratégia pede uma ideia por cartão. O contato poderia ir no sticker de link ou de menção do WhatsApp, deixando o cartão só com prazo e entrega. Exemplo: 'Sob encomenda, pronto em *48 h*. Rota semanal para Natal (RN).' | Como a 'Rota semanal para Natal (RN)' aparece sozinha, quem é de fora pode achar que a marca só atende Natal (RN). Se couber, troque por 'Rota semanal para Natal (RN), envio para todo o Brasil' (fato confirmado nos dados), mantendo o limite de 18 palavras. | Prefira 'pronto em 48 h' a 'produzido em 48 h': soa mais direto para quem encomenda e segue o gancho sugerido no pilar Como encomendar ('Pediu hoje, pronto em *48 h*'). | Em dezembro, vale ligar o cartão à coleção natalina: o prazo de 48 h ajuda o ceramista a produzir e queimar antes do Natal (a data). Escreva isso sem criar ambiguidade com a cidade."
+   ],
+   "previa": "relatorios/previas/2026-12-15/story-1230.jpg"
   },
   {
+   "tipo": "dica-de-cuidado",
+   "porque": "Já saíram bom dia e entrega hoje; à tarde, uma dica de cuidado salvável com cartão, sem repetir tipo nem mídia.",
+   "midia": "cartao",
+   "rotulo": "Cuidado com o PLA",
+   "texto": "Seque à sombra: o PLA deforma acima de cerca de *55 °C*. Nada de sol forte nem carro.",
    "horario": "15:30",
-   "tipo": "-",
-   "midia": "",
-   "texto": "",
-   "passou": true
+   "ata": [
+    "Redator de stories: dica-de-cuidado · \"Seque a ferramenta à sombra. O PLA deforma acima de *55 °C*: sol forte e carro fechado ficam de fora.\"",
+    "Revisor (rodada 1): REPROVOU — Story (cartão): o texto tem cerca de 20 palavras, acima do limite de 18 para mídia 'cartao'. Contagem: Seque / a / ferramenta / à / sombra / O / PLA / deforma / acima / de / 55 / °C / sol / forte / e / carro / fechado / ficam / de / fora. Corte para no máximo 18. Sugestão (16 palavras, uma ênfase): 'Seque à sombra: o PLA deforma acima de cerca de *55 °C*. Nada de sol nem carro.'",
+    "Redator reescreveu: \"Seque à sombra: o PLA deforma acima de cerca de *55 °C*. Nada de sol forte nem carro.\"",
+    "Revisor (rodada 2): aprovou — obs.: Story (cartão): \"nem carro\" ficou seco e pode confundir quem lê rápido. Prefira \"nem dentro do carro\", como está no guia, contando as palavras para não passar de 18 no cartão. Sugestão: \"Seque à sombra: sua ferramenta de PLA deforma acima de *55 °C*. Longe do sol e do carro.\" | Story (cartão): quem está começando pode não saber o que é PLA. Ligar o termo à ferramenta (\"sua ferramenta de PLA\") deixa claro que o cuidado é com a ferramenta, e não com a argila. | Story (cartão): o texto já está com 18 palavras, no limite máximo. Se acrescentar algo, corte outra palavra. \"cerca de\" pode virar \"~55 °C\" ou sair, se o texto mantiver o sentido aproximado."
+   ],
+   "previa": "relatorios/previas/2026-12-15/story-1530.jpg"
   }
  ]
 }
