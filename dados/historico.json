@@ -721,5 +721,17 @@
    "rolo-renda-uso.jpg"
   ],
   "media_id": "18118974799856608"
+ },
+ {
+  "data": "2026-12-16T17:40:34.545515-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-cuidado",
+  "gancho": "Ferramenta de PLA deforma acima de *55 °C*. Seque à sombra e não deixe no carro.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18168419935554107",
+  "slot": "2026-12-16 15:30"
  }
 ]
