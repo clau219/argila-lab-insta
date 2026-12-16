@@ -390,8 +390,8 @@
   "metricas": {
    "curtidas": 2,
    "comentarios": 0,
-   "reach": 93,
-   "views": 108,
+   "reach": 94,
+   "views": 109,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2
@@ -464,8 +464,8 @@
   "metricas": {
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 13,
-   "views": 23,
+   "reach": 14,
+   "views": 24,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -560,14 +560,7 @@
   ],
   "media_id": "17996007828087823",
   "slot": "2026-12-15 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 6,
-   "views": 8,
-   "shares": 0,
-   "total_interactions": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-15T09:09:36.206504-03:00",
@@ -582,7 +575,11 @@
   "slot": "2026-12-15 09:00",
   "metricas": {
    "curtidas": 0,
-   "comentarios": 0
+   "comentarios": 0,
+   "reach": 7,
+   "views": 8,
+   "shares": 0,
+   "total_interactions": 1
   }
  },
  {
@@ -598,7 +595,11 @@
   "slot": "2026-12-15 12:30",
   "metricas": {
    "curtidas": 0,
-   "comentarios": 0
+   "comentarios": 0,
+   "reach": 5,
+   "views": 8,
+   "shares": 0,
+   "total_interactions": 0
   }
  },
  {
@@ -618,7 +619,16 @@
   ],
   "media_id": "18093665225284142",
   "permalink": "https://www.instagram.com/p/Dg-V1MWicqQ/",
-  "do_plano": "2026-12-15"
+  "do_plano": "2026-12-15",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 5,
+   "views": 8,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  }
  },
  {
   "data": "2026-12-15T12:23:17.249261-03:00",
@@ -629,7 +639,11 @@
   "midias": [
    "rolo-guia-montado.jpg"
   ],
-  "media_id": "18077867225769463"
+  "media_id": "18077867225769463",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-16T02:28:13.022173-03:00",
@@ -641,7 +655,11 @@
    "rolo-guia-montado.jpg"
   ],
   "media_id": "18050954009836404",
-  "slot": "2026-12-16 09:00"
+  "slot": "2026-12-16 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-16T04:27:20.310352-03:00",
@@ -653,7 +671,11 @@
    "cartao"
   ],
   "media_id": "18081655889750696",
-  "slot": "2026-12-16 09:00"
+  "slot": "2026-12-16 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-16T05:49:56.824544-03:00",
@@ -665,6 +687,39 @@
    "rolo-floresta-de-pinheiros.jpg"
   ],
   "media_id": "17947122954394303",
-  "slot": "2026-12-16 09:00"
+  "slot": "2026-12-16 09:00",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-16T06:31:10.473736-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Processo",
+  "gancho": "O polvo que cabe em *100 mm*",
+  "legenda": "O polvo que cabe em 100 mm.\n\nO rolo Polvo encaixa no guia, um cabo com dois pinos, pelo furo de Ø 15,8 mm. O rolo tem 100 mm de comprimento, cilindro de Ø 25,8 mm e relevo de cerca de 1,5 mm. Uma passada e a placa sai com tentáculos e algas.\n\nA estampa dá uma volta completa a cada 90,5 mm e foi dese",
+  "midias": [
+   "rolo-polvo-montado.jpg",
+   "rolo-polvo-cilindro.jpg",
+   "rolo-polvo-textura-argila.jpg",
+   "cartao",
+   "rolo-renda-textura-argila.jpg"
+  ],
+  "media_id": "18108678026377583",
+  "permalink": "https://www.instagram.com/reel/DhASSpKvzWG/",
+  "do_plano": "2026-12-16"
+ },
+ {
+  "data": "2026-12-16T06:31:19.697988-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo: polvo ou renda nordestina na sua próxima *placa*?",
+  "midias": [
+   "rolo-renda-uso.jpg"
+  ],
+  "media_id": "18118974799856608"
  }
 ]
