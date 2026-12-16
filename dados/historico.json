@@ -654,5 +654,17 @@
   ],
   "media_id": "18081655889750696",
   "slot": "2026-12-16 09:00"
+ },
+ {
+  "data": "2026-12-16T05:49:56.824544-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: do-catalogo",
+  "gancho": "Floresta de Pinheiros: R$ 59,90, feito em *48 h*. WhatsApp (84) 99201-8148",
+  "midias": [
+   "rolo-floresta-de-pinheiros.jpg"
+  ],
+  "media_id": "17947122954394303",
+  "slot": "2026-12-16 09:00"
  }
 ]
