@@ -630,5 +630,17 @@
    "rolo-guia-montado.jpg"
   ],
   "media_id": "18077867225769463"
+ },
+ {
+  "data": "2026-12-16T02:28:13.022173-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-ferramenta",
+  "gancho": "Guia de cabo e dois pinos, rolo de *100 mm*",
+  "midias": [
+   "rolo-guia-montado.jpg"
+  ],
+  "media_id": "18050954009836404",
+  "slot": "2026-12-16 09:00"
  }
 ]
