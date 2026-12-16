@@ -1,50 +1,52 @@
 {
- "data": "2026-12-15",
+ "data": "2026-12-16",
  "stories": [
   {
-   "tipo": "bom-dia-do-atelie",
-   "porque": "Manhã de terça, 15/12: um bom dia leve com o rolo de mão, que não apareceu nos stories de ontem e mostra a textura que o ceramista vai imprimir.",
-   "midia": "rolo-mao-renda.jpg",
+   "tipo": "detalhe-da-ferramenta",
+   "porque": "Hoje sai o Reels do rolo Polvo às 18h, e este story da manhã mostra o guia com uma medida concreta, sem repetir o Polvo e sem repetir os tipos de ontem.",
+   "midia": "rolo-guia-montado.jpg",
    "rotulo": "",
-   "texto": "Bom dia, ateliê. Rolo de mão: relevo de *1,5 mm*.",
+   "texto": "Guia de cabo e dois pinos, rolo de *100 mm*",
    "horario": "09:00",
    "ata": [
-    "Redator de stories: bom-dia-do-atelie · \"Bom dia, ateliê. Rolo de mão com *1,5 mm* de relevo para a placa de hoje.\"",
-    "Revisor (rodada 1): REPROVOU — Story (texto): 16 palavras, acima do limite de 12 para story com imagem. Corte para até 12 mantendo o fato e a ênfase única. Sugestão: \"Bom dia, ateliê. Rolo de mão: relevo de *1,5 mm*.\" (10 palavras).",
-    "Redator reescreveu: \"Bom dia, ateliê. Rolo de mão: relevo de *1,5 mm*.\"",
-    "Revisor (rodada 2): aprovou — obs.: Nomeie a textura, porque a imagem é do rolo de mão Renda nordestina e o texto não diz qual é. Sugestão, com 10 palavras: \"Bom dia, ateliê. Renda nordestina no rolo de mão: *1,5 mm*.\" | Os DADOS chamam a medida do rolo de mão de \"gravação de 1,5 mm\". \"Relevo\" não está errado, mas \"gravação de *1,5 mm*\" fica idêntico à fonte. | Outro número concreto também caberia: Ø 86,4 mm externo, ou 100 mm de comprimento. Mantenha uma só ênfase. | Confira se o CTA do story (\"WhatsApp (84) 99201-8148\") entra sozinho no design. Se não entrar, o story fica sem canal de encomenda. Esse produto não tem preço publicado, então o caminho é \"chama no WhatsApp\"."
+    "Redator de stories: detalhe-da-ferramenta · \"Guia com cabo e dois pinos: o rolo gira com *100 mm* de comprimento\"",
+    "Revisor (rodada 1): REPROVOU — Story (texto): 14 palavras, acima do limite de 12 para story. Corte para 12 ou menos, mantendo só fatos dos DADOS. Exemplo: 'Guia de cabo e dois pinos, rolo de *100 mm*' (9 palavras).",
+    "Redator reescreveu: \"Guia de cabo e dois pinos, rolo de *100 mm*\"",
+    "Revisor (rodada 2): aprovou — obs.: Story, texto: '100 mm' sozinho pode ser lido como diâmetro. Diga que é o comprimento, como está nos DADOS: 'rolo de *100 mm* de comprimento'. Continua dentro do limite de 12 palavras. | Story, texto: 'Guia de cabo e dois pinos' soa truncado e não diz para que a guia serve. Quem não conhece a peça entende melhor com algo como 'Guia: cabo com dois pinos segura o rolo de *100 mm*'. Use só o que está nos DADOS: a guia é um cabo com dois pinos e o rolo entra pelo furo de Ø 15,8 mm. | Story: se a ferramenta couber, inclua o CTA de story 'WhatsApp (84) 99201-8148' para fechar com o canal de encomenda. | Story: não ponha preço. O catálogo tem 'Guia para Rolos de Textura Cerâmica · R$ 40,00', mas nada confirma que é o mesmo produto do render. Esse rolo padrão de 100 mm é da linha Polvo/Renda nordestina, que não tem preço publicado. Se quiser falar de preço, use 'chama no WhatsApp'."
    ],
-   "previa": "relatorios/previas/2026-12-15/story-0900.jpg"
+   "previa": "relatorios/previas/2026-12-16/story-0900.jpg"
   },
   {
-   "tipo": "entrega",
-   "porque": "Ao meio-dia, ceramistas planejam a fornada de Natal; lembrar o prazo de 48 h e a rota semanal para Natal (RN) ajuda a decidir a encomenda cedo.",
-   "midia": "cartao",
-   "rotulo": "Como encomendar",
-   "texto": "Sob encomenda, produzido em *48 h*. Rota semanal para Natal (RN). WhatsApp (84) 99201-8148",
+   "tipo": "do-catalogo",
+   "porque": "A coleção de Natal está em destaque até 25/12 e este rolo de flocos de neve ainda não apareceu nos stories; no almoço, sai o preço exato.",
+   "midia": "rolo-flocos-de-neve.jpg",
+   "rotulo": "",
+   "texto": "Rolo Flocos de Neve, R$ 59,90. *48 h*. WhatsApp (84) 99201-8148",
    "horario": "12:30",
    "ata": [
-    "Redator de stories: entrega · \"Tudo sob encomenda, pronto em *48 h*. Rota semanal para Natal (RN) e envio com rastreio para todo o Brasil. WhatsApp (84) 99201-8148\"",
-    "Revisor (rodada 1): REPROVOU — Story (cartão): o texto tem cerca de 23 palavras e passa do limite de 6 a 18 palavras do cartão tipográfico. Corte para no máximo 18. Opção A, com foco na rota (16 palavras): \"Sob encomenda, produzido em *48 h*. Rota semanal para Natal (RN). WhatsApp (84) 99201-8148\". Opção B, com foco no Brasil (16 palavras): \"Sob encomenda, produzido em *48 h*. Envio com rastreio para todo o Brasil. WhatsApp (84) 99201-8148\".",
-    "Redator reescreveu: \"Sob encomenda, produzido em *48 h*. Rota semanal para Natal (RN). WhatsApp (84) 99201-8148\"",
-    "Revisor (rodada 2): aprovou — obs.: O cartão junta três ideias (prazo, rota e contato), mas a estratégia pede uma ideia por cartão. O contato poderia ir no sticker de link ou de menção do WhatsApp, deixando o cartão só com prazo e entrega. Exemplo: 'Sob encomenda, pronto em *48 h*. Rota semanal para Natal (RN).' | Como a 'Rota semanal para Natal (RN)' aparece sozinha, quem é de fora pode achar que a marca só atende Natal (RN). Se couber, troque por 'Rota semanal para Natal (RN), envio para todo o Brasil' (fato confirmado nos dados), mantendo o limite de 18 palavras. | Prefira 'pronto em 48 h' a 'produzido em 48 h': soa mais direto para quem encomenda e segue o gancho sugerido no pilar Como encomendar ('Pediu hoje, pronto em *48 h*'). | Em dezembro, vale ligar o cartão à coleção natalina: o prazo de 48 h ajuda o ceramista a produzir e queimar antes do Natal (a data). Escreva isso sem criar ambiguidade com a cidade."
+    "Redator de stories: do-catalogo · \"Rolo Flocos de Neve, 10,3 × 2,8 cm: R$ 59,90. Sob encomenda em *48 h*. WhatsApp (84) 99201-8148\"",
+    "Revisor (rodada 1): REPROVOU — Story (texto): passa do limite de 12 palavras. 'Rolo Flocos de Neve, 10,3 × 2,8 cm: R$ 59,90. Sob encomenda em *48 h*. WhatsApp (84) 99201-8148' tem cerca de 16 a 18 palavras. Corte a medida, que é o trecho mais dispensável num story. Sugestão com 11 palavras: 'Rolo Flocos de Neve: R$ 59,90, sob encomenda em *48 h*. WhatsApp (84) 99201-8148'. Mantenha o preço exato (R$ 59,90), o mesmo produto da imagem e o número de WhatsApp como estão. Se preferir manter a medida, tire o WhatsApp do texto (use o adesivo de link ou deixe o CTA para a legenda do story) e escreva: 'Rolo Flocos de Neve, 10,3 × 2,8 cm: R$ 59,90, em *48 h*' (10 palavras).",
+    "Redator reescreveu: \"Rolo Flocos de Neve: R$ 59,90, sob encomenda em *48 h*. WhatsApp (84) 99201-8148\"",
+    "Revisor (rodada 2): REPROVOU — Story (texto): passa do limite de 12 palavras. 'Rolo Flocos de Neve: R$ 59,90, sob encomenda em *48 h*. WhatsApp (84) 99201-8148' tem cerca de 14 palavras: 'R$', '59,90', '48', 'h', '(84)' e '99201-8148' contam cada um. Corte mantendo o nome do produto, o preço exato e o prazo. Opção 1, se a CTA do story com o WhatsApp entra sozinha: 'Rolo Flocos de Neve: R$ 59,90, feito em *48 h*.' (9 palavras). Opção 2, se o número precisa estar no texto: 'Rolo Flocos de Neve, R$ 59,90. *48 h*. WhatsApp (84) 99201-8148' (11 palavras).",
+    "Redator reescreveu: \"Rolo Flocos de Neve, R$ 59,90. *48 h*. WhatsApp (84) 99201-8148\"",
+    "Revisor (rodada 3): aprovou — obs.: '*48 h*' solto pode ser lido como prazo de entrega, mas 48 h é só o prazo de produção (o envio vem depois). Sugestão dentro de 12 palavras: 'Rolo Flocos de Neve, R$ 59,90. Pronto em *48 h*. WhatsApp (84) 99201-8148'. Outra opção: 'feito em *48 h*'. | Para conversar com a Coleção de Natal, dá para trocar 'Rolo Flocos de Neve' por um detalhe concreto da textura, como o tamanho (10,3 × 2,8 cm). O limite de 12 palavras precisa continuar valendo. | Como faltam poucos dias para o Natal (a data), vale usar o story como gancho para quem ainda vai produzir e queimar. Não cite data-limite de pedido: ela ainda não foi definida pelo dono."
    ],
-   "previa": "relatorios/previas/2026-12-15/story-1230.jpg"
+   "previa": "relatorios/previas/2026-12-16/story-1230.jpg"
   },
   {
    "tipo": "dica-de-cuidado",
-   "porque": "Já saíram bom dia e entrega hoje; à tarde, uma dica de cuidado salvável com cartão, sem repetir tipo nem mídia.",
+   "porque": "Às 15h30 o dia ainda não teve dica de cuidado; é conteúdo que ceramista salva, e o post de 4 cuidados de ontem fica reforçado sem repetir mídia.",
    "midia": "cartao",
    "rotulo": "Cuidado com o PLA",
-   "texto": "Seque à sombra: o PLA deforma acima de cerca de *55 °C*. Nada de sol forte nem carro.",
+   "texto": "Ferramenta de PLA deforma acima de *55 °C*. Seque à sombra e não deixe no carro.",
    "horario": "15:30",
    "ata": [
-    "Redator de stories: dica-de-cuidado · \"Seque a ferramenta à sombra. O PLA deforma acima de *55 °C*: sol forte e carro fechado ficam de fora.\"",
-    "Revisor (rodada 1): REPROVOU — Story (cartão): o texto tem cerca de 20 palavras, acima do limite de 18 para mídia 'cartao'. Contagem: Seque / a / ferramenta / à / sombra / O / PLA / deforma / acima / de / 55 / °C / sol / forte / e / carro / fechado / ficam / de / fora. Corte para no máximo 18. Sugestão (16 palavras, uma ênfase): 'Seque à sombra: o PLA deforma acima de cerca de *55 °C*. Nada de sol nem carro.'",
-    "Redator reescreveu: \"Seque à sombra: o PLA deforma acima de cerca de *55 °C*. Nada de sol forte nem carro.\"",
-    "Revisor (rodada 2): aprovou — obs.: Story (cartão): \"nem carro\" ficou seco e pode confundir quem lê rápido. Prefira \"nem dentro do carro\", como está no guia, contando as palavras para não passar de 18 no cartão. Sugestão: \"Seque à sombra: sua ferramenta de PLA deforma acima de *55 °C*. Longe do sol e do carro.\" | Story (cartão): quem está começando pode não saber o que é PLA. Ligar o termo à ferramenta (\"sua ferramenta de PLA\") deixa claro que o cuidado é com a ferramenta, e não com a argila. | Story (cartão): o texto já está com 18 palavras, no limite máximo. Se acrescentar algo, corte outra palavra. \"cerca de\" pode virar \"~55 °C\" ou sair, se o texto mantiver o sentido aproximado."
+    "Redator de stories: dica-de-cuidado · \"Ferramenta de PLA deforma acima de *55 °C*. Seque à sombra e não deixe no carro.}\"",
+    "Revisor (rodada 1): REPROVOU — Story (cartão): há um caractere solto no fim do texto, 'carro.}'. A chave '}' apareceria na tela. Remova-a e deixe: 'Ferramenta de PLA deforma acima de *55 °C*. Seque à sombra e não deixe no carro.'",
+    "Redator reescreveu: \"Ferramenta de PLA deforma acima de *55 °C*. Seque à sombra e não deixe no carro.\"",
+    "Revisor (rodada 2): aprovou — obs.: Precisão do número: os DADOS dizem que o PLA deforma acima de cerca de 55 °C. Para ficar fiel ao dado, sugiro 'Ferramenta de PLA deforma acima de cerca de *55 °C*. Seque à sombra e não deixe no carro.' São 18 palavras, ainda dentro do limite do cartão. | Clareza para quem não conhece o material: 'PLA' pode não dizer nada a quem está começando. Uma opção é trocar por 'Sua ferramenta impressa em 3D deforma acima de cerca de *55 °C*...'. Outra é explicar o PLA na legenda do story, se houver. | Os DADOS também citam 'sol forte' junto com 'carro'. Se couber no cartão, 'longe do sol forte e do carro' fecha a dica completa."
    ],
-   "previa": "relatorios/previas/2026-12-15/story-1530.jpg"
+   "previa": "relatorios/previas/2026-12-16/story-1530.jpg"
   }
  ]
 }
