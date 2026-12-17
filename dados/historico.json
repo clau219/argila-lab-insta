@@ -757,5 +757,17 @@
   ],
   "media_id": "18003265464103642",
   "slot": "2026-12-16 15:30"
+ },
+ {
+  "data": "2026-12-17T14:30:03.241830-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-ferramenta",
+  "gancho": "Rolo de mão: Ø *86,4 mm*, gravação de 1,5 mm, sem guia",
+  "midias": [
+   "rolo-mao-renda.jpg"
+  ],
+  "media_id": "18653612149001208",
+  "slot": "2026-12-17 15:30"
  }
 ]
