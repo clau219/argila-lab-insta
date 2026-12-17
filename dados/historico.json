@@ -781,5 +781,17 @@
   ],
   "media_id": "18111127804994588",
   "slot": "2026-12-17 15:30"
+ },
+ {
+  "data": "2026-12-17T19:24:30.719056-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: processo-do-dia",
+  "gancho": "Uma volta do rolo: *90,5 mm* de textura na placa",
+  "midias": [
+   "rolo-renda-uso.jpg"
+  ],
+  "media_id": "18133006418484057",
+  "slot": "2026-12-17 15:30"
  }
 ]
