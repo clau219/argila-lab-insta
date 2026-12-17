@@ -769,5 +769,17 @@
   ],
   "media_id": "18653612149001208",
   "slot": "2026-12-17 15:30"
+ },
+ {
+  "data": "2026-12-17T17:00:14.496969-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: do-catalogo",
+  "gancho": "16 carimbos natalinos, R$ 69,90. Produção: *48 h*. WhatsApp (84) 99201-8148",
+  "midias": [
+   "carimbo-icones-de-natal.jpg"
+  ],
+  "media_id": "18111127804994588",
+  "slot": "2026-12-17 15:30"
  }
 ]
