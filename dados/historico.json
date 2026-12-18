@@ -848,5 +848,17 @@
   ],
   "media_id": "18127531882940770",
   "slot": "2026-12-18 15:30"
+ },
+ {
+  "data": "2026-12-18T19:19:51.423435-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Que logo ou assinatura você *carimbaria* nas suas peças? Responde aqui no story.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18402795613203072",
+  "slot": "2026-12-18 15:30"
  }
 ]
