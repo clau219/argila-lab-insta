@@ -573,14 +573,7 @@
   ],
   "media_id": "17983610543922078",
   "slot": "2026-12-15 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 7,
-   "views": 8,
-   "shares": 0,
-   "total_interactions": 1
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-15T11:20:15.092321-03:00",
@@ -593,14 +586,7 @@
   ],
   "media_id": "17932694562430710",
   "slot": "2026-12-15 12:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0,
-   "reach": 5,
-   "views": 8,
-   "shares": 0,
-   "total_interactions": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-15T12:23:07.749764-03:00",
@@ -623,8 +609,8 @@
   "metricas": {
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 5,
-   "views": 8,
+   "reach": 6,
+   "views": 17,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -640,10 +626,7 @@
    "rolo-guia-montado.jpg"
   ],
   "media_id": "18077867225769463",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-16T02:28:13.022173-03:00",
@@ -656,10 +639,7 @@
   ],
   "media_id": "18050954009836404",
   "slot": "2026-12-16 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-16T04:27:20.310352-03:00",
@@ -672,10 +652,7 @@
   ],
   "media_id": "18081655889750696",
   "slot": "2026-12-16 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-16T05:49:56.824544-03:00",
@@ -688,10 +665,7 @@
   ],
   "media_id": "17947122954394303",
   "slot": "2026-12-16 09:00",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-16T06:31:10.473736-03:00",
@@ -709,7 +683,16 @@
   ],
   "media_id": "18108678026377583",
   "permalink": "https://www.instagram.com/reel/DhASSpKvzWG/",
-  "do_plano": "2026-12-16"
+  "do_plano": "2026-12-16",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 129,
+   "views": 149,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  }
  },
  {
   "data": "2026-12-16T06:31:19.697988-03:00",
@@ -720,7 +703,8 @@
   "midias": [
    "rolo-renda-uso.jpg"
   ],
-  "media_id": "18118974799856608"
+  "media_id": "18118974799856608",
+  "metricas": {}
  },
  {
   "data": "2026-12-16T17:40:34.545515-03:00",
@@ -732,7 +716,8 @@
    "cartao"
   ],
   "media_id": "18168419935554107",
-  "slot": "2026-12-16 15:30"
+  "slot": "2026-12-16 15:30",
+  "metricas": {}
  },
  {
   "data": "2026-12-16T19:44:28.774333-03:00",
@@ -744,7 +729,8 @@
    "cartao"
   ],
   "media_id": "17923740918524877",
-  "slot": "2026-12-16 15:30"
+  "slot": "2026-12-16 15:30",
+  "metricas": {}
  },
  {
   "data": "2026-12-16T21:30:51.707648-03:00",
@@ -756,7 +742,11 @@
    "cartao"
   ],
   "media_id": "18003265464103642",
-  "slot": "2026-12-16 15:30"
+  "slot": "2026-12-16 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-17T14:30:03.241830-03:00",
@@ -768,7 +758,11 @@
    "rolo-mao-renda.jpg"
   ],
   "media_id": "18653612149001208",
-  "slot": "2026-12-17 15:30"
+  "slot": "2026-12-17 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-17T17:00:14.496969-03:00",
@@ -780,7 +774,11 @@
    "carimbo-icones-de-natal.jpg"
   ],
   "media_id": "18111127804994588",
-  "slot": "2026-12-17 15:30"
+  "slot": "2026-12-17 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-17T19:24:30.719056-03:00",
@@ -792,6 +790,39 @@
    "rolo-renda-uso.jpg"
   ],
   "media_id": "18133006418484057",
-  "slot": "2026-12-17 15:30"
+  "slot": "2026-12-17 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-17T21:21:58.237855-03:00",
+  "tipo": "post",
+  "formato": "carrossel",
+  "pilar": "Do catálogo",
+  "gancho": "Faltam *8 dias* para o Natal: três rolos",
+  "legenda": "Faltam 8 dias para o Natal. Três rolos natalinos para placas de argila, cada um com um desenho diferente:\n\nNatal Clássico II · 10,3 × 2,8 cm · R$ 59,90\nPinheiros, sinos, embrulhos e flocos em relevo contínuo. Indicado para canecas, travessas e enfeites natalinos.\n\nNatal Clássico III · 10,3 × 2,8 cm ",
+  "midias": [
+   "rolo-natal-classico-ii.jpg",
+   "rolo-natal-classico-iii.jpg",
+   "rolo-ponto-trico-continuo.jpg",
+   "rolo-guia-para-rolos-de-textura-ceramica.jpg",
+   "cartao"
+  ],
+  "media_id": "18125427803601804",
+  "permalink": "https://www.instagram.com/p/DhEdFCvCQRw/",
+  "do_plano": "2026-12-17"
+ },
+ {
+  "data": "2026-12-17T21:22:08.494935-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo: três rolos natalinos. Guia para rolos: *R$ 40,00*",
+  "midias": [
+   "rolo-guia-para-rolos-de-textura-ceramica.jpg"
+  ],
+  "media_id": "18142134358651565"
  }
 ]
