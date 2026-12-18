@@ -1,5 +1,5 @@
 {
- "data": "2026-12-17",
+ "data": "2026-12-18",
  "stories": [
   {
    "horario": "09:00",
@@ -16,17 +16,17 @@
    "passou": true
   },
   {
-   "tipo": "detalhe-da-ferramenta",
-   "porque": "Story da tarde com número concreto do rolo de mão Renda nordestina, imagem em boa resolução, sem repetir tipo nem mídia de ontem e sem competir com o carrossel de rolos natalinos das 18h.",
-   "midia": "rolo-mao-renda.jpg",
-   "rotulo": "",
-   "texto": "Rolo de mão: Ø *86,4 mm*, gravação de 1,5 mm, sem guia",
+   "tipo": "dica-de-cuidado",
+   "porque": "Faltam 7 dias para o Natal e quem compra ferramenta agora vai usá-la logo; a dica de calor ainda não saiu esta semana e complementa o Reels de carimbo das 18h.",
+   "midia": "cartao",
+   "rotulo": "Cuidado com o PLA",
+   "texto": "Ferramenta de PLA deforma acima de *55 °C*: seque à sombra, longe do sol forte e do carro.",
    "horario": "15:30",
    "ata": [
-    "Redator de stories: detalhe-da-ferramenta · \"Rolo de mão: Ø *86,4 mm*, gravação de 1,5 mm, sem guia\"",
-    "Revisor (rodada 1): aprovou — obs.: Story no limite: o texto tem 12 palavras, contando o 'Ø' como palavra. Qualquer acréscimo passa do máximo. Se quiser incluir algo, troque em vez de somar. | Clareza para quem não conhece a marca: o texto não diz que é um rolo de textura para argila nem qual é a estampa. Sugestão dentro do limite: 'Rolo de mão Renda nordestina: Ø *86,4 mm*, sem guia' (9 palavras). Assim, a gravação de 1,5 mm pode ir para outro story ou ficar na imagem. | 'sem guia' pode não ser entendido por quem está começando. Se couber, troque por algo como 'usa direto na placa, sem guia' ou explique o guia num story seguinte. Os dados dizem que o rolo padrão usa um guia (cabo com dois pinos) e o de mão dispensa. | A imagem é horizontal (2100x1400) e o story é vertical. Confira o enquadramento para o corte não esconder o cilindro e o relevo. | Produto fora do catálogo: está certo não ter preço. Se o story levar CTA, use 'WhatsApp (84) 99201-8148' ou 'chama no WhatsApp', nunca um valor."
+    "Redator de stories: dica-de-cuidado · \"Ferramenta de PLA deforma acima de *55 °C*: seque à sombra, longe do sol forte e do carro.\"",
+    "Revisor (rodada 1): aprovou — obs.: Precisão do fato: os DADOS dizem que o PLA deforma acima de \"cerca de 55 °C\" (~55 °C). Sugestão sem passar de 18 palavras: \"Ferramenta de PLA deforma perto dos *55 °C*: seque à sombra, longe do sol forte e do carro.\" | \"longe do carro\" pode soar estranho, porque o risco é deixar a ferramenta dentro do carro quente. Se quiser trocar, use \"fora do carro\" ou \"nem dentro do carro\" e confira se o cartão continua com no máximo 18 palavras. | Quem não conhece impressão 3D pode não saber o que é PLA. Opcional: trocar por \"Ferramenta impressa em PLA\" ou deixar a explicação para um story de bastidores. Não é grave, porque a dica se entende sem isso. | Bom candidato para fechar com \"salva para a sua próxima fornada\" num story seguinte ou no próximo carrossel de Cuidados. Registre o CTA usado, como pede o aprendizado 7."
    ],
-   "previa": "relatorios/previas/2026-12-17/story-1530.jpg"
+   "previa": "relatorios/previas/2026-12-18/story-1530.jpg"
   }
  ]
 }
