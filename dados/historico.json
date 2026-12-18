@@ -824,5 +824,17 @@
    "rolo-guia-para-rolos-de-textura-ceramica.jpg"
   ],
   "media_id": "18142134358651565"
+ },
+ {
+  "data": "2026-12-18T14:13:06.257255-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-cuidado",
+  "gancho": "Ferramenta de PLA deforma acima de *55 °C*: seque à sombra, longe do sol forte e do carro.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "17959313643343049",
+  "slot": "2026-12-18 15:30"
  }
 ]
