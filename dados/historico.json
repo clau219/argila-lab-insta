@@ -743,10 +743,7 @@
   ],
   "media_id": "18003265464103642",
   "slot": "2026-12-16 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-17T14:30:03.241830-03:00",
@@ -759,10 +756,7 @@
   ],
   "media_id": "18653612149001208",
   "slot": "2026-12-17 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-17T17:00:14.496969-03:00",
@@ -775,10 +769,7 @@
   ],
   "media_id": "18111127804994588",
   "slot": "2026-12-17 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-17T19:24:30.719056-03:00",
@@ -791,10 +782,7 @@
   ],
   "media_id": "18133006418484057",
   "slot": "2026-12-17 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-17T21:21:58.237855-03:00",
@@ -812,7 +800,16 @@
   ],
   "media_id": "18125427803601804",
   "permalink": "https://www.instagram.com/p/DhEdFCvCQRw/",
-  "do_plano": "2026-12-17"
+  "do_plano": "2026-12-17",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 8,
+   "views": 18,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  }
  },
  {
   "data": "2026-12-17T21:22:08.494935-03:00",
@@ -823,7 +820,8 @@
   "midias": [
    "rolo-guia-para-rolos-de-textura-ceramica.jpg"
   ],
-  "media_id": "18142134358651565"
+  "media_id": "18142134358651565",
+  "metricas": {}
  },
  {
   "data": "2026-12-18T14:13:06.257255-03:00",
@@ -835,7 +833,8 @@
    "cartao"
   ],
   "media_id": "17959313643343049",
-  "slot": "2026-12-18 15:30"
+  "slot": "2026-12-18 15:30",
+  "metricas": {}
  },
  {
   "data": "2026-12-18T16:55:47.477153-03:00",
@@ -847,7 +846,8 @@
    "cartao"
   ],
   "media_id": "18127531882940770",
-  "slot": "2026-12-18 15:30"
+  "slot": "2026-12-18 15:30",
+  "metricas": {}
  },
  {
   "data": "2026-12-18T19:19:51.423435-03:00",
@@ -859,7 +859,8 @@
    "cartao"
   ],
   "media_id": "18402795613203072",
-  "slot": "2026-12-18 15:30"
+  "slot": "2026-12-18 15:30",
+  "metricas": {}
  },
  {
   "data": "2026-12-19T13:20:58.317515-03:00",
@@ -871,7 +872,11 @@
    "rolo-renda-uso.jpg"
   ],
   "media_id": "17999676428897603",
-  "slot": "2026-12-19 12:30"
+  "slot": "2026-12-19 12:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-19T16:13:31.107006-03:00",
@@ -883,7 +888,11 @@
    "rolo-guia-montado.jpg"
   ],
   "media_id": "18134694170313058",
-  "slot": "2026-12-19 15:30"
+  "slot": "2026-12-19 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-19T18:37:12.410686-03:00",
@@ -895,6 +904,38 @@
    "cortador-classicos-de-natal.jpg"
   ],
   "media_id": "18162891715513002",
-  "slot": "2026-12-19 15:30"
+  "slot": "2026-12-19 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-19T20:50:50.390834-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Do catálogo",
+  "gancho": "Uma vila inteira em *25 carimbos*",
+  "legenda": "Faltam 6 dias para o Natal. Para quem ainda vai modelar enfeites, casinhas e placas da época, três kits de carimbos da coleção natalina:\n\n• Kit 25 Carimbos Modulares — Casinhas e Janelas: 25 mini carimbos de portas, janelas, telhados e textura de tijolo para montar vilas cerâmicas. R$ 69,90.\n• Kit 9",
+  "midias": [
+   "carimbo-casinhas-e-janelas.jpg",
+   "carimbo-flocos-de-neve-2.jpg",
+   "carimbo-icones-de-natal.jpg",
+   "cartao"
+  ],
+  "media_id": "18118518215521759",
+  "permalink": "https://www.instagram.com/reel/DhJjEh4oi0W/",
+  "do_plano": "2026-12-19"
+ },
+ {
+  "data": "2026-12-19T20:51:00.666543-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Uma vila natalina em *25 carimbos*. Faltam 6 dias para o Natal.",
+  "midias": [
+   "carimbo-casinhas-e-janelas.jpg"
+  ],
+  "media_id": "18114955196302554"
  }
 ]
