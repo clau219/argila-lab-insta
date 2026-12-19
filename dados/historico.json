@@ -860,5 +860,17 @@
   ],
   "media_id": "18402795613203072",
   "slot": "2026-12-18 15:30"
+ },
+ {
+  "data": "2026-12-19T13:20:58.317515-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: processo-do-dia",
+  "gancho": "Uma volta do rolo no guia, textura na *placa*.",
+  "midias": [
+   "rolo-renda-uso.jpg"
+  ],
+  "media_id": "17999676428897603",
+  "slot": "2026-12-19 12:30"
  }
 ]
