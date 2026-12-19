@@ -872,5 +872,17 @@
   ],
   "media_id": "17999676428897603",
   "slot": "2026-12-19 12:30"
+ },
+ {
+  "data": "2026-12-19T16:13:31.107006-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-ferramenta",
+  "gancho": "Estampa sem costura: uma volta a cada *90,5 mm*.",
+  "midias": [
+   "rolo-guia-montado.jpg"
+  ],
+  "media_id": "18134694170313058",
+  "slot": "2026-12-19 15:30"
  }
 ]
