@@ -884,5 +884,17 @@
   ],
   "media_id": "18134694170313058",
   "slot": "2026-12-19 15:30"
+ },
+ {
+  "data": "2026-12-19T18:37:12.410686-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: do-catalogo",
+  "gancho": "8 cortadores + carimbos de Natal: R$ 69,90, sob encomenda em *48 h*",
+  "midias": [
+   "cortador-classicos-de-natal.jpg"
+  ],
+  "media_id": "18162891715513002",
+  "slot": "2026-12-19 15:30"
  }
 ]
