@@ -937,5 +937,17 @@
    "carimbo-casinhas-e-janelas.jpg"
   ],
   "media_id": "18114955196302554"
+ },
+ {
+  "data": "2026-12-20T13:36:59.434312-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Qual textura você poria num *prato*? Responde este story e conta pra gente.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "17922215817508529",
+  "slot": "2026-12-20 12:30"
  }
 ]
