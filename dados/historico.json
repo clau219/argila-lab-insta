@@ -961,5 +961,17 @@
   ],
   "media_id": "18357750859266556",
   "slot": "2026-12-20 15:30"
+ },
+ {
+  "data": "2026-12-20T18:52:45.971476-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-cuidado",
+  "gancho": "O PLA das ferramentas deforma acima de *55 °C*: seque à sombra, longe do sol forte e do carro.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18081221582774301",
+  "slot": "2026-12-20 15:30"
  }
 ]
