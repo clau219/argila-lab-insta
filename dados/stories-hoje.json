@@ -1,5 +1,5 @@
 {
- "data": "2026-12-19",
+ "data": "2026-12-20",
  "stories": [
   {
    "horario": "09:00",
@@ -9,34 +9,24 @@
    "passou": true
   },
   {
-   "tipo": "processo-do-dia",
-   "porque": "Sábado ao meio-dia, um passo do processo mostra a ferramenta em uso, que alcançou mais que produto parado, sem repetir o carimbo natalino do post das 18h.",
-   "midia": "rolo-renda-uso.jpg",
-   "rotulo": "",
-   "texto": "Uma volta do rolo no guia, textura na *placa*.",
    "horario": "12:30",
-   "ata": [
-    "Redator de stories: processo-do-dia · \"Uma volta do rolo no guia, e a textura passa para a *placa de argila*.\"",
-    "Revisor (rodada 1): REPROVOU — Story (texto): 15 palavras, acima do limite de 12 para story com imagem. Conte: Uma, volta, do, rolo, no, guia, e, a, textura, passa, para, a, placa, de, argila. Corte para até 12 palavras, mantendo uma única ênfase. Sugestão de 10 palavras, com fato dos DADOS: \"Uma volta do rolo: *90,5 mm* de renda na argila.\" Outra opção, de 9 palavras: \"Uma volta do rolo no guia, textura na *placa*.\"",
-    "Redator reescreveu: \"Uma volta do rolo no guia, textura na *placa*.\"",
-    "Revisor (rodada 2): aprovou — obs.: Troque o adjetivo implícito por um número, como pede o tom: 'Uma volta do rolo: *90,5 mm* de renda.' A volta de 90,5 mm sem emenda está nos DADOS e no GUIA para o rolo padrão, que é o que aparece no guia nesta imagem. | A imagem é horizontal (2100x1400) e o story é vertical. Confira se o recorte mantém o rolo, o guia e a textura na placa visíveis, e se o texto não cobre a textura. | Como é story de processo, vale fechar com o canal de encomenda ('WhatsApp (84) 99201-8148') num adesivo ou link, se o design permitir. O rolo Renda nordestina não tem preço publicado: o caminho é chamar no WhatsApp."
-   ],
-   "previa": "relatorios/previas/2026-12-19/story-1230.jpg"
+   "tipo": "-",
+   "midia": "",
+   "texto": "",
+   "passou": true
   },
   {
-   "tipo": "detalhe-da-ferramenta",
-   "porque": "A tarde de sábado pede um número concreto do rolo, tipo ainda não usado hoje; o story de 12h30 já mostrou o rolo em uso, então aqui entra o desenho da estampa.",
-   "midia": "rolo-guia-montado.jpg",
-   "rotulo": "",
-   "texto": "Estampa sem costura: uma volta a cada *90,5 mm*.",
+   "tipo": "pergunta",
+   "porque": "Domingo à tarde, dia leve, e ainda não saiu pergunta hoje nem ontem; convida ceramistas a responder o story com a textura que usariam nas peças de Natal.",
+   "midia": "cartao",
+   "rotulo": "Pergunta do dia",
+   "texto": "Que textura você poria num prato de Natal? Responde aqui no story com o *rolo* que escolheria.",
    "horario": "15:30",
    "ata": [
-    "Redator de stories: detalhe-da-ferramenta · \"Estampa que emenda sem costura: uma volta a cada *90,5 mm* no rolo padrão.\"",
-    "Revisor (rodada 1): REPROVOU — Story (rolo-guia-montado.jpg): o texto tem 14 palavras e o limite para story com imagem é 12. Encurte mantendo o fato e a única ênfase, por exemplo: \"Estampa sem costura: uma volta a cada *90,5 mm*.\" (9 palavras).",
-    "Redator reescreveu: \"Estampa sem costura: uma volta a cada *90,5 mm*.\"",
-    "Revisor (rodada 2): aprovou — obs.: Clareza: \"sem costura\" pode soar como jargão para quem está começando. Sugestão dentro do limite: \"A estampa emenda sem marca: uma volta a cada *90,5 mm*.\" ou \"Uma volta do rolo: *90,5 mm* de estampa sem emenda.\" | O render mostra o rolo no guia, de lado, sem a textura na argila. O número fala da estampa contínua, que não aparece na imagem. Quando houver render ou vídeo do rolo passando na placa, ele combina melhor com este texto. | Opcional: como é story avulso, um sticker de link ou de texto com \"WhatsApp (84) 99201-8148\" (o CTA de story dos DADOS) ajuda quem quiser encomendar o rolo."
+    "Redator de stories: pergunta · \"Que textura você poria num prato de Natal? Responde aqui no story com o *rolo* que escolheria.\"",
+    "Revisor (rodada 1): aprovou — obs.: Texto do story: 'rolo' sozinho pode confundir quem não é ceramista. Troque por 'rolo de textura', mantendo a ênfase só em *textura* ou em *rolo de textura*. Ex.: 'Que textura você poria num prato de Natal? Conta qual *rolo de textura* escolheria.' (16 palavras). | O cartão não mostra nenhuma opção, então pedir 'o rolo que escolheria' exige que a pessoa já conheça o catálogo. Vale pôr no story uma caixinha de perguntas ou uma enquete com 2 rolos natalinos do catálogo (ex.: Azevinho e Bagas x Flocos de Neve), sem preço no cartão. Assim a resposta fica mais fácil e a pergunta ganha mais chance de comentário (aprendizado 8: o formato ainda precisa de teste). | 'Responde aqui no story' é coloquial e aceitável no tom da marca. Se quiser uma frase mais enxuta, use 'Conta pra gente:' ou simplesmente 'Responde na caixinha.' | Opcional: o uso de 'Natal' como data está correto ('prato de Natal'). Se quiser reforçar que é a data e não a cidade, troque por 'prato natalino'."
    ],
-   "previa": "relatorios/previas/2026-12-19/story-1530.jpg"
+   "previa": "relatorios/previas/2026-12-20/story-1530.jpg"
   }
  ]
 }

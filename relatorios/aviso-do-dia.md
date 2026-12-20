@@ -1,54 +1,53 @@
-## Programação de hoje — sábado, 19/12/2026
+## Programação de hoje — domingo, 20/12/2026
 
 | Horário | O quê |
 |---|---|
 | 09h00 | (horário já tinha passado quando a programação foi feita) |
-| 12h30 | Story · Processo do dia: "Uma volta do rolo no guia, textura na placa." |
-| 15h30 | Story · Detalhe da ferramenta: "Estampa sem costura: uma volta a cada 90,5 mm." |
-| **18h00** | **Reels** — "Uma vila inteira em 25 carimbos" + story do post (pronto e aprovado, prévia abaixo) |
+| 12h30 | (horário já tinha passado quando a programação foi feita) |
+| 15h30 | Story · Pergunta: "Que textura você poria num prato de Natal? Responde aqui no story com o rolo que escolheria." |
+| **18h00** | **Foto** — "O que vai na sacola kraft" + story do post (pronto e aprovado, prévia abaixo) |
 
 ### Prévia dos stories
 
-| 12h30 | 15h30 |
-|---|---|
-| <img src="https://raw.githubusercontent.com/clau219/argila-lab-insta/main/relatorios/previas/2026-12-19/story-1230.jpg" width="200"> | <img src="https://raw.githubusercontent.com/clau219/argila-lab-insta/main/relatorios/previas/2026-12-19/story-1530.jpg" width="200"> |
+| 15h30 |
+|---|
+| <img src="https://raw.githubusercontent.com/clau219/argila-lab-insta/main/relatorios/previas/2026-12-20/story-1530.jpg" width="200"> |
 
 ### Post das 18h
 
-**Capa e cenas do Reels (a última imagem é o story):**
+**Slides (a última imagem é o story):**
 
-<img src="https://raw.githubusercontent.com/clau219/argila-lab-insta/main/relatorios/previas/2026-12-19/post-01.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/argila-lab-insta/main/relatorios/previas/2026-12-19/post-02.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/argila-lab-insta/main/relatorios/previas/2026-12-19/post-03.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/argila-lab-insta/main/relatorios/previas/2026-12-19/post-04.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/argila-lab-insta/main/relatorios/previas/2026-12-19/post-05.jpg" width="150">
+<img src="https://raw.githubusercontent.com/clau219/argila-lab-insta/main/relatorios/previas/2026-12-20/post-01.jpg" width="150"> <img src="https://raw.githubusercontent.com/clau219/argila-lab-insta/main/relatorios/previas/2026-12-20/post-02.jpg" width="150">
 
 **Legenda:**
 
-> Faltam 6 dias para o Natal. Para quem ainda vai modelar enfeites, casinhas e placas da época, três kits de carimbos da coleção natalina:
+> O que vai na sacola kraft da argila lab (imagem: mockup 3D da embalagem).
 > 
-> • Kit 25 Carimbos Modulares — Casinhas e Janelas: 25 mini carimbos de portas, janelas, telhados e textura de tijolo para montar vilas cerâmicas. R$ 69,90.
-> • Kit 9 Carimbos com Cabo — Flocos de Neve: 9 flocos diferentes em carimbos cilíndricos, com pega firme. R$ 54,90.
-> • Kit 16 Carimbos Alto-Relevo — Ícones de Natal: 16 figuras natalinas para compor cenas e apliques. R$ 69,90.
+> 1. Sacola kraft com o adesivo terracota da marca.
+> 2. Saquinho de algodão para guardar a ferramenta. Ele protege o relevo de batidas e poeira.
+> 3. Cartão com QR para o nosso Instagram.
+> 4. Cartão de agradecimento com as dicas de cuidado no verso: lave logo após o uso com água morna e escova macia, seque à sombra (o PLA deforma acima de cerca de 55 °C) e guarde no saquinho.
 > 
-> Tudo sob encomenda, impresso em 3D (PLA): produção em 48 h. Entrega em Natal (RN) pela rota semanal; pedido com urgência, entrega a combinar. Enviamos para todo o Brasil, com código de rastreio. Pix ou cartão.
+> Antes de ir para a sacola, cada ferramenta é impressa em PLA, camada por camada, a partir de um desenho digital. Tudo é feito sob encomenda, com produção em 48 h.
 > 
-> As imagens são ilustrativas do catálogo.
+> Procurando presente de Natal para quem faz cerâmica? A ferramenta já chega embalada. Em Natal (RN), a entrega é pela rota semanal. Para o resto do Brasil, enviamos com código de rastreio. Se o pedido for urgente, a entrega é a combinar.
 > 
-> Encomendas pelo WhatsApp (84) 99201-8148 ou chama no direct: envie a lista e a gente confirma o prazo.
+> Encomendas pelo WhatsApp (84) 99201-8148 ou chama no direct.
 > 
-> Qual dos três você usaria primeiro?
+> de ateliê para ateliê.
 
-> #ceramica #ceramicaartesanal #ceramistas #carimboparaceramica #argila #ferramentasparaceramica #impressao3d
+> #ceramica #ceramicaartesanal #ceramistas #ferramentasparaceramica #impressao3d #potterytools #handmadeceramics
 
-**Story junto com o post:** "Uma vila natalina em 25 carimbos. Faltam 6 dias para o Natal."
+**Story junto com o post:** "Post novo: o que vai na sacola kraft da sua encomenda"
 
-**Por quê:** Reels Do catálogo publicado num sábado, de propósito, para separar o efeito do dia do efeito do tema; usa duas imagens inéditas de carimbos natalinos e lembra que faltam 6 dias para o Natal.
+**Por quê:** A cinco dias do Natal, mostrar como a ferramenta chega embalada ajuda quem procura presente para quem faz cerâmica, sem prometer data de entrega, e retoma as dicas de cuidado do carrossel de 15/12.
 
 <details><summary>Ata da agência</summary>
 
-- Estrategista: pauta do dia — Carimbos natalinos para montar uma vila e decorar: Kit 25 Carimbos Modulares Casinhas e Janelas (R$ 69,90), Kit 9 Carimbos com Cabo Flocos de Neve (R$ 54,90) e Kit 16 Ícones de Natal (R$ 69,90), cada preço sobre a própria imagem, prontos em 48 h.
-- Redator: reels · "Uma vila inteira em *25 carimbos*"
-- Revisor (rodada 1): REPROVOU — Story: "Faltam 6 dias." não diz para quê. Quem vê só o story pode entender que a oferta ou os kits acabam em 6 dias, um prazo que não existe (tudo é sob encomenda, sem estoque). Isso é falta de clareza e insinua um prazo inventado. Troque por "Uma vila natalina em *25 carimbos*. Faltam 6 dias para o Natal." (11 palavras, uma ênfase). Assim fica claro que se fala da data comemorativa.
-- Redator reescreveu: "Uma vila inteira em *25 carimbos*"
-- Revisor (rodada 2): aprovou — obs.: Legenda: faltando 6 dias para o Natal, 'Para quem ainda vai modelar enfeites, casinhas e placas da época' pode sugerir que o kit chega a tempo de modelar, secar e queimar antes do dia 25. O prazo é 48 h de produção mais o envio, e o dono ainda não definiu uma data-limite de pedido (aprendizado 10). Sugestão: tirar o 'ainda' ou trocar por 'Para as peças de Natal deste ano e do próximo'. O fechamento 'envie a lista e a gente confirma o prazo' pode ficar. | Pilar e formato: os Reels Do catálogo tiveram 17 e 16 de alcance, contra 32 e 93 dos Reels de Processo (aprendizado 5). Se houver espaço na semana, este post funcionaria melhor como carrossel, que tem mais views por pessoa. Outra opção é guardar os Reels para processo. | Série 'Faltam X dias' (legenda e story): pode continuar, mas o analista mostrou que ela não gera alcance. Não vale apoiar o gancho do story só na contagem. Uma opção: 'Portas, janelas e telhados em *25 carimbos*', com a contagem como segunda frase ou fora do story. | Story: está no limite de 12 palavras e não tem canal de encomenda. Se a cartela de CTA não entrar sozinha no story, troque 'Faltam 6 dias para o Natal' por 'WhatsApp (84) 99201-8148'. | Gancho: 'Uma vila inteira em *25 carimbos*' funciona com a imagem. 'Uma vila de argila em *25 carimbos*' deixaria mais claro, para quem não conhece, que a vila é modelada em cerâmica. | Pergunta final 'Qual dos três você usaria primeiro?': está boa e segue o aprendizado 8. Anote no registro que este post teve pergunta e CTA de WhatsApp/direct, para cruzar com os comentários depois (aprendizado 7).
-- Diretor de arte (rodada 2): aprovou, nota 8/10 — Sugestão (não reprova): na capa e na cena 1 o painel do gancho cobre o topo da placa e o telhado da casinha fica cortado; a placa e os carimbos aparecem quase inteiros e legíveis, então passa. | Sugestão: nas cenas 2 e 3 o texto de preço fica sobre madeira escura, legível, mas o terracota do preço é um pouco fraco; um peso maior ajudaria. | Sugestão: a cena 1 repete exatamente a imagem da capa em sequência; aceitável por ser o gancho continuando, mas dá para cortar a cena 1 mais curta. | Sugestão: no story o logotipo fica pequeno e solto no canto superior esquerdo, sobre carimbos; vale reposicionar quando possível.
+- Estrategista: pauta do dia — O que chega na encomenda: sacola kraft com o adesivo terracota, saquinho de algodão para guardar a ferramenta, cartão com QR e cartão de agradecimento com as dicas de cuidado no verso.
+- Redator: foto · "O que vai na *sacola kraft*"
+- Revisor (rodada 1): aprovou — obs.: Cena 1: 'QR' e 'cuidados' soltos ficam vagos para quem vê a imagem por 3 segundos sem legenda. Sugestão dentro de 7 palavras: 'Saquinho de algodão e cartão de *cuidados*'. | Legenda: 'presente de Natal' e 'Em Natal (RN)' estão em frases seguidas. Está correto, mas a leitura fica confusa. Considere separar em parágrafos ou começar o trecho de entrega com 'Para quem é de Natal (RN)...'. | Legenda: 'A ferramenta já chega embalada' pode soar como embalagem de presente. Para não criar expectativa, prefira 'A ferramenta chega na sacola kraft, com saquinho e cartão'. | Legenda: a primeira linha repete o gancho. Abra com algo mais sensorial ou técnico, por exemplo o saquinho que protege o relevo de 1,5 mm (medida do rolo padrão, só se a imagem for de rolo; aqui, melhor manter genérico). | Story: a imagem é horizontal (2400x1600). Confira se o recorte vertical não corta a sacola ou o cartão. | Faltam 10 dias para o Natal (data). Se o dono já tiver passado uma data-limite de pedido, ela fortaleceria o gancho de presente. Sem essa data, não cite prazo de chegada, como o plano já faz corretamente. | Registre o CTA usado (WhatsApp + direct) e o horário do post, como pede o analista.
+- Diretor de arte (rodada 1): aprovou, nota 8/10 — Sugestão (não reprova): feed com muito espaço vazio entre o título e a assinatura; o bloco de texto poderia ficar um pouco maior. | Sugestão: a cena planejada diz 'Saquinho de algodão, QR e cuidados', mas a mesma imagem do feed se repete; como é uma única cena, aceitável. | Sugestão: no story, o logotipo sozinho no topo ficou solto, mas é detalhe de gosto.
 
 </details>
 
@@ -57,9 +56,11 @@
 ### Publicação automática
 Tudo acima já passou pelo revisor e pelo diretor de arte e **sai sozinho** nos horários. Para barrar o que ainda não saiu hoje, responda a esta Issue (ou ao e-mail) com **não**.
 
-### O que saiu ontem (18/12)
-- 14:13 · Story (dica-de-cuidado): "Ferramenta de PLA deforma acima de 55 °C: seque à sombra, longe do sol forte e do carro."
-- 16:55 · Story (entrega): "Tudo sob encomenda: produção em 48 h. Rota para Natal (RN) toda semana; urgência, entrega a combinar."
-- 19:19 · Story (pergunta): "Que logo ou assinatura você carimbaria nas suas peças? Responde aqui no story."
+### O que saiu ontem (19/12)
+- 13:20 · Story (processo-do-dia): "Uma volta do rolo no guia, textura na placa."
+- 16:13 · Story (detalhe-da-ferramenta): "Estampa sem costura: uma volta a cada 90,5 mm."
+- 18:37 · Story (do-catalogo): "8 cortadores + carimbos de Natal: R$ 69,90, sob encomenda em 48 h"
+- 20:50 · Reels: "Uma vila inteira em 25 carimbos" — [ver](https://www.instagram.com/reel/DhJjEh4oi0W/)
+- 20:51 · Story (story): "Uma vila natalina em 25 carimbos. Faltam 6 dias para o Natal."
 
 Para pedir um post específico hoje: Actions → Instagram diário → Run workflow → campo "pedido".
