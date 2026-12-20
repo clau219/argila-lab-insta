@@ -949,5 +949,17 @@
   ],
   "media_id": "17922215817508529",
   "slot": "2026-12-20 12:30"
+ },
+ {
+  "data": "2026-12-20T16:27:33.850019-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Que textura você poria num prato de Natal? Responde aqui no story com o *rolo* que escolheria.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18357750859266556",
+  "slot": "2026-12-20 15:30"
  }
 ]
