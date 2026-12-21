@@ -873,10 +873,7 @@
   ],
   "media_id": "17999676428897603",
   "slot": "2026-12-19 12:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-19T16:13:31.107006-03:00",
@@ -889,10 +886,7 @@
   ],
   "media_id": "18134694170313058",
   "slot": "2026-12-19 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-19T18:37:12.410686-03:00",
@@ -905,10 +899,7 @@
   ],
   "media_id": "18162891715513002",
   "slot": "2026-12-19 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-19T20:50:50.390834-03:00",
@@ -925,7 +916,16 @@
   ],
   "media_id": "18118518215521759",
   "permalink": "https://www.instagram.com/reel/DhJjEh4oi0W/",
-  "do_plano": "2026-12-19"
+  "do_plano": "2026-12-19",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 22,
+   "views": 27,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  }
  },
  {
   "data": "2026-12-19T20:51:00.666543-03:00",
@@ -936,7 +936,8 @@
   "midias": [
    "carimbo-casinhas-e-janelas.jpg"
   ],
-  "media_id": "18114955196302554"
+  "media_id": "18114955196302554",
+  "metricas": {}
  },
  {
   "data": "2026-12-20T13:36:59.434312-03:00",
@@ -948,7 +949,11 @@
    "cartao"
   ],
   "media_id": "17922215817508529",
-  "slot": "2026-12-20 12:30"
+  "slot": "2026-12-20 12:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-20T16:27:33.850019-03:00",
@@ -960,7 +965,11 @@
    "cartao"
   ],
   "media_id": "18357750859266556",
-  "slot": "2026-12-20 15:30"
+  "slot": "2026-12-20 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-20T18:52:45.971476-03:00",
@@ -972,6 +981,35 @@
    "cartao"
   ],
   "media_id": "18081221582774301",
-  "slot": "2026-12-20 15:30"
+  "slot": "2026-12-20 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-20T21:19:38.114208-03:00",
+  "tipo": "post",
+  "formato": "foto",
+  "pilar": "Bastidores",
+  "gancho": "O que vai na *sacola kraft*",
+  "legenda": "O que vai na sacola kraft da argila lab (imagem: mockup 3D da embalagem).\n\n1. Sacola kraft com o adesivo terracota da marca.\n2. Saquinho de algodão para guardar a ferramenta. Ele protege o relevo de batidas e poeira.\n3. Cartão com QR para o nosso Instagram.\n4. Cartão de agradecimento com as dicas de",
+  "midias": [
+   "embalagem-kit-sacola.jpg"
+  ],
+  "media_id": "18096244418238203",
+  "permalink": "https://www.instagram.com/p/DhMLL4cCVST/",
+  "do_plano": "2026-12-20"
+ },
+ {
+  "data": "2026-12-20T21:19:56.588210-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Post novo: o que vai na *sacola kraft* da sua encomenda",
+  "midias": [
+   "embalagem-kit-sacola.jpg"
+  ],
+  "media_id": "18086648426341857"
  }
 ]
