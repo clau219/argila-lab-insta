@@ -1,5 +1,5 @@
 {
- "data": "2026-12-20",
+ "data": "2026-12-21",
  "stories": [
   {
    "horario": "09:00",
@@ -16,17 +16,11 @@
    "passou": true
   },
   {
-   "tipo": "pergunta",
-   "porque": "Domingo à tarde, dia leve, e ainda não saiu pergunta hoje nem ontem; convida ceramistas a responder o story com a textura que usariam nas peças de Natal.",
-   "midia": "cartao",
-   "rotulo": "Pergunta do dia",
-   "texto": "Que textura você poria num prato de Natal? Responde aqui no story com o *rolo* que escolheria.",
    "horario": "15:30",
-   "ata": [
-    "Redator de stories: pergunta · \"Que textura você poria num prato de Natal? Responde aqui no story com o *rolo* que escolheria.\"",
-    "Revisor (rodada 1): aprovou — obs.: Texto do story: 'rolo' sozinho pode confundir quem não é ceramista. Troque por 'rolo de textura', mantendo a ênfase só em *textura* ou em *rolo de textura*. Ex.: 'Que textura você poria num prato de Natal? Conta qual *rolo de textura* escolheria.' (16 palavras). | O cartão não mostra nenhuma opção, então pedir 'o rolo que escolheria' exige que a pessoa já conheça o catálogo. Vale pôr no story uma caixinha de perguntas ou uma enquete com 2 rolos natalinos do catálogo (ex.: Azevinho e Bagas x Flocos de Neve), sem preço no cartão. Assim a resposta fica mais fácil e a pergunta ganha mais chance de comentário (aprendizado 8: o formato ainda precisa de teste). | 'Responde aqui no story' é coloquial e aceitável no tom da marca. Se quiser uma frase mais enxuta, use 'Conta pra gente:' ou simplesmente 'Responde na caixinha.' | Opcional: o uso de 'Natal' como data está correto ('prato de Natal'). Se quiser reforçar que é a data e não a cidade, troque por 'prato natalino'."
-   ],
-   "previa": "relatorios/previas/2026-12-20/story-1530.jpg"
+   "tipo": "-",
+   "midia": "",
+   "texto": "",
+   "passou": true
   }
  ]
 }
