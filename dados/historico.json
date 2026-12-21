@@ -1034,5 +1034,17 @@
    "curtidas": 0,
    "comentarios": 0
   }
+ },
+ {
+  "data": "2026-12-21T19:43:51.126415-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: entrega",
+  "gancho": "Sob encomenda, pronto em *48 h*. Rota semanal para Natal (RN) e envio para todo o Brasil.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18082206122749500",
+  "slot": "2026-12-21 15:30"
  }
 ]
