@@ -920,8 +920,8 @@
   "metricas": {
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 22,
-   "views": 27,
+   "reach": 23,
+   "views": 32,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -950,10 +950,7 @@
   ],
   "media_id": "17922215817508529",
   "slot": "2026-12-20 12:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-20T16:27:33.850019-03:00",
@@ -966,10 +963,7 @@
   ],
   "media_id": "18357750859266556",
   "slot": "2026-12-20 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-20T18:52:45.971476-03:00",
@@ -999,7 +993,16 @@
   ],
   "media_id": "18096244418238203",
   "permalink": "https://www.instagram.com/p/DhMLL4cCVST/",
-  "do_plano": "2026-12-20"
+  "do_plano": "2026-12-20",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 5,
+   "views": 8,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  }
  },
  {
   "data": "2026-12-20T21:19:56.588210-03:00",
@@ -1010,7 +1013,11 @@
   "midias": [
    "embalagem-kit-sacola.jpg"
   ],
-  "media_id": "18086648426341857"
+  "media_id": "18086648426341857",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-21T17:40:38.341880-03:00",
@@ -1022,6 +1029,10 @@
    "rolo-renda-uso.jpg"
   ],
   "media_id": "18090316247708928",
-  "slot": "2026-12-21 15:30"
+  "slot": "2026-12-21 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  }
 ]
