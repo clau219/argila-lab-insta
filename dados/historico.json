@@ -1011,5 +1011,17 @@
    "embalagem-kit-sacola.jpg"
   ],
   "media_id": "18086648426341857"
+ },
+ {
+  "data": "2026-12-21T17:40:38.341880-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: processo-do-dia",
+  "gancho": "Uma volta do rolo, a textura *emendada* na placa de argila",
+  "midias": [
+   "rolo-renda-uso.jpg"
+  ],
+  "media_id": "18090316247708928",
+  "slot": "2026-12-21 15:30"
  }
 ]
