@@ -1077,5 +1077,17 @@
   "media_id": "18132871795876960",
   "permalink": "https://www.instagram.com/reel/DhO_65EpoOO/",
   "do_plano": "2026-12-21"
+ },
+ {
+  "data": "2026-12-22T15:46:38.070697-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-cuidado",
+  "gancho": "Seque a ferramenta à sombra: o PLA deforma acima de *55 °C*. Evite sol forte e carro.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "17922341802263676",
+  "slot": "2026-12-22 15:30"
  }
 ]
