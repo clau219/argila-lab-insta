@@ -1101,5 +1101,17 @@
   ],
   "media_id": "18138167722706026",
   "slot": "2026-12-22 15:30"
+ },
+ {
+  "data": "2026-12-22T20:29:33.666740-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Que textura você poria numa *bandeja*? Responde este story com uma palavra.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18112785977347118",
+  "slot": "2026-12-22 15:30"
  }
 ]
