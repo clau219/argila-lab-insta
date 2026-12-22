@@ -976,10 +976,7 @@
   ],
   "media_id": "18081221582774301",
   "slot": "2026-12-20 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-20T21:19:38.114208-03:00",
@@ -1014,10 +1011,7 @@
    "embalagem-kit-sacola.jpg"
   ],
   "media_id": "18086648426341857",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-21T17:40:38.341880-03:00",
@@ -1045,7 +1039,11 @@
    "cartao"
   ],
   "media_id": "18082206122749500",
-  "slot": "2026-12-21 15:30"
+  "slot": "2026-12-21 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-21T21:59:01.505912-03:00",
@@ -1057,6 +1055,27 @@
    "rolo-guia-montado.jpg"
   ],
   "media_id": "18122162552107814",
-  "slot": "2026-12-21 15:30"
+  "slot": "2026-12-21 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-21T23:39:15.561207-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Peça pronta",
+  "gancho": "Cinco perfis de alça num só *kit*",
+  "legenda": "Kit de moldes de alças com cinco perfis: arco, domo, redondo, retangular e triângulo.\n\nSão moldes de apoio para modelagem, impressos em PLA, camada por camada, a partir de um desenho digital.\n\nFaltam 4 dias para o Natal. Se as peças natalinas já estão encaminhadas, este é um bom momento para pensar ",
+  "midias": [
+   "molde-alcas-kit.jpg",
+   "cartao",
+   "embalagem-kit-sacola.jpg",
+   "cartao"
+  ],
+  "media_id": "18132871795876960",
+  "permalink": "https://www.instagram.com/reel/DhO_65EpoOO/",
+  "do_plano": "2026-12-21"
  }
 ]
