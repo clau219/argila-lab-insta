@@ -1046,5 +1046,17 @@
   ],
   "media_id": "18082206122749500",
   "slot": "2026-12-21 15:30"
+ },
+ {
+  "data": "2026-12-21T21:59:01.505912-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-ferramenta",
+  "gancho": "A estampa do rolo emenda sem costura a cada *90,5 mm*",
+  "midias": [
+   "rolo-guia-montado.jpg"
+  ],
+  "media_id": "18122162552107814",
+  "slot": "2026-12-21 15:30"
  }
 ]
