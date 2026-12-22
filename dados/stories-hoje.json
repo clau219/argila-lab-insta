@@ -1,5 +1,5 @@
 {
- "data": "2026-12-21",
+ "data": "2026-12-22",
  "stories": [
   {
    "horario": "09:00",
@@ -20,7 +20,7 @@
    "tipo": "-",
    "midia": "",
    "texto": "",
-   "passou": true
+   "erro": "O revisor barrou o story: Story (cartão): o texto tem 19 palavras se '55' e '°C' contarem separados, acima do limite de 18 do cartão. Corte para no máximo 18. Sugestão (17 palavras): 'Sua ferramenta deforma acima de cerca de *55 °C*: seque à sombra, longe do sol e do carro.'"
   }
  ]
 }
