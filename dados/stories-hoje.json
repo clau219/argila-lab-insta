@@ -1,5 +1,5 @@
 {
- "data": "2026-12-22",
+ "data": "2026-12-23",
  "stories": [
   {
    "horario": "09:00",
@@ -16,11 +16,19 @@
    "passou": true
   },
   {
+   "tipo": "detalhe-da-ferramenta",
+   "porque": "Hoje ainda não saiu story avulso e a tarde pede um detalhe técnico com número; o rolo padrão complementa o Reels de moldes das 18h sem repeti-lo e usa uma mídia nova.",
+   "midia": "rolo-guia-montado.jpg",
+   "rotulo": "",
+   "texto": "Rolo padrão: relevo de *1,5 mm*, estampa sem emenda.",
    "horario": "15:30",
-   "tipo": "-",
-   "midia": "",
-   "texto": "",
-   "erro": "O revisor barrou o story: Story (cartão): o texto tem 19 palavras se '55' e '°C' contarem separados, acima do limite de 18 do cartão. Corte para no máximo 18. Sugestão (17 palavras): 'Sua ferramenta deforma acima de cerca de *55 °C*: seque à sombra, longe do sol e do carro.'"
+   "ata": [
+    "Redator de stories: detalhe-da-ferramenta · \"Rolo padrão: relevo de *1,5 mm* e estampa que emenda a cada 90,5 mm.\"",
+    "Revisor (rodada 1): REPROVOU — Story (texto): 14 palavras, acima do limite de 12 para story com imagem (a mídia é render, não 'cartao'). Corte para até 12, por exemplo: 'Rolo padrão: relevo de *1,5 mm*, estampa sem emenda.' (8 palavras) ou 'Uma volta do rolo: *90,5 mm*, sem emenda.' (7 palavras). Mantenha uma ênfase só.",
+    "Redator reescreveu: \"Rolo padrão: relevo de *1,5 mm*, estampa sem emenda.\"",
+    "Revisor (rodada 2): aprovou — obs.: Os dados dizem relevo de 'cerca de' 1,5 mm. O texto está aceitável, mas, para ser mais fiel, pode virar 'relevo de ~*1,5 mm*'. Outra opção é trocar a segunda metade por outro número confirmado: 'estampa emenda a cada 90,5 mm'. | A imagem é horizontal (2100x1400) e o story é vertical. Confira se o enquadramento mantém o rolo e o guia inteiros e longe da área do texto. | 'Estampa sem emenda' pode não ficar claro para quem não conhece rolo de textura. Uma alternativa sensorial e concreta, dentro dos 12 palavras: 'Uma volta a cada 90,5 mm, sem costura na argila'. | Os aprendizados pedem CTA escrito na tela. Se couber no layout do story, inclua 'WhatsApp (84) 99201-8148' (cta.story) como rótulo à parte, sem passar de 12 palavras no texto principal."
+   ],
+   "previa": "relatorios/previas/2026-12-23/story-1530.jpg"
   }
  ]
 }
