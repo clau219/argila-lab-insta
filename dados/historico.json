@@ -920,8 +920,8 @@
   "metricas": {
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 23,
-   "views": 32,
+   "reach": 24,
+   "views": 33,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -994,8 +994,8 @@
   "metricas": {
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 5,
-   "views": 8,
+   "reach": 7,
+   "views": 13,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -1024,10 +1024,7 @@
   ],
   "media_id": "18090316247708928",
   "slot": "2026-12-21 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-21T19:43:51.126415-03:00",
@@ -1040,10 +1037,7 @@
   ],
   "media_id": "18082206122749500",
   "slot": "2026-12-21 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-21T21:59:01.505912-03:00",
@@ -1056,10 +1050,7 @@
   ],
   "media_id": "18122162552107814",
   "slot": "2026-12-21 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-21T23:39:15.561207-03:00",
@@ -1076,7 +1067,16 @@
   ],
   "media_id": "18132871795876960",
   "permalink": "https://www.instagram.com/reel/DhO_65EpoOO/",
-  "do_plano": "2026-12-21"
+  "do_plano": "2026-12-21",
+  "metricas": {
+   "curtidas": 2,
+   "comentarios": 0,
+   "reach": 12,
+   "views": 14,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2
+  }
  },
  {
   "data": "2026-12-22T15:46:38.070697-03:00",
@@ -1088,7 +1088,11 @@
    "cartao"
   ],
   "media_id": "17922341802263676",
-  "slot": "2026-12-22 15:30"
+  "slot": "2026-12-22 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-22T17:56:59.787639-03:00",
@@ -1100,7 +1104,11 @@
    "rolo-flocos-de-neve.jpg"
   ],
   "media_id": "18138167722706026",
-  "slot": "2026-12-22 15:30"
+  "slot": "2026-12-22 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-22T20:29:33.666740-03:00",
@@ -1112,6 +1120,27 @@
    "cartao"
   ],
   "media_id": "18112785977347118",
-  "slot": "2026-12-22 15:30"
+  "slot": "2026-12-22 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-22T22:13:12.846576-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Processo",
+  "gancho": "Mesmo oval, *240 x 120 mm*, toda vez",
+  "legenda": "Bandeja, travessa, base de peça de uso: quando o formato se repete, quem mede é o cortador.\n\nO cortador oval da argila lab tem 240 x 120 mm, barra central e a placa da marca. Você lamina a placa de argila, apoia o cortador e corta. A próxima peça sai do mesmo tamanho da anterior.\n\nArgila grudando no",
+  "midias": [
+   "cortador-bolacha-geral.jpg",
+   "cartao",
+   "cartao",
+   "cartao"
+  ],
+  "media_id": "18129246245034962",
+  "permalink": "https://www.instagram.com/reel/DhRa3qYBhla/",
+  "do_plano": "2026-12-22"
  }
 ]
