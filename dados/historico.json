@@ -1166,5 +1166,17 @@
   ],
   "media_id": "18019083920993557",
   "slot": "2026-12-23 15:30"
+ },
+ {
+  "data": "2026-12-23T20:25:29.434535-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: processo-do-dia",
+  "gancho": "*5 perfis* de alça: arco, domo, redondo, retangular e triângulo",
+  "midias": [
+   "molde-alcas-kit.jpg"
+  ],
+  "media_id": "18144992167733667",
+  "slot": "2026-12-23 15:30"
  }
 ]
