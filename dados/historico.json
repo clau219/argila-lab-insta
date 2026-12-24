@@ -920,8 +920,8 @@
   "metricas": {
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 24,
-   "views": 33,
+   "reach": 25,
+   "views": 34,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -994,8 +994,8 @@
   "metricas": {
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 7,
-   "views": 13,
+   "reach": 8,
+   "views": 15,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -1071,8 +1071,8 @@
   "metricas": {
    "curtidas": 2,
    "comentarios": 0,
-   "reach": 12,
-   "views": 14,
+   "reach": 14,
+   "views": 18,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2
@@ -1089,10 +1089,7 @@
   ],
   "media_id": "17922341802263676",
   "slot": "2026-12-22 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-22T17:56:59.787639-03:00",
@@ -1105,10 +1102,7 @@
   ],
   "media_id": "18138167722706026",
   "slot": "2026-12-22 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-22T20:29:33.666740-03:00",
@@ -1121,10 +1115,7 @@
   ],
   "media_id": "18112785977347118",
   "slot": "2026-12-22 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-22T22:13:12.846576-03:00",
@@ -1141,7 +1132,16 @@
   ],
   "media_id": "18129246245034962",
   "permalink": "https://www.instagram.com/reel/DhRa3qYBhla/",
-  "do_plano": "2026-12-22"
+  "do_plano": "2026-12-22",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 8,
+   "views": 8,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  }
  },
  {
   "data": "2026-12-23T15:30:33.087950-03:00",
@@ -1153,7 +1153,11 @@
    "rolo-guia-montado.jpg"
   ],
   "media_id": "17885434593546748",
-  "slot": "2026-12-23 15:30"
+  "slot": "2026-12-23 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-23T17:50:49.991427-03:00",
@@ -1165,7 +1169,11 @@
    "cartao"
   ],
   "media_id": "18019083920993557",
-  "slot": "2026-12-23 15:30"
+  "slot": "2026-12-23 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-23T20:25:29.434535-03:00",
@@ -1177,6 +1185,38 @@
    "molde-alcas-kit.jpg"
   ],
   "media_id": "18144992167733667",
-  "slot": "2026-12-23 15:30"
+  "slot": "2026-12-23 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-23T22:23:24.391835-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Processo",
+  "gancho": "Cinco curvas para a alça da sua *caneca*",
+  "legenda": "Em janeiro tem caneca nova na bancada. A alça é onde a mão pousa todo dia.\n\nO kit de moldes de alças da argila lab traz 5 perfis de apoio para modelar alças: arco, domo, redondo, retangular e triângulo.\n\nO kit é impresso em PLA, camada por camada, a partir de um desenho digital. A imagem é um render",
+  "midias": [
+   "molde-alcas-kit.jpg",
+   "cartao",
+   "cartao",
+   "cartao"
+  ],
+  "media_id": "17980323947943101",
+  "permalink": "https://www.instagram.com/reel/DhUA08vhLKF/",
+  "do_plano": null
+ },
+ {
+  "data": "2026-12-23T22:23:42.217176-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Qual perfil de alça vai na sua *caneca*? Uma palavra.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18017908157762760"
  }
 ]
