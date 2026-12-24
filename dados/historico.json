@@ -1230,5 +1230,17 @@
   ],
   "media_id": "18115164542215509",
   "slot": "2026-12-24 15:30"
+ },
+ {
+  "data": "2026-12-24T17:47:21.864314-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: bom-dia-do-atelie",
+  "gancho": "Uma volta do rolo, uma *renda* inteira na argila. Boa véspera, ceramistas.",
+  "midias": [
+   "rolo-renda-uso.jpg"
+  ],
+  "media_id": "18138886003707460",
+  "slot": "2026-12-24 15:30"
  }
 ]
