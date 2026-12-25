@@ -291,6 +291,17 @@ def _juntar(partes, duracoes, destino):
     return total
 
 
+def instantes(cenas):
+    """Segundo do vídeo em que cada cena está inteira na tela, já com a legenda, e antes da transição de saída.
+    Em reels() a cena k entra inteira na soma das durações anteriores e começa a sair TRANSICAO antes do fim."""
+    saida, inicio = [], 0.0
+    for c in cenas:
+        seg = float(c["segundos"])
+        saida.append(inicio + 0.75 * (seg - TRANSICAO))
+        inicio += seg
+    return saida
+
+
 def reels(cenas, destino, gancho="", com_final=True):
     tmp = Path(tempfile.mkdtemp())
     partes, duracoes = [], []

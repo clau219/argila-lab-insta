@@ -91,6 +91,32 @@ def catalogo_midia():
     return itens
 
 
+def catalogo_texto(catalogo):
+    """O catálogo em linhas curtas, agrupado por linha de produto. Vai em cache."""
+    grupos = {}
+    for c in catalogo:
+        if c["tipo"] != "cartao":
+            grupos.setdefault("parceiros" if c.get("origem") else (c.get("linha") or "sem linha"), []).append(c)
+    linhas = ["=== CATÁLOGO DE MÍDIA ===",
+              "Cada linha: arquivo | tipo e formato | usos nos últimos 30 dias | descrição."]
+    for nome, itens in grupos.items():
+        linhas.append(f"\n[{nome}]" + (" ateliê/cliente parceiro (autorizado; o crédito entra sozinho na tela e na legenda)"
+                                       if nome == "parceiros" else ""))
+        for c in itens:
+            formato = f"{c['tipo']} {c.get('formato', '')}".strip()
+            linhas.append(f"{c['arquivo']} | {formato} | {c.get('usos_30_dias', 0)} | {c['descricao']}")
+    linhas += [f"\n[{c['arquivo']}] {c['descricao']}" for c in catalogo if c["tipo"] == "cartao"]
+    return "\n".join(linhas)
+
+
+def com_usos(catalogo, historico):
+    """Anota em cada item quantas vezes ele já apareceu nos últimos 30 dias."""
+    uso = resumo_historico(historico)[1]
+    for item in catalogo:
+        item["usos_30_dias"] = uso.get(item["arquivo"], 0)
+    return catalogo
+
+
 def resumo_historico(historico, dias=30):
     limite = (agora() - timedelta(days=dias)).isoformat()
     recentes = [h for h in historico if h.get("data", "") >= limite]
@@ -106,10 +132,8 @@ def resumo_historico(historico, dias=30):
 def planejar(historico, extra="", pauta=None, correcoes=None, anterior=None):
     """Redator: escreve o plano do dia. Com `correcoes`, reescreve `anterior` atendendo à equipe."""
     from .ia import contexto_marca, perguntar
-    catalogo = catalogo_midia()
-    hist_txt, uso = resumo_historico(historico)
-    for item in catalogo:
-        item["usos_30_dias"] = uso.get(item["arquivo"], 0)
+    catalogo = com_usos(catalogo_midia(), historico)
+    hist_txt, _ = resumo_historico(historico)
 
     hoje = agora()
     dia = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"][hoje.weekday()]
@@ -118,9 +142,6 @@ def planejar(historico, extra="", pauta=None, correcoes=None, anterior=None):
     else:
         pauta_txt = "(sem pauta do estrategista para hoje: decida você, seguindo a estratégia)"
     pedido = f"""Hoje é {dia}, {hoje.strftime('%d/%m/%Y')} (horário de Brasília). Pense em datas que importam para ceramistas e para quem compra presente (Natal, Dia das Mães, feiras e lançamentos do ESTOQUE E AGENDA) e se vale falar delas agora.
-
-=== CATÁLOGO DE MÍDIA (usos_30_dias = quantas vezes já apareceu) ===
-{json.dumps(catalogo, ensure_ascii=False)}
 
 === HISTÓRICO DOS ÚLTIMOS POSTS (com métricas quando já existem) ===
 {hist_txt}
@@ -139,7 +160,8 @@ Planeje o post e o story de hoje."""
 
 Reescreva o plano completo corrigindo esses pontos e mantendo o que estava bom."""
 
-    plano = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="high", modelo=MODELO, quem="redator")  # Opus: no Sonnet estourava limites de palavras
+    plano = perguntar(SISTEMA.format(contexto=contexto_marca()), pedido, ESQUEMA, esforco="high", modelo=MODELO, quem="redator",
+                      fixo=catalogo_texto(catalogo))  # Opus: no Sonnet estourava limites de palavras
     return validar(plano, catalogo)
 
 

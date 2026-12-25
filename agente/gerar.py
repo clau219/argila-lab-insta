@@ -108,14 +108,11 @@ def _previas_post(plano, pasta):
     pecas, fontes = plano["pecas"], []
     if pecas["post"]["formato"] == "reels":
         fontes.append(pasta / pecas["post"]["capa"])
-        t = 0.0
-        for i, c in enumerate(plano["post"]["cenas"]):
-            seg = float(c["segundos"])
+        for i, t in enumerate(R.instantes(plano["post"]["cenas"])):
             if i:
                 q = pasta / f"_previa{i:02d}.jpg"
-                R.rodar(["-ss", f"{t + seg * 0.6:.2f}", "-i", pasta / "reels.mp4", "-frames:v", "1", "-q:v", "3", q])
+                R.rodar(["-ss", f"{t:.2f}", "-i", pasta / "reels.mp4", "-frames:v", "1", "-q:v", "3", q])
                 fontes.append(q)
-            t += seg - R.TRANSICAO
     else:
         fontes += [pasta / n for n in pecas["post"]["arquivos"]]
     fontes = fontes[:10]

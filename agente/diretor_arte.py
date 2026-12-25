@@ -44,15 +44,13 @@ numa rodada anterior, seja coerente com o que pediu: não peça de volta uma ima
 
 
 def _quadros_reels(plano, pasta):
-    """Extrai um quadro do meio de cada cena do Reels."""
+    """Extrai um quadro de cada cena do Reels, no instante em que ela está inteira na tela."""
     video = pasta / "reels.mp4"
-    quadros, t = [], 0.0
-    for i, c in enumerate(plano["post"]["cenas"]):
-        seg = float(c["segundos"])
+    cenas, quadros = plano["post"]["cenas"], []
+    for i, (c, t) in enumerate(zip(cenas, R.instantes(cenas))):
         destino = pasta / f"_quadro{i + 1:02d}.jpg"
-        R.rodar(["-ss", f"{t + seg * 0.6:.2f}", "-i", video, "-frames:v", "1", "-q:v", "3", destino])
+        R.rodar(["-ss", f"{t:.2f}", "-i", video, "-frames:v", "1", "-q:v", "3", destino])
         quadros.append((f"cena {i + 1} ({c['midia']})", destino))
-        t += seg - R.TRANSICAO
     return quadros
 
 

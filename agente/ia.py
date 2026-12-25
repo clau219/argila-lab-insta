@@ -80,17 +80,21 @@ def _registrar_uso(modelo, uso, quem):
         pass
 
 
-def _sistema_em_blocos(sistema):
-    """Briefing da marca primeiro, em cache: é o mesmo prefixo para redator, revisor e rodadas da mesma execução."""
+def _sistema_em_blocos(sistema, fixo=""):
+    """Briefing da marca primeiro, em cache: é o mesmo prefixo para redator, revisor e rodadas da mesma execução.
+    `fixo` (o catálogo de mídia) é o segundo trecho em cache: só texto que não muda entre uma chamada e outra."""
     ctx = contexto_marca()
+    blocos = []
     if ctx and ctx in sistema:
-        papel = sistema.replace(ctx, "(o briefing da marca está no bloco anterior)").strip()
-        return [{"type": "text", "text": ctx, "cache_control": {"type": "ephemeral"}},
-                {"type": "text", "text": papel}]
-    return sistema
+        sistema = sistema.replace(ctx, "(o briefing da marca está no bloco anterior)").strip()
+        blocos.append({"type": "text", "text": ctx, "cache_control": {"type": "ephemeral"}})
+    if fixo:
+        blocos.append({"type": "text", "text": fixo, "cache_control": {"type": "ephemeral"}})
+    return [*blocos, {"type": "text", "text": sistema}] if blocos else sistema
 
 
-def perguntar(sistema, conteudo, esquema=None, esforco="medium", max_tokens=16000, modelo=None, quem="agente"):
+def perguntar(sistema, conteudo, esquema=None, esforco="medium", max_tokens=16000, modelo=None, quem="agente",
+              fixo=""):
     """Uma chamada ao Claude. Com `esquema`, devolve o JSON já lido; sem, devolve o texto."""
     modelo = modelo or MODELO_DIARIO
     output_config = {"effort": esforco}
@@ -102,7 +106,7 @@ def perguntar(sistema, conteudo, esquema=None, esforco="medium", max_tokens=1600
     resp = cliente().beta.messages.create(
         model=modelo,
         max_tokens=max_tokens,
-        system=_sistema_em_blocos(sistema),
+        system=_sistema_em_blocos(sistema, fixo),
         output_config=output_config,
         messages=[{"role": "user", "content": conteudo}],
         **extra,

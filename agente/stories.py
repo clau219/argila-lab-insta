@@ -102,16 +102,13 @@ def _stories_recentes(historico, dias=2):
 def planejar_story(historico, extra="", correcoes=None, anterior=None, horario=None):
     from .estrategista import pauta_de_hoje
     from .ia import contexto_marca, perguntar
-    from .planejar import catalogo_midia
-    catalogo = catalogo_midia()
+    from .planejar import catalogo_midia, catalogo_texto, com_usos
+    catalogo = com_usos(catalogo_midia(), historico)
     hoje = agora()
     dia = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"][hoje.weekday()]
     pauta = pauta_de_hoje()
     h, m = (int(x) for x in (horario or hoje.strftime("%H:%M")).split(":"))
     pedido = f"""Hoje: {dia}, {hoje.strftime('%d/%m/%Y')}. Este story vai ao ar às {h:02d}h{m:02d} (Brasília) — story da {_turno(h)}.
-
-=== CATÁLOGO DE MÍDIA ===
-{json.dumps(catalogo, ensure_ascii=False)}
 
 === STORIES DE ONTEM E DE HOJE ===
 {_stories_recentes(historico)}
@@ -129,7 +126,8 @@ Planeje o story."""
 === CORREÇÕES DO REVISOR (atenda TODAS) ===
 {correcoes}"""
     sistema = SISTEMA.format(tipos="\n".join(f"- {k}: {v}" for k, v in TIPOS.items()), contexto=contexto_marca())
-    st = perguntar(sistema, pedido, ESQUEMA, esforco="medium", quem="redator de stories")
+    st = perguntar(sistema, pedido, ESQUEMA, esforco="medium", quem="redator de stories",
+                   fixo=catalogo_texto(catalogo))
     existentes = {c["arquivo"] for c in catalogo}
     if st["midia"] not in existentes:
         st["midia"] = "cartao"
