@@ -1319,5 +1319,17 @@
   ],
   "media_id": "18348900820276330",
   "slot": "2026-12-25 15:30"
+ },
+ {
+  "data": "2026-12-25T20:10:40.136075-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-ferramenta",
+  "gancho": "Furos de respiro de *1 mm* evitam o efeito ventosa",
+  "midias": [
+   "carimbo-marca-argila-lab.jpg"
+  ],
+  "media_id": "18408971176206212",
+  "slot": "2026-12-25 15:30"
  }
 ]
