@@ -1154,10 +1154,7 @@
   ],
   "media_id": "17885434593546748",
   "slot": "2026-12-23 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-23T17:50:49.991427-03:00",
@@ -1170,10 +1167,7 @@
   ],
   "media_id": "18019083920993557",
   "slot": "2026-12-23 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-23T20:25:29.434535-03:00",
@@ -1186,10 +1180,7 @@
   ],
   "media_id": "18144992167733667",
   "slot": "2026-12-23 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-23T22:23:24.391835-03:00",
@@ -1206,7 +1197,16 @@
   ],
   "media_id": "17980323947943101",
   "permalink": "https://www.instagram.com/reel/DhUA08vhLKF/",
-  "do_plano": null
+  "do_plano": null,
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 6,
+   "views": 11,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  }
  },
  {
   "data": "2026-12-23T22:23:42.217176-03:00",
@@ -1217,7 +1217,11 @@
   "midias": [
    "cartao"
   ],
-  "media_id": "18017908157762760"
+  "media_id": "18017908157762760",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-24T15:09:30.559052-03:00",
@@ -1229,7 +1233,11 @@
    "cartao"
   ],
   "media_id": "18115164542215509",
-  "slot": "2026-12-24 15:30"
+  "slot": "2026-12-24 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-24T17:47:21.864314-03:00",
@@ -1241,7 +1249,11 @@
    "rolo-renda-uso.jpg"
   ],
   "media_id": "18138886003707460",
-  "slot": "2026-12-24 15:30"
+  "slot": "2026-12-24 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-24T20:12:37.774524-03:00",
@@ -1253,6 +1265,35 @@
    "cartao"
   ],
   "media_id": "17913740127328712",
-  "slot": "2026-12-24 15:30"
+  "slot": "2026-12-24 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-24T22:11:23.432701-03:00",
+  "tipo": "post",
+  "formato": "foto",
+  "pilar": "Quem fez",
+  "gancho": "Nossa assinatura em *4 mm*. E a sua?",
+  "legenda": "Este é o carimbo da própria argila lab (render 3D): o vaso em corte e o nome, em relevo espelhado para a marca sair legível na argila.\n\nÉ o mesmo padrão que seguimos quando um ateliê pede o próprio logo:\n· placa de 3 mm com relevo de 4 mm\n· paredes com saída de 5° e topo arredondado R 0,2, para não ",
+  "midias": [
+   "carimbo-marca-argila-lab.jpg"
+  ],
+  "media_id": "18113074468956749",
+  "permalink": "https://www.instagram.com/p/DhWkSiEiSXr/",
+  "do_plano": "2026-12-24"
+ },
+ {
+  "data": "2026-12-24T22:11:40.189892-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Seu logo num carimbo assim? WhatsApp (84) *99201-8148*",
+  "midias": [
+   "carimbo-marca-argila-lab.jpg"
+  ],
+  "media_id": "18125998172053305"
  }
 ]
