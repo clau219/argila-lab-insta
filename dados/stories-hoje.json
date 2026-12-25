@@ -1,5 +1,5 @@
 {
- "data": "2026-12-24",
+ "data": "2026-12-25",
  "stories": [
   {
    "horario": "09:00",
@@ -16,19 +16,19 @@
    "passou": true
   },
   {
-   "tipo": "dica-de-cuidado",
-   "porque": "Véspera de Natal, muita ferramenta nova vai ser usada; uma dica calma de cuidado é útil e esse tipo ainda não saiu hoje nem ontem.",
-   "midia": "cartao",
-   "rotulo": "Cuidado com o PLA",
-   "texto": "Ferramenta de PLA deforma acima de *55 °C*: seque à sombra, longe de sol forte e carro.",
+   "tipo": "processo-do-dia",
+   "porque": "Dia de Natal, sem venda: mostra o teste do rolo na placa de argila, sem repetir tipo nem mídia de ontem e sem antecipar o Reels de cuidados.",
+   "midia": "rolo-renda-textura-argila.jpg",
+   "rotulo": "",
+   "texto": "Uma volta do rolo: *90,5 mm* de estampa sem emenda",
    "horario": "15:30",
    "ata": [
-    "Redator de stories: dica-de-cuidado · \"Ferramenta de PLA deforma acima de *55 °C*: seque à sombra, longe de sol forte e de carro fechado.\"",
-    "Revisor (rodada 1): REPROVOU — Story (cartão): o texto tem 19 palavras se \"°C\" contar separado de \"55\" (Ferramenta / de / PLA / deforma / acima / de / *55 / °C*: / seque / à / sombra, / longe / de / sol / forte / e / de / carro / fechado). O limite do cartão é de 6 a 18 palavras. Corte o excesso mantendo o fato dos DADOS (\"evite sol forte e carro\"), por exemplo: \"Ferramenta de PLA deforma acima de *~55 °C*: seque à sombra, longe de sol forte e carro.\" São 17 palavras e a ênfase continua única.",
-    "Redator reescreveu: \"Ferramenta de PLA deforma acima de *55 °C*: seque à sombra, longe de sol forte e carro.\"",
-    "Revisor (rodada 2): aprovou — obs.: Precisão do fato: os DADOS dizem que o PLA deforma acima de 'cerca de 55 °C' (~55 °C). Sugestão: 'Ferramenta de PLA deforma acima de *~55 °C*: seque à sombra, longe de sol forte e carro.' ou 'acima de cerca de *55 °C*'. O texto fica com 17 a 18 palavras, ainda dentro do limite do cartão. | Clareza para quem não conhece o termo: 'PLA' pode não dizer nada a quem está começando. Para ficar mais claro, troque por 'Ferramenta impressa em 3D (PLA) deforma...' ou 'Sua ferramenta de PLA, o plástico da impressão 3D, deforma...'. Confira se o texto continua com no máximo 18 palavras. | Opcional: fechar com o CTA útil na tela ('salva para a sua próxima fornada'), como sugere o aprendizado 6. Só cabe se o texto continuar dentro de 18 palavras. Uma saída é encurtar para 'PLA deforma acima de *~55 °C*: seque à sombra. Salva para a próxima fornada.'"
+    "Redator de stories: processo-do-dia · \"Teste na placa: a estampa dá uma volta a cada *90,5 mm* e emenda sem costura.\"",
+    "Revisor (rodada 1): REPROVOU — Story (texto): 16 palavras; o limite do story sobre imagem é 12. O limite de 6 a 18 palavras vale só para a mídia \"cartao\", e aqui a mídia é a imagem do rolo. Corte para no máximo 12 palavras, mantendo uma única ênfase. Sugestão (10 palavras): \"Uma volta do rolo: *90,5 mm* de estampa sem emenda\".",
+    "Redator reescreveu: \"Uma volta do rolo: *90,5 mm* de estampa sem emenda\"",
+    "Revisor (rodada 2): aprovou — obs.: O dado de 90,5 mm vale para o rolo padrão (Ø 25,8 mm, 100 mm de comprimento). O rolo de mão Renda nordestina tem Ø 86,4 mm, então a volta dele é bem maior. Confirme que a imagem mostra a textura do rolo padrão Renda nordestina. Se houver dúvida, troque por um texto que não dependa do modelo, ex.: 'Relevo de *1,5 mm* na placa crua', que vale para os dois. | A imagem mostra a placa já texturizada, não o rolo passando. Para um story de 'processo do dia', a frase faz sentido, mas quem não conhece a marca pode não ligar 'rolo' à placa. 'Uma volta do rolo de textura: *90,5 mm* sem emenda' (10 palavras) deixa mais claro. | Pelo aprendizado 5, vale colocar o CTA na tela (ex.: sticker ou texto 'salva para a sua próxima fornada') e registrar qual CTA saiu. | A imagem já teve 3 usos em 30 dias. Se houver outra mídia de Renda nordestina ou do guia, considere alternar para não cansar quem segue."
    ],
-   "previa": "relatorios/previas/2026-12-24/story-1530.jpg"
+   "previa": "relatorios/previas/2026-12-25/story-1530.jpg"
   }
  ]
 }
