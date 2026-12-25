@@ -1295,5 +1295,17 @@
    "carimbo-marca-argila-lab.jpg"
   ],
   "media_id": "18125998172053305"
+ },
+ {
+  "data": "2026-12-25T15:10:58.231163-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: processo-do-dia",
+  "gancho": "Uma volta do rolo: *90,5 mm* de estampa sem emenda",
+  "midias": [
+   "rolo-renda-textura-argila.jpg"
+  ],
+  "media_id": "17925928851549581",
+  "slot": "2026-12-25 15:30"
  }
 ]
