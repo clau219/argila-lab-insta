@@ -1375,5 +1375,17 @@
    "rolo-renda-pecas.jpg"
   ],
   "media_id": "18364002808168482"
+ },
+ {
+  "data": "2026-12-26T14:13:20.328994-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Qual textura você poria num *prato*? Responde este story com uma palavra.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "17919442629480754",
+  "slot": "2026-12-26 15:30"
  }
 ]
