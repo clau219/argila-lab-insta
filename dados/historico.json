@@ -1136,8 +1136,8 @@
   "metricas": {
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 8,
-   "views": 8,
+   "reach": 9,
+   "views": 9,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -1199,13 +1199,13 @@
   "permalink": "https://www.instagram.com/reel/DhUA08vhLKF/",
   "do_plano": null,
   "metricas": {
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
-   "reach": 6,
-   "views": 11,
+   "reach": 8,
+   "views": 13,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   }
  },
  {
@@ -1218,10 +1218,7 @@
    "cartao"
   ],
   "media_id": "18017908157762760",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-24T15:09:30.559052-03:00",
@@ -1234,10 +1231,7 @@
   ],
   "media_id": "18115164542215509",
   "slot": "2026-12-24 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-24T17:47:21.864314-03:00",
@@ -1250,10 +1244,7 @@
   ],
   "media_id": "18138886003707460",
   "slot": "2026-12-24 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-24T20:12:37.774524-03:00",
@@ -1266,10 +1257,7 @@
   ],
   "media_id": "17913740127328712",
   "slot": "2026-12-24 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-24T22:11:23.432701-03:00",
@@ -1283,7 +1271,16 @@
   ],
   "media_id": "18113074468956749",
   "permalink": "https://www.instagram.com/p/DhWkSiEiSXr/",
-  "do_plano": "2026-12-24"
+  "do_plano": "2026-12-24",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 8,
+   "views": 16,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  }
  },
  {
   "data": "2026-12-24T22:11:40.189892-03:00",
@@ -1294,7 +1291,11 @@
   "midias": [
    "carimbo-marca-argila-lab.jpg"
   ],
-  "media_id": "18125998172053305"
+  "media_id": "18125998172053305",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-25T15:10:58.231163-03:00",
@@ -1306,7 +1307,11 @@
    "rolo-renda-textura-argila.jpg"
   ],
   "media_id": "17925928851549581",
-  "slot": "2026-12-25 15:30"
+  "slot": "2026-12-25 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-25T17:44:54.276612-03:00",
@@ -1318,7 +1323,11 @@
    "cartao"
   ],
   "media_id": "18348900820276330",
-  "slot": "2026-12-25 15:30"
+  "slot": "2026-12-25 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-25T20:10:40.136075-03:00",
@@ -1330,6 +1339,41 @@
    "carimbo-marca-argila-lab.jpg"
   ],
   "media_id": "18408971176206212",
-  "slot": "2026-12-25 15:30"
+  "slot": "2026-12-25 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-25T22:02:01.497155-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Cuidados",
+  "gancho": "Argila grudando no rolo? *Amido de milho*",
+  "legenda": "Argila grudando no relevo do rolo ou do carimbo? Duas saídas simples:\n\n1. Polvilhe amido de milho na ferramenta.\n2. Trabalhe a argila mais firme.\n\nCom o relevo da ferramenta limpo, a marca sai inteira na placa. O rolo padrão tem relevo de cerca de 1,5 mm e o rolo de mão Renda nordestina, gravação de",
+  "midias": [
+   "rolo-mao-renda.jpg",
+   "rolo-renda-uso.jpg",
+   "cartao",
+   "rolo-renda-detalhe-peca.jpg",
+   "rolo-guia-montado.jpg",
+   "cartao",
+   "cartao"
+  ],
+  "media_id": "18497399560115430",
+  "permalink": "https://www.instagram.com/reel/DhZH-PzoZ3V/",
+  "do_plano": "2026-12-25"
+ },
+ {
+  "data": "2026-12-25T22:02:10.720961-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Argila grudando no rolo? Dica nova no feed: *amido de milho*.",
+  "midias": [
+   "rolo-renda-pecas.jpg"
+  ],
+  "media_id": "18364002808168482"
  }
 ]
