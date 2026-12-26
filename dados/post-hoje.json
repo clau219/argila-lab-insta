@@ -1,87 +1,69 @@
 {
- "data": "2026-12-25",
+ "data": "2026-12-26",
  "plano": {
-  "pilar": "Cuidados",
-  "porque": "No dia de Natal, sem venda: refazemos como Reels o teste de conteúdo útil pedido pelo analista, com 'salva para a sua próxima fornada' escrito na tela (CTA registrado).",
+  "pilar": "Processo",
+  "porque": "No pós-Natal, a pauta vira para peças de uso de janeiro, e a linha extrusora quase não apareceu. A imagem agora entra uma única vez, inteira e fora da capa, sem prometer a tira extrudada que o acervo não mostra. Pedido à equipe: um render da tira de argila saindo do disco.",
   "post": {
    "formato": "reels",
-   "gancho": "Argila grudando no rolo? *Amido de milho*",
+   "gancho": "12 discos, 12 *perfis* para a extrusora",
    "cenas": [
     {
-     "midia": "rolo-mao-renda.jpg",
-     "texto": "",
-     "segundos": 1.5
+     "midia": "cartao",
+     "texto": "Formas geométricas e *vazadas*, em discos para extrusora de argila",
+     "segundos": 2.5
     },
     {
-     "midia": "rolo-renda-uso.jpg",
-     "texto": "Polvilhe *amido de milho* na ferramenta",
+     "midia": "extrusora-discos.jpg",
+     "texto": "Triângulo, gota, meia-lua, flor, hexágono, *anel*",
+     "segundos": 3.5
+    },
+    {
+     "midia": "cartao",
+     "texto": "Qual destes perfis você usaria *primeiro*? Responde com uma palavra",
      "segundos": 2.5
     },
     {
      "midia": "cartao",
-     "texto": "Ainda grudando? Trabalhe a argila *mais firme* antes de texturizar",
+     "texto": "Impresso em PLA, sob encomenda. Produção em *48 h*.",
      "segundos": 2.5
-    },
-    {
-     "midia": "rolo-renda-detalhe-peca.jpg",
-     "texto": "Rolo limpo, a *marca* sai inteira",
-     "segundos": 2.0
-    },
-    {
-     "midia": "rolo-guia-montado.jpg",
-     "texto": "Depois: *água morna* e escova macia",
-     "segundos": 2.0
-    },
-    {
-     "midia": "cartao",
-     "texto": "Guarde no *saquinho*: protege o relevo de batidas e poeira",
-     "segundos": 2.5
-    },
-    {
-     "midia": "cartao",
-     "texto": "Salva este vídeo para a sua próxima *fornada*",
-     "segundos": 2.0
     }
    ],
-   "legenda": "Argila grudando no relevo do rolo ou do carimbo? Duas saídas simples:\n\n1. Polvilhe amido de milho na ferramenta.\n2. Trabalhe a argila mais firme.\n\nCom o relevo da ferramenta limpo, a marca sai inteira na placa. O rolo padrão tem relevo de cerca de 1,5 mm e o rolo de mão Renda nordestina, gravação de 1,5 mm: detalhe fino que vale manter livre de argila.\n\nDepois do uso, logo em seguida: água morna e escova macia. Lava-louças, não.\nPara guardar: no saquinho, que protege o relevo de batidas e poeira.\n\n(Imagens em render 3D, peças ilustrativas.)\n\nHoje é dia de Natal: um bom descanso para as mãos que trabalham o barro.\n\nSalva para a sua próxima fornada. Encomendas pelo WhatsApp (84) 99201-8148 ou chama no direct.",
+   "legenda": "12 discos, 12 perfis para a extrusora de argila: triângulo, gota, meia-lua, flor, hexágono, anel.\n\nSão perfis geométricos e vazados, impressos em PLA camada por camada a partir de um desenho digital. A imagem é um render 3D.\n\nQual perfil você usaria primeiro? Responde aqui com uma palavra.\n\nTudo é feito sob encomenda, com produção em 48 h. Temos rota semanal para Natal (RN) e enviamos para todo o Brasil com código de rastreio. O pagamento é por Pix ou cartão. Para saber o preço dos discos, chama no WhatsApp (84) 99201-8148 ou no direct.\n\nO cuidado é o de sempre: lave com água morna e escova macia logo após o uso. Seque à sombra, porque o PLA deforma acima de cerca de 55 °C.\n\nSalva para a sua próxima fornada.",
    "hashtags": [
     "#ceramica",
     "#ceramicaartesanal",
     "#ceramistas",
     "#argila",
-    "#rolodetextura",
     "#ferramentasparaceramica",
-    "#texturaceramica",
-    "#pottery"
+    "#impressao3d",
+    "#potterytools"
    ]
   },
   "story": {
-   "midia": "rolo-renda-pecas.jpg",
-   "texto": "Argila grudando no rolo? Dica nova no feed: *amido de milho*."
+   "midia": "extrusora-discos.jpg",
+   "texto": "Qual destes 12 perfis você usaria *primeiro*? Post novo no feed"
   },
   "ata": [
-   "Estrategista: pauta do dia — Argila grudando na ferramenta: polvilhe amido de milho ou trabalhe a argila mais firme. Depois, lave com água morna e escova macia e guarde no saquinho.",
-   "Redator: reels · \"Argila grudando no rolo? *Amido de milho*\"",
-   "Revisor (rodada 1): REPROVOU — Cena 4 (rolo-renda-textura-argila.jpg), 'Gravação de *1,5 mm* na placa': os DADOS dão 1,5 mm como o relevo do rolo (rolo padrão: 'relevo de cerca de 1,5 mm'; rolo de mão: 'gravação de 1,5 mm'). Não há dado sobre a profundidade da marca na argila, que depende da pressão. Dizer que a placa fica com 1,5 mm é medida inventada. Corrija para algo como 'Textura de rolo com relevo *1,5 mm*' (6 palavras) ou 'Marca do relevo de *1,5 mm*'.",
-   "Redator reescreveu: \"Argila grudando no rolo? *Amido de milho*\"",
-   "Revisor (rodada 2): aprovou — obs.: Legenda: 'Hoje é dia de Natal' só vale se o post sair em 25/12. Confirme a data de publicação. Se não for 25/12, troque ou retire a frase. A forma está certa: 'Natal' como data, sem confusão com a cidade. | Duração: as cenas somam 15,5 s, e ainda entra a cartela final automática. A estratégia pede Reels de 7 a 15 s. Sugestão: tirar 0,5 s do cartão 'Depois do uso...' (2,5 → 2,0 s) ou juntar as cenas de lavagem e guarda num cartão só. | Cena 4 (rolo-renda-textura-argila.jpg): o texto 'Rolo com relevo de cerca de *1,5 mm*' repete o nome da linha, que o selo já mostra. Além disso, a imagem é a placa texturizada, não o rolo. Sugestão que casa melhor com a imagem: 'Relevo de cerca de *1,5 mm* na ferramenta' ou 'Detalhe de *1,5 mm*: vale manter limpo'. | Cena 6: 'saquinho' fica vago para quem não conhece a marca. Sugestão: 'Guarde no *saquinho de algodão* que vem com a ferramenta' (12 palavras, dentro do limite do cartão). | Conteúdo: o Reels é de Cuidados e deixou de fora 'seque à sombra' (PLA deforma acima de ~55 °C: evite sol forte e carro), que está nos DADOS. É o cuidado mais importante no calor do RN. Dá para incluir ao menos na legenda. | Formato: 4 das 7 cenas são cartões só de texto. Os aprendizados mostram que Reels com a ferramenta montada e em uso rendem mais. Considere usar rolo-polvo-montado.jpg em uma das cenas, por exemplo atrás do cartão do amido ou no lugar dele com o mesmo texto, para ter mais imagem de ferramenta. | Registro: anote o CTA na tela ('Salva este vídeo para a sua próxima fornada') e o horário de publicação. O analista pediu isso para validar o teste 'conteúdo útil gera salvamento' (aprendizado 6).",
-   "Diretor de arte (rodada 2): pediu ajustes, nota 6/10 — Cena 1 repete a capa: é a mesma imagem (rolo-mao-renda.jpg) com o mesmo gancho, então os 2s iniciais ficam redundantes. Trocar a cena 1 por rolo-renda-uso.jpg e deixar o gancho só na capa, ou tirar a cena 1 e começar direto no cartão do amido. | Sequência com 5 cartões tipográficos e só 1 imagem real depois da capa: o vídeo fica monótono e cansativo. Pôr imagem de apoio na cena 2: rolo-renda-uso.jpg (rolo passando na placa) com o texto do amido. Pôr rolo-guia-montado.jpg na cena 5 (limpeza) ou rolo-renda-pecas.jpg na cena 6 (guardar). | Cena 4: a placa de argila aparece como faixa pequena no meio do quadro, com muito creme vazio acima e abaixo. A legenda 'relevo de cerca de 1,5 mm' é um dado solto e não conversa com o que vem antes e depois. Mover para depois do uso (ferramenta → uso → resultado) e, se possível, trocar por rolo-renda-detalhe-peca.jpg, que preenche melhor o quadro. | Story: rolo-polvo-montado.jpg é o rolo Polvo com guia branco em fundo preto, mas o texto e o Reels falam do rolo Renda terracota, então a imagem não bate com o conteúdo. Trocar por rolo-mao-renda.jpg ou rolo-renda-uso.jpg. O selo 'ROLOS DE TEXTURA' sobre o fundo preto está ok. | Story: o logo no topo está solto e sem o nome 'argila lab', é só um detalhe de gosto. A faixa de contato (WhatsApp · @argila_lab) está em corpo pequeno, então vale aumentar um pouco.",
-   "Redator reescreveu: \"Argila grudando no rolo? *Amido de milho*\"",
-   "Revisor (rodada 3): REPROVOU — Cena 4 (rolo-renda-detalhe-peca.jpg): o texto 'Relevo de *1,5 mm* sem argila presa' está sobre a imagem de um copo pronto com a textura, não sobre a ferramenta. Assim, parece que o relevo do copo mede 1,5 mm. Os DADOS só dão a medida do relevo do rolo (cerca de 1,5 mm no padrão; 1,5 mm de gravação no rolo de mão), não a profundidade da marca na peça. Além disso, 'sem argila presa' não faz sentido sobre um copo: quem vê por 3 segundos não entende que a frase fala da ferramenta limpa. Corrija de um destes jeitos: (a) mantenha o texto e troque a mídia para rolo-mao-renda.jpg, que tem gravação de 1,5 mm exata; ou (b) mantenha o copo e troque o texto por algo sobre o resultado, sem medida, ex.: 'Rolo limpo, a *marca* sai inteira'.",
-   "Redator reescreveu: \"Argila grudando no rolo? *Amido de milho*\"",
-   "Revisor (rodada 4): aprovou — obs.: Legenda, 'Hoje é dia de Natal': só vale se o post sair em 25/12. Se a data mudar, troque por 'Feliz Natal' ou retire a frase, para não afirmar uma data errada. Anote a data e a hora da publicação, como pede o analista. | Cena 4 ('Rolo limpo, a *marca* sai inteira'): o texto é uma consequência lógica da dica, mas não está escrito nos DADOS. Uma opção mais fiel ao guia: 'Sem argila no relevo, a *marca* sai inteira'. A imagem mostra o copo, não o rolo; 'relevo' liga melhor o texto à textura que aparece. | Cena 3 (cartão): 'antes de texturizar' é um acréscimo ao guia, que diz só 'trabalhe a argila mais firme'. Não está errado, mas 'Ainda grudando? Trabalhe a argila *mais firme*' fica fiel ao guia e com o mesmo sentido. | Cena 6 (cartão): 'saquinho' fica vago para quem não conhece a marca. Use 'Guarde no *saquinho de algodão*: protege o relevo de batidas e poeira'. O saquinho de algodão consta na embalagem dos DADOS. | Gancho e cena 2 repetem a mesma ênfase (*amido de milho*). Na cena 2, prefira enfatizar outra parte ('*Polvilhe* amido de milho na ferramenta') ou deixe sem ênfase. | Cena 5 ('Depois: *água morna* e escova macia') está sobre o guia montado, parado. Funciona, mas um cartão ou a imagem do rolo de mão combinaria melhor com o tema da lavagem. Considere também incluir 'sem lava-louças' na tela (cabe em 7 palavras: 'Água morna, escova macia, sem *lava-louças*'). | Legenda: 'Depois do uso, logo em seguida' é redundante. Use 'Logo depois do uso: água morna e escova macia.' | Registre no relatório que o CTA 'salva para a sua próxima fornada' saiu na tela (cena 7) e na legenda. É o teste pedido pelo analista no item 6.",
-   "Diretor de arte (rodada 4): NÃO aprovou, mas é a última rodada: segue com aviso, nota 6/10 — cena 1: ainda repete a capa (rolo-mao-renda.jpg com o mesmo gancho, sem texto próprio), então os primeiros 1,5s ficam redundantes. A rodada anterior pediu para trocar a cena 1 por rolo-renda-uso.jpg ou tirar a cena. Remover a cena 1 e começar direto na cena do amido (rolo-renda-uso.jpg). | Story: a imagem rolo-renda-pecas.jpg mostra copo, bandeja e rolo e funciona bem. O selo 'ROLOS DE TEXTURA' e o texto estão legíveis. O logo no topo segue solto, sem o nome 'argila lab'. Esse detalhe de gosto não reprova. Sugestão: aumentar um pouco o corpo da linha de WhatsApp e @argila_lab. | Capa: a textura do rolo aparece bem abaixo do painel e o gancho está legível. Com o recorte 3:4 na grade, a faixa terracota fica um pouco colada ao painel. Sugestão de gosto, não reprova. | Sequência: depois da cena 2 vêm 2 cartões e 1 imagem (cenas 3 e 4), com cartões demais no fim (cenas 6 e 7 seguidas). Se possível, trocar o cartão da cena 6 (saquinho) por embalagem-kit-sacola.jpg, que mostra o saquinho de algodão. Mostra o que o texto diz e quebra a sequência de cartões."
+   "Estrategista: pauta do dia — Discos de extrusora: cada perfil (triângulo, gota, meia-lua, flor, hexágono, anel) define o formato da tira de argila que sai.",
+   "Redator: reels · \"12 discos, 12 *perfis* de tira\"",
+   "Revisor (rodada 1): REPROVOU — Story: 'Post novo: 12 perfis. Qual você usaria primeiro? *Uma palavra*.' não se entende sozinho. No Instagram, '12 perfis' sem complemento soa como '12 perfis de conta', e o leitor não sabe que se trata de discos de extrusora nem do formato da tira de argila. 'Uma palavra' solto também fica sem sentido. Corrigir para algo como: 'Qual perfil de tira de argila você usaria primeiro? Responde com *uma palavra*' (até 12 palavras, uma ênfase).",
+   "Redator reescreveu: \"12 discos, 12 *perfis* de tira de argila\"",
+   "Revisor (rodada 2): aprovou — obs.: Pilar: o plano diz 'Processo', mas não há processo na tela. São três cenas do mesmo render parado e três cartões. O analista pede Reels com a ferramenta em uso e o resultado na argila. Melhor classificar como 'Peça pronta' ou 'Do catálogo', ou guardar a pauta para quando houver vídeo da extrusora com o disco soltando a tira. | Cenas 1 a 3: a mesma imagem (extrusora-discos.jpg) aparece por 6,5 s seguidos e fica monótona. Peça ao design um zoom ou recorte diferente em cada cena, por exemplo cena 2 nos três primeiros perfis e cena 3 nos outros três. Outra opção é juntar as cenas 2 e 3 numa só. | Cenas 2 e 3: 'Triângulo, gota, *meia-lua*' e 'Flor, hexágono, *anel*' são listas soltas. Quem vê por 3 segundos pode não ligar os nomes aos discos. Sugestão para a cena 2: 'Perfis em triângulo, gota, *meia-lua*'. | Pergunta ao seguidor: o analista pede o último teste com a pergunta de resposta curta na tela e na legenda. No Reels ela está só na legenda e no story. Vale trocar o cartão final ('Salva para a sua próxima fornada e escolhe o seu perfil', que mistura dois pedidos) por um CTA único. Se a escolha for o teste da pergunta, use 'Qual perfil você usaria? Responde com *uma palavra*'. Se não, deixe só 'Salva para a sua *próxima fornada*'. | Legenda: o catálogo tem a 'Extrusora de Argila + 30 Discos' a R$ 99,90. O '12 discos' do gancho pode soar como um kit de 12 à venda, o que não está nos dados. Deixe claro que o render mostra 12 perfis de exemplo. Se quiser citar o item do catálogo com preço, só faça isso sobre a imagem desse mesmo produto, o que não é o caso aqui. Manter 'chama no WhatsApp' para os discos do render está correto. | Legenda: 'As imagens são render 3D' é uma imagem só. Escreva 'A imagem é um render 3D'. | Legenda: está longa, com seis blocos. Dá para enxugar o bloco de entrega e pagamento numa linha só e deixar a pergunta e o CTA mais visíveis.",
+   "Diretor de arte (rodada 2): pediu ajustes, nota 5/10 — cena 2 e cena 3: a mesma imagem (extrusora-discos.jpg) aparece duas vezes seguidas em cartão pequeno e não muda entre elas. O texto 'Flor, hexágono, anel' e 'Triângulo, gota, meia-lua' não aponta para nada na imagem. Fundir as duas em uma única cena com a grade completa e texto 'Triângulo, gota, meia-lua, flor, hexágono, anel', ou reduzir para uma só e encurtar a duração. | cena 1 e capa: o recorte em zoom mostra os discos cortados nas bordas, com discos da fileira de cima só em fatias sob o painel. A ferramenta não aparece inteira abaixo do gancho. Reduzir o zoom para a grade 4x3 aparecer inteira abaixo do painel, ou usar um enquadramento que mostre 6 discos completos sem cortes nas laterais. | sequência sem a etapa de uso e resultado na argila: vai de discos para cartões de texto sem mostrar a tira de argila saindo do disco. O catálogo não tem imagem de extrusora em uso; evitar prometer 'o desenho vira o perfil' sem prova visual. Alternativa: manter só cartões e ajustar o texto da cena 4 para descrever o que a imagem mostra, ou sinalizar a necessidade de render da tira extrudada. | cenas 4, 5 e 6: três cartões de texto seguidos, sem imagem, deixam o final pesado e monótono. Intercalar a imagem da extrusora entre o cartão 4 e o 5, ou juntar os cartões 5 e 6 em um só. | cena 5: 'Impresso em PLA, sob encomenda, produção em 48 h' é informação logística num cartão com muito vazio e sem imagem. Aceitável, mas o cartão ficaria melhor após a cena do produto.",
+   "Redator reescreveu: \"12 discos, 12 *perfis* para a extrusora\"",
+   "Revisor (rodada 3): aprovou — obs.: Quantidade de discos (gancho, legenda e story): '12 discos' vem do render. Os DADOS só dizem 'discos com perfis variados' e não informam quantos discos a ferramenta tem. O catálogo tem 'Extrusora de Argila + 30 Discos · R$ 99,90', e '12 discos' pode dar a entender que se vende um kit de 12. Sugestão: 'Seis perfis, um disco para cada' ou deixar claro que são perfis mostrados no render ('12 dos perfis possíveis'). Se o dono confirmar que os discos do render fazem parte da Extrusora + 30 Discos, dá para citar R$ 99,90, mas só sobre a imagem desse produto. | Pilar: está marcado como 'Processo', mas o post é um render parado dos discos, sem ferramenta em uso nem resultado na argila. Pelo aprendizado 3 do analista, o que puxa alcance é Processo de verdade. Reclassifique como 'Peça pronta' ou 'Do catálogo', ou guarde a pauta para quando houver vídeo da extrusora saindo com a argila. | Cena 4 (cartão): tem duas ideias num cartão só (produção sob encomenda em 48 h + CTA de salvar), e a estratégia pede uma ideia por cartão. Sugestão: deixar só 'Salva para a sua *próxima fornada*' na tela. O 48 h já está na legenda e a cartela final entra sozinha. | Ritmo: as cenas de 3,0 s passam da faixa de corte de 1,5 a 2,5 s. Baixe as cenas 1 e 4 para 2,5 s. | A mesma imagem (extrusora-discos.jpg) aparece nas cenas 1 e 3 e de novo no story, porque o acervo tem só um render de discos. Para a cena 3 virar outra imagem, considere trocá-la por um cartão com a pergunta ('Qual destes perfis você usaria *primeiro*?'), alternando imagem e cartão. | Story: 'perfis de disco' pode não ficar claro para quem não conhece a extrusora. Sugestão dentro de 12 palavras: 'Post novo: 12 perfis para extrusora. Qual você usaria? *Uma palavra*'. | Legenda: 'As imagens são render 3D' → 'As imagens são renders 3D' (plural) ou 'A imagem é um render 3D'. O parágrafo de entrega e pagamento ficou longo para um post de perfil. Dá para enxugar em uma frase: sob encomenda, 48 h, rota semanal para Natal (RN), envio com rastreio para todo o Brasil.",
+   "Diretor de arte (rodada 3): pediu ajustes, nota 5/10 — capa do Reels e cena 1: o recorte continua em zoom, com discos cortados nas laterais e fatias da fileira de cima sob o painel. O pedido da rodada anterior não foi atendido e a ferramenta não aparece inteira. Reduzir o zoom para a grade 4x3 inteira aparecer abaixo do painel, ou enquadrar 6 discos completos sem corte lateral. | cena 1: o texto 'Triângulo, gota, meia-lua, flor, hexágono, anel' não aparece na tela do vídeo. A imagem repete a capa e não há legenda nem texto visível. Mostrar a grade completa e inteira com esse texto, ou encurtar a cena. | cena 3: extrusora-discos.jpg aparece de novo em cartão pequeno, sendo a terceira vez a mesma imagem (capa, cena 1, cena 3) e a segunda cena de produto seguida da mesma foto. Trocar a cena 3 por cartão de pergunta, 'Qual perfil você usaria primeiro?', e deixar a imagem só na cena 1. Ou fundir cena 1 e cena 3 em uma única cena de produto. | cena 4 (cartão): 'Impresso em PLA, sob encomenda, produção em 48 h. Salva para a próxima fornada' tem quatro linhas longas e mistura informação logística com chamada para salvar. Encurtar para 'Impresso em PLA, sob encomenda. Produção em 48 h.' e deixar o CTA de salvar na legenda. | story: a imagem e o card estão legíveis, mas o texto 'Post novo: 12 perfis de disco. Qual você usaria? Uma palavra' fica em duas frases soltas e o WhatsApp no card disputa com a pergunta. Sugestão: tirar o WhatsApp do story de engajamento ou separar a linha com mais espaço. | sequência sem prova de uso: não há imagem da tira de argila saindo do disco. O catálogo não tem esse render. Não prometer o resultado e sinalizar à equipe a necessidade de render da tira extrudada.",
+   "Redator reescreveu: \"12 discos, 12 *perfis* para a extrusora\"",
+   "Revisor (rodada 4): aprovou — obs.: Pilar: o plano diz 'Processo', mas o Reels mostra só um render parado dos discos, sem desenho, impressão nem uso na argila. Na prática é 'Peça pronta' ou 'Do catálogo', o pilar que rendeu menos (16 a 23 de alcance). Há duas saídas: rotular como Peça pronta ou, quando houver vídeo, mostrar o disco na extrusora e a tira de argila saindo. Esse 'em uso' é o que puxou os picos de 94 e 129. | Gancho '12 discos, 12 perfis' e story: o número vem do render, não de um produto definido nos DADOS. Quem lê pode achar que existe um kit de 12 discos à venda. O catálogo tem só a 'Extrusora de Argila + 30 Discos · R$ 99,90', e não está confirmado que é o mesmo item. Sugestão: deixar claro que a imagem mostra 12 dos perfis possíveis (ex.: gancho 'Um disco, um *perfil* na argila') ou confirmar com o dono antes de vender '12 discos' como conjunto. | Capa (cena 1): começar com cartão é permitido, mas a estratégia pede, de preferência, a ferramenta inteira na capa. Sugestão: usar extrusora-discos.jpg como 1ª cena, com o gancho no painel creme, e passar o cartão para depois. | Cena 1 (cartão): para quem está começando, 'extrusora' sozinha pode não dizer nada. Dá para acrescentar o que ela faz, com base na descrição do catálogo: 'discos que dão forma às tiras e cordas de argila na extrusora'. | Cena 2: a ênfase em '*anel*' é arbitrária, porque é só o último item da lista. Melhor tirar a ênfase ou pôr em algo que diga o porquê (ex.: '6 dos *12* perfis'). | Cena 2 com 3,5 s passa do corte sugerido de 1,5 a 2,5 s. Dá para dividir a lista em duas cenas ou reduzir para 2,5 s. | CTA na tela: pelo aprendizado 5, o CTA deve aparecer escrito no vídeo, não só na legenda. Como a cena 4 é um cartão de 8 palavras, cabe trocá-la por 'Impresso em PLA, sob encomenda: *48 h*. Salva para a próxima fornada' (13 palavras). | Legenda: está longa para um Reels. A parte de cuidados pode virar um post próprio de Cuidados (que precisa ser refeito em Reels, aprendizado 6). Assim a pergunta e o CTA de encomenda ganham destaque. | Story: dá para incluir o canal de encomenda ('WhatsApp (84) 99201-8148') no lugar de 'Post novo no feed', mantendo até 12 palavras. Outra opção é deixar o story só com a pergunta, para testar resposta. | Registro: anotar o CTA usado, o dia e a hora de publicação (aprendizado 8). Lembrar também que este é o 'último teste' da pergunta ao seguidor: se der 0 comentários, encerrar o formato.",
+   "Diretor de arte (rodada 4): NÃO aprovou, mas é a última rodada: segue com aviso, nota 4/10 — capa do Reels: é só texto sobre fundo creme, sem a ferramenta nem a textura na argila. Nas rodadas anteriores eu pedi a grade 4x3 inteira de extrusora-discos.jpg abaixo do painel do gancho. Colocar essa imagem inteira (sem zoom nem corte lateral) abaixo do gancho, tanto na capa quanto na cena 1. | cena 1: é um cartão de texto (sem imagem) com o texto 'Formas geométricas e vazadas...' e repete o gancho da capa. Trocar por extrusora-discos.jpg inteira, com legenda 'Triângulo, gota, meia-lua, flor, hexágono, anel', e tirar o cartão duplicado. | sequência: a única imagem de produto está na cena 2 e as outras três cenas são cartões de texto idênticos, o que cansa e não mostra a ferramenta no começo. Ordem sugerida: capa/cena 1 com a imagem dos discos, depois a pergunta, depois o cartão de 48 h. Para a prova de uso, sinalizar à equipe a falta de render da tira de argila saindo do disco e não prometer o resultado. | cena 3 e story: o story repete a imagem e a pergunta da cena 3 ('Qual destes perfis você usaria primeiro?'), o que gera redundância. Manter a pergunta só em um deles, e no story tirar o WhatsApp do card ou dar mais espaço à linha, para não disputar com a pergunta. | cenas 1, 3 e 4 (cartões): grande espaço vazio entre o texto e a assinatura, com o texto concentrado no meio. É detalhe de gosto, mas dá para subir ou centralizar melhor o bloco."
   ],
-  "gerado_em": "2026-12-25T14:19:37.496516-03:00",
+  "gerado_em": "2026-12-26T13:25:02.953575-03:00",
   "previas": [
-   "relatorios/previas/2026-12-25/post-01.jpg",
-   "relatorios/previas/2026-12-25/post-02.jpg",
-   "relatorios/previas/2026-12-25/post-03.jpg",
-   "relatorios/previas/2026-12-25/post-04.jpg",
-   "relatorios/previas/2026-12-25/post-05.jpg",
-   "relatorios/previas/2026-12-25/post-06.jpg",
-   "relatorios/previas/2026-12-25/post-07.jpg",
-   "relatorios/previas/2026-12-25/post-08.jpg"
+   "relatorios/previas/2026-12-26/post-01.jpg",
+   "relatorios/previas/2026-12-26/post-02.jpg",
+   "relatorios/previas/2026-12-26/post-03.jpg",
+   "relatorios/previas/2026-12-26/post-04.jpg",
+   "relatorios/previas/2026-12-26/post-05.jpg"
   ]
  }
 }

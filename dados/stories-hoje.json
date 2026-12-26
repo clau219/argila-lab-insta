@@ -1,5 +1,5 @@
 {
- "data": "2026-12-25",
+ "data": "2026-12-26",
  "stories": [
   {
    "horario": "09:00",
@@ -16,19 +16,17 @@
    "passou": true
   },
   {
-   "tipo": "processo-do-dia",
-   "porque": "Dia de Natal, sem venda: mostra o teste do rolo na placa de argila, sem repetir tipo nem mídia de ontem e sem antecipar o Reels de cuidados.",
-   "midia": "rolo-renda-textura-argila.jpg",
-   "rotulo": "",
-   "texto": "Uma volta do rolo: *90,5 mm* de estampa sem emenda",
+   "tipo": "pergunta",
+   "porque": "Depois do Natal, a pergunta convida a planejar peças de uso para janeiro e testa resposta curta por mensagem, sem repetir tipo nem mídia de ontem.",
+   "midia": "cartao",
+   "rotulo": "Pergunta do dia",
+   "texto": "Qual textura você poria num *prato*? Responde este story com uma palavra.",
    "horario": "15:30",
    "ata": [
-    "Redator de stories: processo-do-dia · \"Teste na placa: a estampa dá uma volta a cada *90,5 mm* e emenda sem costura.\"",
-    "Revisor (rodada 1): REPROVOU — Story (texto): 16 palavras; o limite do story sobre imagem é 12. O limite de 6 a 18 palavras vale só para a mídia \"cartao\", e aqui a mídia é a imagem do rolo. Corte para no máximo 12 palavras, mantendo uma única ênfase. Sugestão (10 palavras): \"Uma volta do rolo: *90,5 mm* de estampa sem emenda\".",
-    "Redator reescreveu: \"Uma volta do rolo: *90,5 mm* de estampa sem emenda\"",
-    "Revisor (rodada 2): aprovou — obs.: O dado de 90,5 mm vale para o rolo padrão (Ø 25,8 mm, 100 mm de comprimento). O rolo de mão Renda nordestina tem Ø 86,4 mm, então a volta dele é bem maior. Confirme que a imagem mostra a textura do rolo padrão Renda nordestina. Se houver dúvida, troque por um texto que não dependa do modelo, ex.: 'Relevo de *1,5 mm* na placa crua', que vale para os dois. | A imagem mostra a placa já texturizada, não o rolo passando. Para um story de 'processo do dia', a frase faz sentido, mas quem não conhece a marca pode não ligar 'rolo' à placa. 'Uma volta do rolo de textura: *90,5 mm* sem emenda' (10 palavras) deixa mais claro. | Pelo aprendizado 5, vale colocar o CTA na tela (ex.: sticker ou texto 'salva para a sua próxima fornada') e registrar qual CTA saiu. | A imagem já teve 3 usos em 30 dias. Se houver outra mídia de Renda nordestina ou do guia, considere alternar para não cansar quem segue."
+    "Redator de stories: pergunta · \"Qual textura você poria num *prato*? Responde este story com uma palavra.\"",
+    "Revisor (rodada 1): aprovou — obs.: Para facilitar a resposta com uma palavra, dê 2 ou 3 opções no próprio cartão, sem passar de 18 palavras. Exemplo: \"Qual textura você poria num *prato*: folhas, xadrez ou renda? Responde com uma palavra.\" Use só nomes de texturas que existem no catálogo. | \"poria\" está correto, mas soa formal para um story. \"usaria\" deixa a pergunta mais leve: \"Que textura você usaria num *prato*?\". | Se o design permitir, junte ao cartão a caixinha de pergunta ou a enquete do Instagram. Isso baixa o esforço para responder, e a interação está zerada em 12 de 12 posts. | Registre no relatório o horário de publicação e o CTA usado (\"responde com uma palavra\"). Este story faz parte do último teste de pergunta ao seguidor (aprendizado 7): se der 0 respostas de novo, o formato deve ser encerrado."
    ],
-   "previa": "relatorios/previas/2026-12-25/story-1530.jpg"
+   "previa": "relatorios/previas/2026-12-26/story-1530.jpg"
   }
  ]
 }
