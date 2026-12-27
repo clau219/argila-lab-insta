@@ -1452,5 +1452,17 @@
    "extrusora-discos.jpg"
   ],
   "media_id": "18027272696954625"
+ },
+ {
+  "data": "2026-12-27T14:41:27.986389-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: processo-do-dia",
+  "gancho": "Uma volta do rolo: *90,5 mm* de estampa, sem costura",
+  "midias": [
+   "rolo-guia-montado.jpg"
+  ],
+  "media_id": "18123500927102127",
+  "slot": "2026-12-27 15:30"
  }
 ]
