@@ -1276,7 +1276,7 @@
    "curtidas": 1,
    "comentarios": 0,
    "reach": 8,
-   "views": 16,
+   "views": 21,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -1292,10 +1292,7 @@
    "carimbo-marca-argila-lab.jpg"
   ],
   "media_id": "18125998172053305",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-25T15:10:58.231163-03:00",
@@ -1308,10 +1305,7 @@
   ],
   "media_id": "17925928851549581",
   "slot": "2026-12-25 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-25T17:44:54.276612-03:00",
@@ -1324,10 +1318,7 @@
   ],
   "media_id": "18348900820276330",
   "slot": "2026-12-25 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-25T20:10:40.136075-03:00",
@@ -1340,10 +1331,7 @@
   ],
   "media_id": "18408971176206212",
   "slot": "2026-12-25 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-25T22:02:01.497155-03:00",
@@ -1363,7 +1351,16 @@
   ],
   "media_id": "18497399560115430",
   "permalink": "https://www.instagram.com/reel/DhZH-PzoZ3V/",
-  "do_plano": "2026-12-25"
+  "do_plano": "2026-12-25",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 71,
+   "views": 82,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  }
  },
  {
   "data": "2026-12-25T22:02:10.720961-03:00",
@@ -1374,7 +1371,11 @@
   "midias": [
    "rolo-renda-pecas.jpg"
   ],
-  "media_id": "18364002808168482"
+  "media_id": "18364002808168482",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-26T14:13:20.328994-03:00",
@@ -1386,7 +1387,11 @@
    "cartao"
   ],
   "media_id": "17919442629480754",
-  "slot": "2026-12-26 15:30"
+  "slot": "2026-12-26 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-26T16:32:54.707063-03:00",
@@ -1398,7 +1403,11 @@
    "cartao"
   ],
   "media_id": "18115444366915945",
-  "slot": "2026-12-26 15:30"
+  "slot": "2026-12-26 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-26T19:17:26.274908-03:00",
@@ -1410,6 +1419,38 @@
    "cartao"
   ],
   "media_id": "18144102481648184",
-  "slot": "2026-12-26 15:30"
+  "slot": "2026-12-26 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-26T21:29:32.232585-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Processo",
+  "gancho": "12 discos, 12 *perfis* para a extrusora",
+  "legenda": "12 discos, 12 perfis para a extrusora de argila: triângulo, gota, meia-lua, flor, hexágono, anel.\n\nSão perfis geométricos e vazados, impressos em PLA camada por camada a partir de um desenho digital. A imagem é um render 3D.\n\nQual perfil você usaria primeiro? Responde aqui com uma palavra.\n\nTudo é f",
+  "midias": [
+   "cartao",
+   "extrusora-discos.jpg",
+   "cartao",
+   "cartao"
+  ],
+  "media_id": "17899942863653741",
+  "permalink": "https://www.instagram.com/reel/DhbpDd8s9g2/",
+  "do_plano": "2026-12-26"
+ },
+ {
+  "data": "2026-12-26T21:29:49.485227-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Qual destes 12 perfis você usaria *primeiro*? Post novo no feed",
+  "midias": [
+   "extrusora-discos.jpg"
+  ],
+  "media_id": "18027272696954625"
  }
 ]
