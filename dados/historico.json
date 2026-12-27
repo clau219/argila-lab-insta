@@ -1464,5 +1464,17 @@
   ],
   "media_id": "18123500927102127",
   "slot": "2026-12-27 15:30"
+ },
+ {
+  "data": "2026-12-27T16:56:57.699492-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: entrega",
+  "gancho": "Sob encomenda, produzido em *48 h*. Rota semanal para Natal (RN), rastreio para todo o Brasil.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "17921440986518446",
+  "slot": "2026-12-27 15:30"
  }
 ]
