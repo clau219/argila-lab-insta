@@ -1,5 +1,5 @@
 {
- "data": "2026-12-26",
+ "data": "2026-12-27",
  "stories": [
   {
    "horario": "09:00",
@@ -16,17 +16,19 @@
    "passou": true
   },
   {
-   "tipo": "pergunta",
-   "porque": "Depois do Natal, a pergunta convida a planejar peças de uso para janeiro e testa resposta curta por mensagem, sem repetir tipo nem mídia de ontem.",
-   "midia": "cartao",
-   "rotulo": "Pergunta do dia",
-   "texto": "Qual textura você poria num *prato*? Responde este story com uma palavra.",
+   "tipo": "processo-do-dia",
+   "porque": "Domingo à tarde, sem processo nem rolo em uso nos stories de ontem; o rolo montado no guia mostra a ferramenta e abre caminho para o carrossel das 18h sem repetir os rolos dele.",
+   "midia": "rolo-guia-montado.jpg",
+   "rotulo": "",
+   "texto": "Uma volta do rolo: *90,5 mm* de estampa, sem costura",
    "horario": "15:30",
    "ata": [
-    "Redator de stories: pergunta · \"Qual textura você poria num *prato*? Responde este story com uma palavra.\"",
-    "Revisor (rodada 1): aprovou — obs.: Para facilitar a resposta com uma palavra, dê 2 ou 3 opções no próprio cartão, sem passar de 18 palavras. Exemplo: \"Qual textura você poria num *prato*: folhas, xadrez ou renda? Responde com uma palavra.\" Use só nomes de texturas que existem no catálogo. | \"poria\" está correto, mas soa formal para um story. \"usaria\" deixa a pergunta mais leve: \"Que textura você usaria num *prato*?\". | Se o design permitir, junte ao cartão a caixinha de pergunta ou a enquete do Instagram. Isso baixa o esforço para responder, e a interação está zerada em 12 de 12 posts. | Registre no relatório o horário de publicação e o CTA usado (\"responde com uma palavra\"). Este story faz parte do último teste de pergunta ao seguidor (aprendizado 7): se der 0 respostas de novo, o formato deve ser encerrado."
+    "Redator de stories: processo-do-dia · \"Rolo no guia: a estampa dá uma volta a cada *90,5 mm* e emenda sem costura\"",
+    "Revisor (rodada 1): REPROVOU — Story (texto): 16 palavras, acima do limite de 12 para story sobre imagem. A mídia rolo-guia-montado.jpg é um render, não um cartão, então não vale a faixa de 6 a 18. O fato está correto: 90,5 mm e emenda sem costura constam no GUIA e nos DADOS. Corte para até 12 palavras mantendo uma só ênfase, ex.: \"Uma volta do rolo: *90,5 mm* de estampa, sem costura\" (10 palavras).",
+    "Redator reescreveu: \"Uma volta do rolo: *90,5 mm* de estampa, sem costura\"",
+    "Revisor (rodada 2): aprovou — obs.: Story: 'sem costura' pode soar vago para quem não é do ofício. Sugestão: 'Uma volta do rolo: *90,5 mm* de estampa, emenda invisível' ou '...estampa que emenda sem marca'. São 10 palavras e ficam dentro do limite. | Story: o fato de 90,5 mm vale para o rolo padrão. Se o rolo do render não for o padrão (por exemplo, um rolo do catálogo com 17,5 x 6 cm ou 10,3 × 2,8 cm), troque a imagem ou o número para manter a coerência. | Mídia: 'rolo-guia-montado.jpg' já foi usada 9 vezes em 30 dias. Se houver outro render do rolo padrão (Polvo ou Renda nordestina), prefira ele para não cansar o feed. | Tipo 'processo do dia': o render é estático e não mostra processo. A medida de 90,5 mm combina mais com 'detalhe da ferramenta'. Confira se o rodízio do dia permite reclassificar sem repetir o tipo nem a mídia de outro story."
    ],
-   "previa": "relatorios/previas/2026-12-26/story-1530.jpg"
+   "previa": "relatorios/previas/2026-12-27/story-1530.jpg"
   }
  ]
 }
