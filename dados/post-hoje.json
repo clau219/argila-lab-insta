@@ -1,78 +1,74 @@
 {
- "data": "2026-12-27",
+ "data": "2026-12-28",
  "plano": {
-  "pilar": "Do catálogo",
-  "porque": "Com o Natal passado e o Dia das Mães ainda longe, o foco vai para as peças de janeiro: é o único carrossel da semana, com quatro rolos têxteis nunca mostrados, e é o último teste da pergunta respondida com um número.",
+  "pilar": "Processo",
+  "porque": "Com o Natal já passado e o Dia das Mães ainda longe, um Reels de Processo na sequência ferramenta, uso e resultado, só com a Renda nordestina em imagens de alta resolução, prepara as peças de uso de janeiro.",
   "post": {
-   "formato": "carrossel",
-   "gancho": "Do tricô ao jeans: *4 tramas*",
+   "formato": "reels",
+   "gancho": "Renda nordestina em relevo de *1,5 mm*",
    "cenas": [
     {
-     "midia": "rolo-trama-de-la.jpg",
-     "texto": "1. Trama de Lã, *R$ 59,90*",
-     "segundos": 3.0
-    },
-    {
-     "midia": "rolo-sarja-jeans.jpg",
-     "texto": "2. Sarja Jeans, *R$ 59,90*",
+     "midia": "rolo-guia-montado.jpg",
+     "texto": "Rolo no eixo do *guia*",
      "segundos": 2.5
     },
     {
-     "midia": "rolo-trama-chevron.jpg",
-     "texto": "3. Trama Chevron, *R$ 59,90*",
+     "midia": "rolo-renda-uso.jpg",
+     "texto": "Uma passada, a textura *aparece*",
      "segundos": 2.5
     },
     {
-     "midia": "rolo-folha-trancada.jpg",
-     "texto": "4. Folha Trançada, *R$ 59,90*",
+     "midia": "rolo-renda-textura-argila.jpg",
+     "texto": "Flores e rendas na placa *crua*",
+     "segundos": 2.5
+    },
+    {
+     "midia": "rolo-renda-detalhe-peca.jpg",
+     "texto": "Da placa ao copo de *todo dia*",
      "segundos": 2.5
     },
     {
      "midia": "cartao",
-     "texto": "Sob encomenda, sem estoque: cada rolo fica pronto em *48 h*",
-     "segundos": 3.0
-    },
-    {
-     "midia": "cartao",
-     "texto": "Qual trama vai na sua próxima placa? Responda *1, 2, 3 ou 4*",
+     "texto": "Salva para a sua *próxima fornada*: 90,5 mm de estampa sem costura",
      "segundos": 3.0
     }
    ],
-   "legenda": "Janeiro começa com placa nova na bancada. Quatro rolos de textura do catálogo que levam o tecido para a argila:\n\n1. Trama de Lã: a trama entrelaçada de um tecido de lã, efeito têxtil acolhedor. R$ 59,90\n2. Sarja Jeans: a trama diagonal do jeans, repetida em toda a placa. R$ 59,90\n3. Trama Chevron: trama em chevron contínua, inspirada na geometria têxtil clássica. R$ 59,90\n4. Folha Trançada: folhas trançadas que lembram tricô; 10 cm de altura x 3 cm de diâmetro. R$ 59,90\n\nAs imagens são ilustrativas do catálogo. Tudo é feito sob encomenda, em impressão 3D (PLA), com produção em 48 h. Rota semanal para Natal (RN) e envio para todo o Brasil com código de rastreio. Pix ou cartão.\n\nQual trama vai na sua próxima peça? Responda aqui nos comentários só com o número: 1, 2, 3 ou 4.\n\nEncomendas pelo WhatsApp (84) 99201-8148 ou chama no direct.",
+   "legenda": "Janeiro pede peça de uso: bandeja, prato e copo de todo dia.\n\nO rolo de textura Renda nordestina tem 100 mm de comprimento e um cilindro de Ø 25,8 mm com relevo de cerca de 1,5 mm. Ele encaixa no guia pelo furo de Ø 15,8 mm, que recebe o eixo. O guia corre sobre a placa e a renda vai aparecendo. Cada volta imprime 90,5 mm de estampa, desenhada para emendar sem costura.\n\nArgila grudando? Polvilhe amido de milho no rolo ou trabalhe a argila mais firme.\n\nAs imagens são renders 3D da ferramenta, da textura e de peças ilustrativas.\n\nA Renda nordestina não está no catálogo, então não tem preço publicado: chama no WhatsApp. Tudo é feito sob encomenda e fica pronto em 48 h. Temos rota semanal para Natal (RN) e envio com rastreio para todo o Brasil.\n\nEncomendas pelo WhatsApp (84) 99201-8148 ou chama no direct.\n\nRenda na bandeja ou no copo? Responde com uma palavra.",
    "hashtags": [
     "#ceramica",
     "#ceramicaartesanal",
-    "#ceramistas",
     "#rolodetextura",
     "#texturaceramica",
     "#ferramentasparaceramica",
-    "#potterytools",
-    "#impressao3d"
+    "#impressao3d",
+    "#pottery"
    ]
   },
   "story": {
-   "midia": "rolo-trama-chevron.jpg",
-   "texto": "Qual trama na sua placa? Responda no post: *1 a 4*"
+   "midia": "rolo-renda-pecas.jpg",
+   "texto": "Renda nordestina: bandeja ou copo? Responde com *uma palavra*."
   },
   "ata": [
-   "Estrategista: pauta do dia — Quatro texturas têxteis para canecas de janeiro: Trama de Lã, Sarja Jeans, Matelassê Luxo e Folha Trançada (10 cm x 3 cm), cada uma a R$ 59,90, feitas em 48 h. A pergunta pede resposta com o número.",
-   "Redator: carrossel · \"Do tricô ao jeans: *4 tramas*\"",
-   "Revisor (rodada 1): aprovou — obs.: Formato: os aprendizados de 21/12 mostram carrossel em queda (39, 14, 6, 8) e Reels Do catálogo abaixo de Processo. Este pode ser o único carrossel da semana. Se já houver outro, vale converter em Reels. | Cena 1 e gancho: 'tramas de tecido' não descreve bem Folha Trançada (folhas com visual de tricô) nem Matelassê Luxo (superfície costurada). Sugestão: 'Quatro texturas de tecido para a placa das *canecas* de janeiro'. | Cenas 2 a 5: o mesmo preço (R$ 59,90) com ênfase em quatro slides seguidos fica repetitivo. Uma opção é enfatizar o nome da trama, por exemplo '1. *Trama de Lã*, R$ 59,90', ou citar o preço único num cartão: 'cada rolo: R$ 59,90'. | Legenda: 'efeito têxtil acolhedor' é adjetivo de catálogo. O tom pede número concreto, mas só a Folha Trançada tem medida no catálogo (10 x 3 cm). Não acrescente o relevo de 1,5 mm nem a volta de 90,5 mm, que valem para o rolo padrão (Polvo/Renda) e não para estes itens. | Story: '1 a 4' só faz sentido para quem viu o post. Ajuda deixar claro o que é numerado, por exemplo 'Quatro texturas de tecido: qual na sua caneca? Responda *1 a 4* no post' (11 palavras). Também vale usar o sticker de link para o post. | Registro (aprendizado 6 e 8): anote o CTA de tela usado, a pergunta numérica, o dia e a hora da publicação. Se possível, publique de manhã, não às 20h–21h.",
-   "Diretor de arte (rodada 1): pediu ajustes, nota 6/10 — slide 1 (capa): o carrossel abre com cartão tipográfico, sem imagem. A capa fica fraca para o feed. Trocar por rolo-trama-de-la.jpg com o gancho 'Do tricô ao jeans: 4 tramas', ou manter o cartão e aceitar como gosto. | slide 4 e story: o rolo Matelassê Luxo grava um logotipo de grife conhecida (monograma de duplo C entrelaçado). É risco de marca registrada e de reputação para um perfil comercial. Trocar por uma imagem sem logo de terceiros: rolo-trama-chevron.jpg ou rolo-trelica-de-diamantes.jpg. Atualizar o nome e o texto da cena conforme o rolo escolhido. | story: a mesma imagem do slide 4, com o monograma, fica como imagem principal. Trocar para a mesma opção sem logo que substituir o slide 4. O painel de texto cobre o terço inferior da placa, mas continua legível. | slide 2: o painel de preço cobre a parte de baixo do rolo e da placa. É aceitável, é só um detalhe de gosto. | slides 6 e 7: o texto fala de 'canecas' e 'caneca', mas nenhuma imagem mostra uma caneca. É sugestão de gosto, não reprova.",
-   "Redator reescreveu: \"Do tricô ao jeans: *4 tramas*\"",
-   "Revisor (rodada 2): aprovou — obs.: Story (rolo-trama-chevron.jpg): 'Qual trama na sua placa? Responda no post: *1 a 4*' não se entende sozinho. Quem vê só o story enxerga uma trama e não sabe a que se referem os números de 1 a 4. Sugestão: 'Lã, jeans, chevron ou folha? Responda no post: *1 a 4*' (12 palavras) ou '4 rolos de tramas no post: qual é o *seu*?'. | Formato: pelos aprendizados de 21/12, carrossel traz pouco alcance (39, 14, 6 e 8) e o limite é 1 por semana. Confirme que este é o único carrossel da semana. Se a ideia for alcance, vale considerar Reels com as 4 imagens em cortes de cerca de 2 s. | Coerência entre cartão e legenda: o cartão 6 diz 'próxima placa' e a legenda diz 'próxima peça'. Use a mesma palavra nos dois ('placa' combina com rolo de textura). | Legenda, Sarja Jeans: 'repetida em toda a placa' vai um pouco além da descrição do catálogo ('padrão detalhado e repetitivo'). Prefira 'padrão repetitivo da trama diagonal do jeans'. | Registro (aprendizado 6/7): anote no relatório que a pergunta de resposta numérica saiu na tela (cartão 6) e na legenda. É o último teste de Pergunta ao seguidor.",
-   "Diretor de arte (rodada 2): aprovou, nota 8/10 — Sugestão de gosto, slide 1: a numeração \"1.\" da Trama de Lã não aparece em nenhuma legenda, e o slide 2 já começa em \"2.\". A capa funciona como abertura, então não reprova. | Sugestão de gosto, slide 2: o painel de preço cobre a base do rolo e da placa, mas a textura segue visível e legível. | Sugestão de gosto, slides 5 e 6: os cartões ficam com muito espaço vazio entre o título e o rodapé. É aceitável como pausa visual."
+   "Estrategista: sem pauta para hoje; redator decidiu",
+   "Redator: reels · \"O polvo que cabe em *100 mm*\"",
+   "Revisor (rodada 1): REPROVOU — Cena 3 (cartão): 'No guia: cabo com dois pinos e furo de Ø 15,8 mm para o eixo' atribui o furo ao guia. Pelos DADOS DA MARCA, o furo de Ø 15,8 mm fica no rolo e recebe o eixo do guia. Corrija para algo como: 'O rolo encaixa no guia pelo furo de Ø *15,8 mm*' (10 palavras). Se quiser citar o guia, use: 'Guia: cabo com dois pinos; o rolo entra pelo furo de Ø *15,8 mm*'.",
+   "Redator reescreveu: \"O polvo que cabe em *100 mm*\"",
+   "Revisor (rodada 2): REPROVOU — Story: 'Polvo no feed. Ou renda? Responde com *uma palavra*.' não se entende sozinho. Quem não segue a marca não sabe que 'Polvo' é o nome de um rolo de textura, nem que 'renda' é a outra estampa. 'No feed' também pressupõe que a pessoa viu o post. Isso quebra a regra de nome próprio com contexto. Sugestão (11 palavras): 'Textura de polvo ou de renda na sua placa? Responde com *uma palavra*.'",
+   "Redator reescreveu: \"O polvo que cabe em *100 mm*\"",
+   "Revisor (rodada 3): aprovou — obs.: Cena 5 (cartão): junta duas ideias, o CTA de salvar e o fato dos 90,5 mm, e a estratégia pede uma ideia por cartão. Sugestão: deixe a cena 5 só com o fato, por exemplo 'Uma volta do rolo: *90,5 mm* de estampa sem costura'. O CTA 'Salva para a sua *próxima fornada*' pode ir como texto curto sobre a cena 4 (placa com textura). Assim o CTA continua escrito na tela, como pedem os aprendizados. | Cena 3 (cartão): 'guia' é termo técnico e a cena não mostra o guia. Quem não conhece não sabe o que é. Sugestão: 'O rolo encaixa no guia de dois pinos pelo furo de Ø *15,8 mm*' (13 palavras), ou ponha esse texto sobre a imagem do rolo montado no guia. | Ritmo: as cenas 3 e 5 têm 3,0 s, acima dos cortes de 1,5 a 2,5 s que costumam funcionar. Como são cartões com texto, 3 s é aceitável para leitura. Se quiser mais ritmo, encurte o texto e baixe para 2,5 s. | Pilar: o post está como Processo, mas mostra só renders parados (ferramenta e textura), sem a ferramenta em uso. Os aprendizados indicam que o que puxa alcance é a ferramenta montada, em uso e o resultado na argila. Está bem encaminhado (montado → cilindro → textura), mas fica mais perto de 'Peça pronta'. Registre assim no relatório para não contaminar a comparação Processo x Do catálogo. | Cenas 2 e 4 usam imagens de baixa resolução (rolo-polvo-cilindro.jpg e rolo-polvo-textura-argila.jpg). A regra só proíbe esse uso em story e capa, mas vale conferir a nitidez no preview do Reels. | Story: a pergunta é 'polvo ou renda?', mas a imagem mostra só a textura da renda. Funciona, mas a comparação ficaria mais clara se o texto apontasse a imagem, por exemplo 'Esta é a renda. Polvo ou renda? Responde com *uma palavra*.' (11 palavras). | Legenda: 'Ele encaixa no guia pelo furo de Ø 15,8 mm, que recebe o eixo do guia.' repete 'guia'. Sugestão: 'O furo de Ø 15,8 mm recebe o eixo do guia.' | Pergunta ao seguidor: segundo os aprendizados, este é o último teste. Anote no registro que a pergunta saiu na legenda e no story, mas não na tela do Reels. Se quiser cumprir 'na tela e na legenda', leve a pergunta para o Reels também.",
+   "Diretor de arte (rodada 3): pediu ajustes, nota 4/10 — capa do Reels e cena 1: o rolo fica cortado na borda esquerda e o guia branco estoura, então a ferramenta não aparece inteira abaixo do painel do gancho. Trocar por uma imagem com a ferramenta inteira e centralizada, como rolo-renda-uso.jpg (horizontal 2100x1400, mostra o rolo no guia deixando a textura), ou rolo-guia-montado.jpg | cena 1 sem texto e quase idêntica à capa: repete a mesma imagem e o mesmo painel logo no início. Se a capa mudar para outra imagem, a cena 1 pode seguir com rolo-polvo-montado.jpg, mas o enquadramento precisa mostrar o rolo inteiro | cena 2: rolo-polvo-cilindro.jpg tem baixa resolução e o texto 'Relevo de cerca de 1,5 mm' passa sobre o cilindro creme claro, com 'cerca de' e '1,5 mm' em terracota/branco quase ilegíveis. Trocar a imagem por rolo-renda-detalhe-peca.jpg ou mover o texto para a área escura. Também pesa a mistura de linhas: o gancho é polvo, mas o story fala de polvo e renda | cena 4: rolo-polvo-textura-argila.jpg é de baixa resolução e ocupa a tela cheia, com aparência borrada. Está cinza e sem graça, e o texto branco 'Tentáculos e algas na placa crua' perde contraste sobre o fundo claro. Escurecer a área do texto ou usar rolo-renda-textura-argila.jpg (1810x1000, alta resolução) | sequência: o ideal é ferramenta → uso → resultado. Hoje vai ferramenta → cilindro isolado → cartão → textura → cartão, sem mostrar o uso. Inserir rolo-renda-uso.jpg depois da cena 1 e manter a textura na argila como resultado | cena 3 e cena 5: dois cartões tipográficos puros em um Reels de 5 cenas deixam o vídeo pesado em texto e sem imagem. A cena 5 tem texto longo demais (cerca de 15 palavras) com quebra de linha irregular. Encurtar para 'Salva para a sua *próxima fornada*: 90,5 mm de estampa sem costura' | story: o texto da cena ('polvo ou renda?') está legível e o layout é limpo, sem problema. Sugestão: o selo no topo ficou solto, mas é detalhe de gosto",
+   "Redator reescreveu: \"Renda nordestina em relevo de *1,5 mm*\"",
+   "Revisor (rodada 4): aprovou — obs.: Cena 5 (cartão): o texto junta duas ideias, o CTA de salvar e o dado da estampa, e a estratégia pede uma ideia por cartão. Além disso, '90,5 mm de estampa sem costura' pode ser lido como se a estampa medisse 90,5 mm. Sugestão: 'A estampa dá uma volta a cada *90,5 mm* e emenda sem costura'. O 'salva para a sua próxima fornada' pode ficar num segundo cartão curto ou ser reescrito dentro do mesmo, desde que fique uma ideia só. Mantenha o CTA de salvar escrito na tela, como pede o analista. | Story: 'Renda nordestina: bandeja ou copo?' não diz para quem não conhece a marca que Renda nordestina é a textura do rolo, nem o que está sendo perguntado. Sugestão (até 12 palavras): 'Textura Renda nordestina: bandeja ou copo? Responde com *uma palavra*.' Ou: 'Renda nordestina: em qual peça você usaria? Responde com *uma palavra*.' | Cena 4: o copo branco é um render ilustrativo e, pelo acabamento, pode parecer peça esmaltada e queimada. 'Da placa ao copo de todo dia' não afirma resultado real, mas vale manter o tom de ideia de uso. Ex.: 'Textura pensada para o copo de *todo dia*'. Se preferir uma imagem mais segura, troque por rolo-renda-pecas.jpg. | Legenda: a última pergunta ('Renda na bandeja ou no copo?') repete a do story. Tudo bem para o teste do analista, mas registre no post que a pergunta saiu na tela e na legenda. Ele pediu para confirmar isso. | Gancho/capa: o gancho fala da Renda nordestina, mas a 1ª cena (rolo-guia-montado.jpg) mostra só o guia com o rolo, sem a textura. A estratégia pede para a capa uma imagem com a textura ou a ferramenta inteira na parte de baixo. Considere abrir com rolo-renda-uso.jpg (rolo passando e a renda aparecendo), que entrega a satisfação visual logo nos 2 primeiros segundos.",
+   "Diretor de arte (rodada 4): NÃO aprovou, mas é a última rodada: segue com aviso, nota 5/10 — capa do Reels: continua com rolo-guia-montado.jpg e o rolo segue cortado na borda esquerda, com o guia estourando à direita. Eu já pedi a troca e não foi feita. Trocar a capa por rolo-renda-uso.jpg (ferramenta inteira sobre a placa, alta resolução) ou rolo-renda-pecas.jpg, com a ferramenta inteira abaixo do painel do gancho. | cena 1: é a mesma imagem e o mesmo painel da capa, sem a legenda planejada 'Rolo no eixo do guia', e repete a capa logo no início. Trocar por uma imagem diferente da capa que mostre o rolo inteiro, como rolo-mao-renda.jpg (rolo inteiro, sem guia) e garantir que o texto planejado apareça. Se a capa virar rolo-renda-uso.jpg, a cena 1 pode manter rolo-guia-montado.jpg, mas com o enquadramento reposicionado para mostrar o rolo inteiro, sem corte. | cena 2: rolo-renda-uso.jpg está legível e bonita, mas se for usada na capa, não repetir aqui. Nesse caso, usar rolo-guia-montado.jpg reenquadrado na cena 1 e manter o uso só na cena 2, e a capa ir para rolo-renda-pecas.jpg. | cena 5 (cartão): o texto tem 4 linhas com 'estampa sem costura' quebrando em 3 linhas curtas, e é longo demais (cerca de 12 palavras). Encurtar para 'Salva para a sua *próxima fornada*', com '90,5 mm de estampa sem costura' em uma linha menor de apoio, se o layout permitir. | sequência: ficou ferramenta → uso → textura → peça → cartão, o que é lógico. Só falta resolver a repetição entre capa e cena 1."
   ],
-  "gerado_em": "2026-12-27T13:59:40.567248-03:00",
+  "gerado_em": "2026-12-28T17:53:01.902335-03:00",
   "previas": [
-   "relatorios/previas/2026-12-27/post-01.jpg",
-   "relatorios/previas/2026-12-27/post-02.jpg",
-   "relatorios/previas/2026-12-27/post-03.jpg",
-   "relatorios/previas/2026-12-27/post-04.jpg",
-   "relatorios/previas/2026-12-27/post-05.jpg",
-   "relatorios/previas/2026-12-27/post-06.jpg",
-   "relatorios/previas/2026-12-27/post-07.jpg",
-   "relatorios/previas/2026-12-27/post-08.jpg"
+   "relatorios/previas/2026-12-28/post-01.jpg",
+   "relatorios/previas/2026-12-28/post-02.jpg",
+   "relatorios/previas/2026-12-28/post-03.jpg",
+   "relatorios/previas/2026-12-28/post-04.jpg",
+   "relatorios/previas/2026-12-28/post-05.jpg",
+   "relatorios/previas/2026-12-28/post-06.jpg"
   ]
  }
 }
