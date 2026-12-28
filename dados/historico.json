@@ -1275,8 +1275,8 @@
   "metricas": {
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 8,
-   "views": 21,
+   "reach": 9,
+   "views": 22,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -1355,8 +1355,8 @@
   "metricas": {
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 71,
-   "views": 82,
+   "reach": 80,
+   "views": 93,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -1372,10 +1372,7 @@
    "rolo-renda-pecas.jpg"
   ],
   "media_id": "18364002808168482",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-26T14:13:20.328994-03:00",
@@ -1388,10 +1385,7 @@
   ],
   "media_id": "17919442629480754",
   "slot": "2026-12-26 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-26T16:32:54.707063-03:00",
@@ -1404,10 +1398,7 @@
   ],
   "media_id": "18115444366915945",
   "slot": "2026-12-26 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-26T19:17:26.274908-03:00",
@@ -1420,10 +1411,7 @@
   ],
   "media_id": "18144102481648184",
   "slot": "2026-12-26 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-26T21:29:32.232585-03:00",
@@ -1440,7 +1428,16 @@
   ],
   "media_id": "17899942863653741",
   "permalink": "https://www.instagram.com/reel/DhbpDd8s9g2/",
-  "do_plano": "2026-12-26"
+  "do_plano": "2026-12-26",
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 15,
+   "views": 20,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 2
+  }
  },
  {
   "data": "2026-12-26T21:29:49.485227-03:00",
@@ -1451,7 +1448,8 @@
   "midias": [
    "extrusora-discos.jpg"
   ],
-  "media_id": "18027272696954625"
+  "media_id": "18027272696954625",
+  "metricas": {}
  },
  {
   "data": "2026-12-27T14:41:27.986389-03:00",
@@ -1463,7 +1461,11 @@
    "rolo-guia-montado.jpg"
   ],
   "media_id": "18123500927102127",
-  "slot": "2026-12-27 15:30"
+  "slot": "2026-12-27 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-27T16:56:57.699492-03:00",
@@ -1475,7 +1477,11 @@
    "cartao"
   ],
   "media_id": "17921440986518446",
-  "slot": "2026-12-27 15:30"
+  "slot": "2026-12-27 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-27T19:36:28.007963-03:00",
@@ -1487,6 +1493,40 @@
    "carimbo-marca-argila-lab.jpg"
   ],
   "media_id": "18043508495909711",
-  "slot": "2026-12-27 15:30"
+  "slot": "2026-12-27 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-27T21:49:38.545337-03:00",
+  "tipo": "post",
+  "formato": "carrossel",
+  "pilar": "Do catálogo",
+  "gancho": "Do tricô ao jeans: *4 tramas*",
+  "legenda": "Janeiro começa com placa nova na bancada. Quatro rolos de textura do catálogo que levam o tecido para a argila:\n\n1. Trama de Lã: a trama entrelaçada de um tecido de lã, efeito têxtil acolhedor. R$ 59,90\n2. Sarja Jeans: a trama diagonal do jeans, repetida em toda a placa. R$ 59,90\n3. Trama Chevron: t",
+  "midias": [
+   "rolo-trama-de-la.jpg",
+   "rolo-sarja-jeans.jpg",
+   "rolo-trama-chevron.jpg",
+   "rolo-folha-trancada.jpg",
+   "cartao",
+   "cartao"
+  ],
+  "media_id": "18115797200184167",
+  "permalink": "https://www.instagram.com/p/DheQLvLCQKg/",
+  "do_plano": "2026-12-27"
+ },
+ {
+  "data": "2026-12-27T21:49:58.347995-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Qual trama na sua placa? Responda no post: *1 a 4*",
+  "midias": [
+   "rolo-trama-chevron.jpg"
+  ],
+  "media_id": "17988162945140737"
  }
 ]
