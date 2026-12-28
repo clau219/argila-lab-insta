@@ -1462,10 +1462,7 @@
   ],
   "media_id": "18123500927102127",
   "slot": "2026-12-27 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-27T16:56:57.699492-03:00",
@@ -1478,10 +1475,7 @@
   ],
   "media_id": "17921440986518446",
   "slot": "2026-12-27 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-27T19:36:28.007963-03:00",
@@ -1516,7 +1510,16 @@
   ],
   "media_id": "18115797200184167",
   "permalink": "https://www.instagram.com/p/DheQLvLCQKg/",
-  "do_plano": "2026-12-27"
+  "do_plano": "2026-12-27",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 11,
+   "views": 22,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  }
  },
  {
   "data": "2026-12-27T21:49:58.347995-03:00",
@@ -1527,7 +1530,11 @@
   "midias": [
    "rolo-trama-chevron.jpg"
   ],
-  "media_id": "17988162945140737"
+  "media_id": "17988162945140737",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-28T18:53:12.206420-03:00",
@@ -1539,6 +1546,10 @@
    "cartao"
   ],
   "media_id": "18102676946440526",
-  "slot": "2026-12-28 15:30"
+  "slot": "2026-12-28 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  }
 ]

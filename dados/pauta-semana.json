@@ -1,100 +1,98 @@
 {
- "foco_da_semana": "Fechar a coleção de Natal no dia 21, sem 'última chamada', e virar a pauta para peças de uso em janeiro com Reels de Processo, o formato que deu os picos de 94 e 129. A semana terá 5 Reels, 1 carrossel e 1 foto, porque o analista mostrou que carrossel não traz alcance. Vamos também testar processo com e sem forma figurativa, CTA escrito na tela e uma última pergunta de resposta curta.",
+ "foco_da_semana": "Semana pós-Natal: testar Reels de 'problema → ferramenta resolvendo' (28/12, 30/12 e 02/01) e de objeto reconhecível (polvo e renda), seguindo o analista: o tema decide o alcance e o Reels é o formato que alcança. Por isso a semana tem 5 Reels, 1 carrossel e 1 foto só de marca. O CTA 'salva' ou 'WhatsApp' vai escrito na tela, e há 2 Reels de manhã para comparar o horário.",
  "dias": [
   {
-   "data": "2026-12-21",
+   "data": "2026-12-28",
    "formato": "reels",
-   "pilar": "Processo",
-   "linha": "molde",
-   "tema": "Como o molde de 3 partes com travas forma a bola de gesso usada depois na fundição com barbotina, nos modelos lisa, torcida e facetada. A pinça de esmaltação entra como etapa final.",
-   "gancho_sugerido": "Três partes, uma bola de *gesso*",
+   "pilar": "Cuidados",
+   "linha": "carimbo",
+   "tema": "Carimbo puxando a argila: os 3 detalhes do desenho que soltam a marca limpa (saída de 5°, topo arredondado R 0,2 e respiro de Ø 1 mm contra o efeito ventosa).",
+   "gancho_sugerido": "Carimbo puxando a argila? *Três* detalhes",
    "midias_sugeridas": [
-    "molde-bola-facetada.jpg",
-    "molde-bola-torcida.jpg",
-    "molde-bola-lisa.jpg",
-    "pinca-pinca-de-esmaltacao-interna-para-bolas-de-natal.jpg"
+    "carimbo-marca-argila-lab.jpg",
+    "cartao"
    ],
-   "porque": "É o último post da coleção de Natal (a data), que vai até 25/12. Usa uma forma reconhecível (bola), que puxou um dos picos, e é o lado 'com forma figurativa' do teste do analista. Preço R$ 79,90 só sobre a imagem de cada molde e R$ 24,90 só sobre a pinça; prazo 48 h. Sem 'última chamada', porque não há data-limite confirmada. Publicar de manhã, com o CTA de encomenda escrito na tela."
+   "porque": "1º teste de 'problema comum → ferramenta resolvendo', o tipo de tema que deu o pico de 80 (amido). A pauta pede uma cena por detalhe, com o número na tela, e o CTA 'salva para a sua próxima fornada' escrito na tela e registrado. O fecho pode citar que o carimbo com logo do ateliê é sob consulta: chama no WhatsApp. Publicar à noite."
   },
   {
-   "data": "2026-12-22",
+   "data": "2026-12-29",
    "formato": "reels",
-   "pilar": "Processo",
+   "pilar": "Peça pronta",
+   "linha": "rolo",
+   "tema": "O rolo Polvo: tentáculos e algas em relevo de cerca de 1,5 mm, rolo de 100 mm que emenda a estampa sem costura.",
+   "gancho_sugerido": "Tentáculos na argila, relevo de *1,5 mm*",
+   "midias_sugeridas": [
+    "rolo-polvo-montado.jpg",
+    "rolo-polvo-cilindro.jpg",
+    "rolo-polvo-textura-argila.jpg"
+   ],
+   "porque": "Testa a hipótese do 'objeto reconhecível' (o polvo) com uma mídia pouco usada. Na capa vai o rolo-polvo-montado; as outras duas imagens têm baixa resolução e ficam só nas cenas do meio. São renders 3D: não chamar de foto. Sem preço no catálogo: chama no WhatsApp. É o 1º Reels de MANHÃ para comparar o horário: registrar a hora da publicação."
+  },
+  {
+   "data": "2026-12-30",
+   "formato": "reels",
+   "pilar": "Do catálogo",
    "linha": "cortador",
-   "tema": "O cortador oval de 240 x 120 mm com a placa da marca: corta a placa de argila sempre no mesmo formato, base para bandejas e travessas de uso.",
-   "gancho_sugerido": "Mesmo oval, *240 x 120 mm*, toda vez",
+   "tema": "Círculo torto cortado à mão livre: o cortador de círculo ajustável (pino central e furos numerados por raio) nas versões de 1 a 10 cm (R$ 19,90) e de 1 a 15 cm (R$ 29,90), feito em 48 h.",
+   "gancho_sugerido": "Círculo torto? Cortador de *1 a 15 cm*",
    "midias_sugeridas": [
-    "cortador-bolacha-geral.jpg",
     "cartao"
    ],
-   "porque": "Abre a pauta de peças de uso para janeiro pedida pelo analista a partir de 22/12. A mídia nunca foi usada e o tema não tem forma figurativa, o outro lado do teste. A imagem não traz preço: não cravar valor, usar 'chama no WhatsApp' ou conferir no catálogo antes. Publicar de manhã."
+   "porque": "2º teste de problema → ferramenta, numa linha diferente do rolo. Não temos imagem deste cortador no acervo, então o preço sai só em cartões (Reels de cartões, como o do amido). Tema de objeto de uso, alinhado à pauta de janeiro. CTA na tela: 'chama no WhatsApp'."
   },
   {
-   "data": "2026-12-23",
-   "formato": "reels",
-   "pilar": "Processo",
-   "linha": "molde",
-   "tema": "Kit de moldes de alças com 5 perfis (arco, domo, redondo, retangular e triângulo) como apoio para modelar a alça da caneca.",
-   "gancho_sugerido": "*5 perfis* de alça, uma caneca",
-   "midias_sugeridas": [
-    "molde-alcas-kit.jpg",
-    "cartao"
-   ],
-   "porque": "É exatamente a sugestão do analista: kit de alças em formato Processo, pensando nas canecas de janeiro. A mídia está sem uso. Sem preço publicado: 'chama no WhatsApp'. Prazo 48 h. Cada perfil vira uma cena curta, de 1,5 a 2,5 s."
-  },
-  {
-   "data": "2026-12-24",
+   "data": "2026-12-31",
    "formato": "foto",
    "pilar": "Quem fez",
-   "linha": "carimbo",
-   "tema": "O carimbo da própria argila lab (render 3D) mostra como fica a assinatura de um ateliê: relevo de 4 mm espelhado, saída de 5° e furos de respiro de Ø 1 mm. Carimbo com o logo do cliente sob consulta.",
-   "gancho_sugerido": "Seu logo, em relevo de *4 mm*",
+   "linha": "embalagem",
+   "tema": "Fim de ano: o agradecimento da argila lab a quem criou com a gente, com o kit de entrega (sacola kraft, saquinho de algodão, cartão com as dicas de cuidado no verso).",
+   "gancho_sugerido": "Obrigado por criar *com a gente*",
    "midias_sugeridas": [
-    "carimbo-marca-argila-lab.jpg"
+    "embalagem-kit-sacola.jpg"
    ],
-   "porque": "Véspera de Natal pede um post calmo e de marca, 'de ateliê para ateliê'. Mídia pouco usada (1 vez). Deixar claro que é o carimbo da argila lab, não de cliente. Carimbo personalizado não tem preço: 'chama no WhatsApp (84) 99201-8148'. Prazo a combinar."
+   "porque": "Post da data (véspera de Ano-Novo). A foto fica só para post de marca, como pede o analista. Usa a frase real do cartão de agradecimento e a assinatura 'de ateliê para ateliê'. É mockup 3D, não foto real. Sem pergunta ao seguidor: o CTA é 'encomendas pelo WhatsApp (84) 99201-8148'."
   },
   {
-   "data": "2026-12-25",
+   "data": "2027-01-01",
+   "formato": "reels",
+   "pilar": "Peça pronta",
+   "linha": "rolo",
+   "tema": "Rolo de mão Renda nordestina: cilindro de Ø 86,4 mm e 100 mm de comprimento, gravação de 1,5 mm, usado sem guia.",
+   "gancho_sugerido": "Renda nordestina na mão: rolo de *Ø 86,4 mm*",
+   "midias_sugeridas": [
+    "rolo-mao-renda.jpg",
+    "rolo-renda-detalhe-peca.jpg",
+    "rolo-renda-pecas.jpg"
+   ],
+   "porque": "Abre 2027 com um objeto reconhecível e regional, a renda. Evita o rolo-renda-uso, que teve 12 usos. As peças da imagem são ilustrativas (render), nunca 'resultado real'. Sem preço no catálogo: chama no WhatsApp, CTA escrito na tela."
+  },
+  {
+   "data": "2027-01-02",
    "formato": "reels",
    "pilar": "Cuidados",
    "linha": "marca",
-   "tema": "Argila grudando na ferramenta: polvilhe amido de milho ou trabalhe a argila mais firme. Depois, lave com água morna e escova macia e guarde no saquinho.",
-   "gancho_sugerido": "Argila grudando no rolo? *Amido de milho*",
+   "tema": "Verão e calor: o PLA deforma acima de cerca de 55 °C. Seque a ferramenta à sombra, longe do sol forte e de dentro do carro; lave com água morna e escova macia, sem lava-louças; guarde no saquinho.",
+   "gancho_sugerido": "Seu rolo no carro? Limite: *55 °C*",
    "midias_sugeridas": [
-    "rolo-mao-renda.jpg",
-    "cartao"
+    "cartao",
+    "rolo-guia-montado.jpg"
    ],
-   "porque": "Refaz como Reels o teste de conteúdo útil, como pediu o analista: o carrossel de Cuidados chegou a só 6 pessoas. Escrever 'salva para a sua próxima fornada' na tela e anotar o CTA usado. Evita o fato dos 55 °C, repetido demais nos stories. No dia de Natal, nada de venda da coleção."
+   "porque": "3º problema → solução, no mesmo pilar do pico de 80 (Cuidados) e com um tema atual (calor de janeiro no RN). É o 2º Reels de MANHÃ: comparar com o Reels do amido, que saiu à noite. CTA 'salva para a sua próxima fornada' na tela, conferido e registrado, para testar de novo se conteúdo útil gera salvamento."
   },
   {
-   "data": "2026-12-26",
-   "formato": "reels",
-   "pilar": "Processo",
-   "linha": "extrusora",
-   "tema": "Discos de extrusora: cada perfil (triângulo, gota, meia-lua, flor, hexágono, anel) define o formato da tira de argila que sai.",
-   "gancho_sugerido": "12 discos, 12 *perfis* na extrusora",
-   "midias_sugeridas": [
-    "extrusora-discos.jpg",
-    "cartao"
-   ],
-   "porque": "Linha quase sem uso (1 vez) e útil para peças de uso em janeiro. Mostra formas reconhecíveis (flor, gota), o que ajuda no teste de forma figurativa. O render não tem preço: não citar valor ('chama no WhatsApp'). Prazo 48 h."
-  },
-  {
-   "data": "2026-12-27",
+   "data": "2027-01-03",
    "formato": "carrossel",
    "pilar": "Do catálogo",
    "linha": "rolo",
-   "tema": "Quatro texturas têxteis para canecas de janeiro: Trama de Lã, Sarja Jeans, Matelassê Luxo e Folha Trançada (10 cm x 3 cm), cada uma a R$ 59,90, feitas em 48 h. A pergunta pede resposta com o número.",
-   "gancho_sugerido": "Do tricô ao jeans: *4 tramas*",
+   "tema": "3 texturas botânicas do catálogo para as placas de janeiro: Folha de Samambaia, Hibisco Flutuante e Raminhos de Folhas, R$ 59,90 cada, produção em 48 h.",
+   "gancho_sugerido": "Samambaia, hibisco, raminhos: *R$ 59,90* cada",
    "midias_sugeridas": [
-    "rolo-trama-de-la.jpg",
-    "rolo-sarja-jeans.jpg",
-    "rolo-matelasse-luxo.jpg",
-    "rolo-folha-trancada.jpg"
+    "rolo-folha-de-samambaia.jpg",
+    "rolo-hibisco-flutuante.jpg",
+    "rolo-raminhos-de-folhas.jpg"
    ],
-   "porque": "É o único carrossel da semana, no limite do analista, com rolos do catálogo nunca usados. Preço só sobre a imagem de cada rolo. Serve de último teste da pergunta ao seguidor ('qual você escolhe? responda 1, 2, 3 ou 4'), escrita na tela e na legenda. Se der 0 comentários, paramos com esse formato."
+   "porque": "Único carrossel da semana, no limite de 1 indicado pelo analista. Usa rolos com 0 usos, todos da mesma linha. Cada preço vai só sobre a imagem do próprio produto (ilustração do catálogo). Sem pergunta 'qual você escolhe': o CTA é 'chama no WhatsApp', e o redator pede ao dono o retorno de contatos vindos do post."
   }
  ],
- "criada_em": "2026-12-21T18:01:22.149173-03:00"
+ "criada_em": "2026-12-28T19:17:50.931358-03:00"
 }

@@ -1,44 +1,50 @@
-Atualizado em 21/12/2026.
+Atualizado em 28/12/2026.
 
-# Aprendizados – @argila_lab (atualizado em 21/12/2026)
+# Aprendizados – @argila_lab (atualizado em 28/12/2026)
 
-Temos 12 posts (06 a 20/12). A amostra ainda é pequena, mas a regra do Processo começou a se repetir.
+Temos 19 posts (06 a 27/12). A amostra ainda é pequena e esta semana desmentiu parte da regra do Processo.
 
 1. **Medir só depois de 48–72h (CONFIRMADO).**
-   - Na remedição, 12/12 foi de 93 para 94, 13/12 de 13 para 14 e 14/12 ficou em 16. Depois de 2 dias o número quase não muda.
-   - Os posts de 19/12 (23) e 20/12 (5) foram medidos com menos de 2 dias: remedir os dois no próximo relatório.
-2. **Linha de base (12 posts).**
-   - Alcance por post: 5, 6, 8, 14, 14, 16, 17, 23, 32, 39, 94 e 129. A **mediana é 16,5**.
-   - Acima de 30 é bom. Os dois picos (94 e 129) são Reels de Processo.
-   - Comparar pela mediana, nunca pela soma semanal: nesta semana, 75% do alcance veio de um único post.
-3. **REFORÇADO: Reels de Processo > Reels Do catálogo.**
-   - Os Reels de Processo tiveram 32, 94 e 129 de alcance. Os Reels Do catálogo tiveram 16, 17 e 23.
-   - O teste do sábado desmentiu o efeito do dia: o Reels Do catálogo de sábado (19/12) deu 23. Já o de Processo de quarta (16/12) deu 129.
-   - Regra prática: **priorizar Reels que mostram a ferramenta montada, em uso e o resultado na argila**.
-   - Ressalva: o 2º Reels de processo em dia útil (18/12) não saiu, então falta uma confirmação.
-   - Nova hipótese: os picos mostram uma forma reconhecível (bola, polvo); a renda deu só 32. Testar processo com e sem forma figurativa.
-4. **CORRIGIDO: o carrossel não traz alcance.**
-   - Os carrosséis tiveram 39, 14, 6 e 8, em queda. Quem chega passa pelos slides (2,2 a 2,8 views por pessoa), mas chega pouca gente.
-   - Limitar a 1 carrossel por semana. Conteúdo que precisa ser visto vai para Reels.
-   - As fotos tiveram 14 e 5.
-5. **Interação continua zerada.**
-   - Foram 0 salvamentos, 0 compartilhamentos e 0 comentários em 12 de 12 posts.
-   - Mesmo com 129 de alcance, o post teve só 1 curtida.
-   - Hipótese: o alcance dos Reels vem de quem não segue e não se engaja. Pôr o CTA escrito na tela, não só na legenda.
-6. **“Conteúdo útil gera salvamento”: teste inválido, não refutado.**
-   - O carrossel de Cuidados chegou a 6 pessoas, então não dá para concluir nada.
-   - Refazer como Reels (formato Processo) com o CTA “salva para a sua próxima fornada” na tela.
-   - Registrar o CTA usado em cada post. O dado de 15/12 não diz se o CTA saiu.
-7. **Pergunta ao seguidor: tendência negativa.**
-   - Foram 0 comentários com 14 e com 129 de alcance. Ainda é preciso confirmar se a pergunta “polvo ou renda?” entrou mesmo no post de 16/12.
-   - Último teste: pergunta de resposta com uma palavra ou emoji, na tela e na legenda. Se der 0 de novo, parar de gastar post com isso.
-8. **Execução e registro.**
-   - O post de 18/12 não saiu, e era justamente o teste.
-   - Os ganchos de 15/12 (“Sua ferramenta odeia sol forte”) e 20/12 foram trocados sem anotação. Anotar toda mudança e o motivo.
-   - Horário: os 3 últimos posts saíram à noite (20h50–21h20) e todos ficaram baixos. Isso se mistura com o tema e com a medição cedo, então não é conclusão.
-   - Manter os Reels de processo de manhã e registrar dia e hora de cada post.
-9. **Série “Faltam X dias”: encerrar em 25/12.** Não mostrou recorrência: 39, 17, 94, 16 e 8 de alcance. O que puxou o alcance foi o tema, não a série.
-10. **Natal e pós-Natal.**
-   - Faltam 4 dias. Sem data-limite de pedido confirmada pelo dono, não publicar “última chamada”.
-   - Nunca inventar prazo, dia de rota ou frete.
-   - A partir de 22/12, pauta de peças de uso para janeiro, preferindo o formato Processo (ex.: kit de alças em uso, não parado).
+   - Na remedição, 19/12 foi de 23 para 25 e 20/12 de 5 para 8.
+   - Remedir no próximo relatório o post de 26/12 (15) e o de 27/12 (11), que foram medidos com menos de 2 dias.
+2. **Linha de base (19 posts).**
+   - Alcance: 6, 8, 8, 8, 9, 9, 11, 14, 14, 14, 15, 16, 17, 25, 32, 39, 80, 94 e 129. A **mediana é 14**.
+   - Acima de 30 é bom. Os 3 picos (80, 94 e 129) são todos Reels.
+   - Comparar pela mediana: nesta semana foi 11, contra 8 na anterior. A soma caiu (146 contra 176) só porque não houve um pico de 129.
+3. **CORRIGIDO: "Reels de Processo" sozinho não garante alcance.**
+   - Os 3 Reels de Processo da semana deram 9 (oval), 8 (alças) e 15 (discos).
+   - O 3º pico veio de um Reels de **Cuidados** (amido de milho, 80).
+   - Regra que vale: Reels é o formato que traz alcance. O que decide é o tema, não o pilar.
+   - Nova hipótese: tema de problema comum ou objeto reconhecível (argila grudando, bola, polvo) supera especificação técnica de produto (medidas, nº de perfis, kit parado).
+   - Testar 2 Reels de "problema → ferramenta resolvendo" na próxima semana.
+4. **Forma figurativa: teste ainda não feito.**
+   - O Reels da bola (21/12) foi trocado e não saiu.
+   - A extrusora com flor e gota deu só 15, um indício fraco contra.
+   - Manter como hipótese, abaixo da do item 3.
+5. **Carrossel e foto seguem fracos.**
+   - O carrossel de 27/12 deu 11 e a foto de 24/12 deu 9. Ambos ficaram abaixo da mediana.
+   - Rendem cerca de 2 views por pessoa, contra 1,0–1,3 nos Reels. Quem chega olha mais, mas chega pouca gente.
+   - Máximo de 1 carrossel por semana. Foto só para post de marca.
+6. **Interação: primeiro salvamento em 19 posts.**
+   - O salvamento veio do Reels da extrusora (26/12).
+   - Foram 0 comentários e 0 compartilhamentos em 19 de 19 posts.
+   - O Reels de Cuidados chegou a 80 pessoas e teve 0 salvamentos. Ainda não sabemos se o CTA "salva para a sua próxima fornada" saiu na tela.
+   - "Conteúdo útil gera salvamento" tem evidência fraca contra. Refazer com o CTA confirmado e registrado.
+7. **ENCERRADO: pergunta ao seguidor.**
+   - Foram 0 comentários nas perguntas de 13/12, 24/12 ("E a sua?") e 27/12 ("responda 1, 2, 3 ou 4").
+   - Parar de usar pergunta como objetivo do post.
+   - CTA padrão daqui em diante: "salva" ou "chama no WhatsApp", escrito na tela.
+8. **Horário: ainda não testado.**
+   - Os 7 posts saíram à noite (21h29–23h39), contra a pauta, que pedia manhã.
+   - O pico de 80 saiu à noite, então a noite não impede alcance.
+   - Publicar pelo menos 2 Reels de manhã para comparar com tema parecido.
+9. **Execução e registro (problema recorrente).**
+   - Em 21/12, a bola de gesso virou kit de alças, com o pilar "Peça pronta", sem anotação.
+   - O tema das alças se repetiu em 23/12 (14 e depois 8). Não repetir tema na mesma semana.
+   - O gancho de 24/12 também foi trocado sem anotação.
+   - Registrar a hora, o CTA usado e toda mudança, com o motivo.
+10. **Pós-Natal.**
+    - A série "Faltam X dias" e a coleção de Natal estão encerradas.
+    - Pauta de janeiro: peças de uso em Reels, com a ferramenta em ação resolvendo algo.
+    - Nunca inventar preço, prazo, rota ou frete. Sem preço confirmado, usar "chama no WhatsApp".
+    - Como não há comentários, pedir ao dono o retorno de contatos e pedidos via WhatsApp por post.
