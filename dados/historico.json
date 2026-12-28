@@ -1528,5 +1528,17 @@
    "rolo-trama-chevron.jpg"
   ],
   "media_id": "17988162945140737"
+ },
+ {
+  "data": "2026-12-28T18:53:12.206420-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-cuidado",
+  "gancho": "O PLA deforma acima de *55 °C*: não deixe a ferramenta no sol forte nem dentro do carro.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18102676946440526",
+  "slot": "2026-12-28 15:30"
  }
 ]
