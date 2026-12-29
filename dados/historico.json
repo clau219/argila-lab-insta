@@ -1607,5 +1607,17 @@
    "rolo-renda-uso.jpg"
   ],
   "media_id": "17978885129971337"
+ },
+ {
+  "data": "2026-12-29T16:28:51.723947-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: entrega",
+  "gancho": "Sob encomenda, pronto em *48 h*. Rota semanal para Natal (RN), rastreio para todo o Brasil.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18136272868873234",
+  "slot": "2026-12-29 15:30"
  }
 ]
