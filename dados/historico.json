@@ -1631,5 +1631,17 @@
   ],
   "media_id": "18124379096092467",
   "slot": "2026-12-29 15:30"
+ },
+ {
+  "data": "2026-12-29T20:53:08.936635-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-cuidado",
+  "gancho": "Lave logo após o uso, com água morna e escova macia. Lava-louças *não*.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18436442446146457",
+  "slot": "2026-12-29 15:30"
  }
 ]
