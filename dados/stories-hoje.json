@@ -1,5 +1,5 @@
 {
- "data": "2026-12-28",
+ "data": "2026-12-29",
  "stories": [
   {
    "horario": "09:00",
@@ -16,11 +16,19 @@
    "passou": true
   },
   {
+   "tipo": "entrega",
+   "porque": "Ontem e hoje já saíram dica de cuidado, processo e catálogo; a tarde pede o tipo entrega, ainda não usado hoje, em cartão para explicar como encomendar e receber.",
+   "midia": "cartao",
+   "rotulo": "Como encomendar",
+   "texto": "Sob encomenda, pronto em *48 h*. Rota semanal para Natal (RN), rastreio para todo o Brasil.",
    "horario": "15:30",
-   "tipo": "-",
-   "midia": "",
-   "texto": "",
-   "passou": true
+   "ata": [
+    "Redator de stories: entrega · \"Tudo feito sob encomenda em *48 h*. Entregamos em Natal (RN) toda semana e enviamos para o Brasil com rastreio.\"",
+    "Revisor (rodada 1): REPROVOU — Story (cartão): o texto tem cerca de 20 palavras: 'Tudo feito sob encomenda em *48 h*. Entregamos em Natal (RN) toda semana e enviamos para o Brasil com rastreio.' O limite do cartão é de 6 a 18 palavras. Encurte, mantendo 'Natal (RN)' e a ênfase única. Sugestão com 16 palavras: 'Sob encomenda, pronto em *48 h*. Rota semanal para Natal (RN), rastreio para todo o Brasil.'",
+    "Redator reescreveu: \"Sob encomenda, pronto em *48 h*. Rota semanal para Natal (RN), rastreio para todo o Brasil.\"",
+    "Revisor (rodada 2): aprovou — obs.: Falta o canal de encomenda escrito no cartão. Os aprendizados pedem o CTA na tela, e o padrão de story é \"WhatsApp (84) 99201-8148\". Para caber nas 18 palavras, sugestão: \"Pronto em *48 h*, sob encomenda. Rota semanal Natal (RN), envio ao Brasil. WhatsApp (84) 99201-8148\" (16 palavras). Outra saída: manter o texto e pôr o número num sticker de link do WhatsApp. | \"rastreio para todo o Brasil\" fica elíptico para quem não conhece a marca. Prefira \"envio para todo o Brasil com rastreio\", que deixa claro que a marca envia. | Para ninguém ler \"48 h\" como prazo de entrega, vale trocar \"pronto em *48 h*\" por \"produção em *48 h*\". A rota semanal vem logo depois e pode dar a impressão de que a peça chega em 48 h. | Registrar a hora de publicação e o CTA usado, como pede o item 9 dos aprendizados."
+   ],
+   "previa": "relatorios/previas/2026-12-29/story-1530.jpg"
   }
  ]
 }
