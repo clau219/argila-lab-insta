@@ -1619,5 +1619,17 @@
   ],
   "media_id": "18136272868873234",
   "slot": "2026-12-29 15:30"
+ },
+ {
+  "data": "2026-12-29T18:54:47.577636-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: detalhe-da-ferramenta",
+  "gancho": "Rolo de 100 mm: a estampa repete a cada *90,5 mm*.",
+  "midias": [
+   "rolo-guia-montado.jpg"
+  ],
+  "media_id": "18124379096092467",
+  "slot": "2026-12-29 15:30"
  }
 ]
