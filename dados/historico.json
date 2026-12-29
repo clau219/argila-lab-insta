@@ -1275,8 +1275,8 @@
   "metricas": {
    "curtidas": 1,
    "comentarios": 0,
-   "reach": 9,
-   "views": 22,
+   "reach": 10,
+   "views": 23,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -1488,10 +1488,7 @@
   ],
   "media_id": "18043508495909711",
   "slot": "2026-12-27 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-27T21:49:38.545337-03:00",
@@ -1514,8 +1511,8 @@
   "metricas": {
    "curtidas": 0,
    "comentarios": 0,
-   "reach": 11,
-   "views": 22,
+   "reach": 13,
+   "views": 24,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -1531,10 +1528,7 @@
    "rolo-trama-chevron.jpg"
   ],
   "media_id": "17988162945140737",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-28T18:53:12.206420-03:00",
@@ -1562,7 +1556,11 @@
    "rolo-renda-textura-argila.jpg"
   ],
   "media_id": "17922929289512449",
-  "slot": "2026-12-28 15:30"
+  "slot": "2026-12-28 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-28T23:04:31.751597-03:00",
@@ -1574,6 +1572,40 @@
    "cortador-classicos-de-natal.jpg"
   ],
   "media_id": "18137685307686291",
-  "slot": "2026-12-28 15:30"
+  "slot": "2026-12-28 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-29T00:39:29.551796-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Peça pronta",
+  "gancho": "Renda nordestina na argila, relevo de *1,5 mm*",
+  "legenda": "Uma renda inteira numa volta do rolo.\n\nO rolo Renda nordestina tem 100 mm de comprimento e um cilindro de Ø 25,8 mm com relevo de cerca de 1,5 mm: flores e rendas que ficam marcadas na placa crua. A estampa dá uma volta completa a cada 90,5 mm e foi desenhada para emendar sem costura, então dá para ",
+  "midias": [
+   "rolo-renda-uso.jpg",
+   "rolo-guia-montado.jpg",
+   "rolo-renda-textura-argila.jpg",
+   "cartao",
+   "cartao",
+   "cartao"
+  ],
+  "media_id": "17922118104541886",
+  "permalink": "https://www.instagram.com/reel/DhhIX3nTYkf/",
+  "do_plano": null
+ },
+ {
+  "data": "2026-12-29T00:39:37.392168-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Rolo de textura para a sua *placa*. Veja no Reels.",
+  "midias": [
+   "rolo-renda-uso.jpg"
+  ],
+  "media_id": "17978885129971337"
  }
 ]
