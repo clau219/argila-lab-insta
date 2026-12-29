@@ -1551,5 +1551,17 @@
    "curtidas": 0,
    "comentarios": 0
   }
+ },
+ {
+  "data": "2026-12-28T21:22:25.737085-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: processo-do-dia",
+  "gancho": "Passa o rolo, a placa de argila fica com *renda* em relevo",
+  "midias": [
+   "rolo-renda-textura-argila.jpg"
+  ],
+  "media_id": "17922929289512449",
+  "slot": "2026-12-28 15:30"
  }
 ]
