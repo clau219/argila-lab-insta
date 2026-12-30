@@ -1,5 +1,5 @@
 {
- "data": "2026-12-29",
+ "data": "2026-12-30",
  "stories": [
   {
    "horario": "09:00",
@@ -16,19 +16,17 @@
    "passou": true
   },
   {
-   "tipo": "entrega",
-   "porque": "Ontem e hoje já saíram dica de cuidado, processo e catálogo; a tarde pede o tipo entrega, ainda não usado hoje, em cartão para explicar como encomendar e receber.",
-   "midia": "cartao",
-   "rotulo": "Como encomendar",
-   "texto": "Sob encomenda, pronto em *48 h*. Rota semanal para Natal (RN), rastreio para todo o Brasil.",
+   "tipo": "processo-do-dia",
+   "porque": "Story da tarde mostrando a textura saindo na placa, tema visual que complementa o Reels do cortador sem repetir o assunto nem o preço.",
+   "midia": "rolo-renda-textura-argila.jpg",
+   "rotulo": "",
+   "texto": "Uma volta do rolo, e a placa ganha *renda* em relevo.",
    "horario": "15:30",
    "ata": [
-    "Redator de stories: entrega · \"Tudo feito sob encomenda em *48 h*. Entregamos em Natal (RN) toda semana e enviamos para o Brasil com rastreio.\"",
-    "Revisor (rodada 1): REPROVOU — Story (cartão): o texto tem cerca de 20 palavras: 'Tudo feito sob encomenda em *48 h*. Entregamos em Natal (RN) toda semana e enviamos para o Brasil com rastreio.' O limite do cartão é de 6 a 18 palavras. Encurte, mantendo 'Natal (RN)' e a ênfase única. Sugestão com 16 palavras: 'Sob encomenda, pronto em *48 h*. Rota semanal para Natal (RN), rastreio para todo o Brasil.'",
-    "Redator reescreveu: \"Sob encomenda, pronto em *48 h*. Rota semanal para Natal (RN), rastreio para todo o Brasil.\"",
-    "Revisor (rodada 2): aprovou — obs.: Falta o canal de encomenda escrito no cartão. Os aprendizados pedem o CTA na tela, e o padrão de story é \"WhatsApp (84) 99201-8148\". Para caber nas 18 palavras, sugestão: \"Pronto em *48 h*, sob encomenda. Rota semanal Natal (RN), envio ao Brasil. WhatsApp (84) 99201-8148\" (16 palavras). Outra saída: manter o texto e pôr o número num sticker de link do WhatsApp. | \"rastreio para todo o Brasil\" fica elíptico para quem não conhece a marca. Prefira \"envio para todo o Brasil com rastreio\", que deixa claro que a marca envia. | Para ninguém ler \"48 h\" como prazo de entrega, vale trocar \"pronto em *48 h*\" por \"produção em *48 h*\". A rota semanal vem logo depois e pode dar a impressão de que a peça chega em 48 h. | Registrar a hora de publicação e o CTA usado, como pede o item 9 dos aprendizados."
+    "Redator de stories: processo-do-dia · \"Uma volta do rolo, e a placa ganha *renda* em relevo.\"",
+    "Revisor (rodada 1): aprovou — obs.: Tom (número concreto): troque o adjetivo vago por uma medida dos DADOS, mantendo uma só ênfase e até 12 palavras. Ex.: \"Uma volta do rolo: renda com relevo de *1,5 mm*.\" (8 palavras). Outra opção é usar a volta de 90,5 mm, que também está nos DADOS. | Clareza: o nome do rolo não aparece. Quem não conhece a marca não sabe qual ferramenta é nem como pedir. Considere citar \"Renda nordestina\" ou levar o nome para um sticker de texto à parte. | CTA: o story avulso não tem canal de encomenda. Como o rolo Renda nordestina está fora do catálogo e não tem preço publicado, acrescente um sticker ou rodapé com \"WhatsApp (84) 99201-8148\" (CTA de story nos DADOS). Não cite valor. | Pontuação: a vírgula antes de \"e\" é dispensável (\"Uma volta do rolo e a placa ganha...\"). Os dois pontos também resolvem, como no exemplo acima. | Mídia repetida: esta imagem já tem 6 usos em 30 dias. Se houver outra do mesmo rolo (o render do rolo ou do rolo de mão Renda nordestina), alterne para não cansar o feed. | Coerência com o tipo \"processo do dia\": a imagem é um render da placa já texturizada, não um registro do processo. Funciona, mas se o rodízio permitir, o tipo \"detalhe da ferramenta\" descreve melhor o conteúdo. Lembre de não chamar a imagem de foto ou resultado real em nenhum sticker adicional."
    ],
-   "previa": "relatorios/previas/2026-12-29/story-1530.jpg"
+   "previa": "relatorios/previas/2026-12-30/story-1530.jpg"
   }
  ]
 }
