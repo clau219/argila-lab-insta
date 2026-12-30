@@ -1643,5 +1643,17 @@
   ],
   "media_id": "18436442446146457",
   "slot": "2026-12-29 15:30"
+ },
+ {
+  "data": "2026-12-30T15:56:01.494709-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: processo-do-dia",
+  "gancho": "Uma volta do rolo, e a placa ganha *renda* em relevo.",
+  "midias": [
+   "rolo-renda-textura-argila.jpg"
+  ],
+  "media_id": "17889590250629512",
+  "slot": "2026-12-30 15:30"
  }
 ]
