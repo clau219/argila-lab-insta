@@ -1430,13 +1430,13 @@
   "permalink": "https://www.instagram.com/reel/DhbpDd8s9g2/",
   "do_plano": "2026-12-26",
   "metricas": {
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0,
-   "reach": 15,
-   "views": 20,
+   "reach": 16,
+   "views": 21,
    "saved": 1,
    "shares": 0,
-   "total_interactions": 2
+   "total_interactions": 3
   }
  },
  {
@@ -1509,13 +1509,13 @@
   "permalink": "https://www.instagram.com/p/DheQLvLCQKg/",
   "do_plano": "2026-12-27",
   "metricas": {
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
-   "reach": 13,
-   "views": 24,
+   "reach": 15,
+   "views": 29,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   }
  },
  {
@@ -1541,10 +1541,7 @@
   ],
   "media_id": "18102676946440526",
   "slot": "2026-12-28 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-28T21:22:25.737085-03:00",
@@ -1557,10 +1554,7 @@
   ],
   "media_id": "17922929289512449",
   "slot": "2026-12-28 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-28T23:04:31.751597-03:00",
@@ -1573,10 +1567,7 @@
   ],
   "media_id": "18137685307686291",
   "slot": "2026-12-28 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-29T00:39:29.551796-03:00",
@@ -1595,7 +1586,16 @@
   ],
   "media_id": "17922118104541886",
   "permalink": "https://www.instagram.com/reel/DhhIX3nTYkf/",
-  "do_plano": null
+  "do_plano": null,
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 17,
+   "views": 19,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  }
  },
  {
   "data": "2026-12-29T00:39:37.392168-03:00",
@@ -1606,7 +1606,8 @@
   "midias": [
    "rolo-renda-uso.jpg"
   ],
-  "media_id": "17978885129971337"
+  "media_id": "17978885129971337",
+  "metricas": {}
  },
  {
   "data": "2026-12-29T16:28:51.723947-03:00",
@@ -1618,7 +1619,8 @@
    "cartao"
   ],
   "media_id": "18136272868873234",
-  "slot": "2026-12-29 15:30"
+  "slot": "2026-12-29 15:30",
+  "metricas": {}
  },
  {
   "data": "2026-12-29T18:54:47.577636-03:00",
@@ -1630,7 +1632,8 @@
    "rolo-guia-montado.jpg"
   ],
   "media_id": "18124379096092467",
-  "slot": "2026-12-29 15:30"
+  "slot": "2026-12-29 15:30",
+  "metricas": {}
  },
  {
   "data": "2026-12-29T20:53:08.936635-03:00",
@@ -1642,7 +1645,8 @@
    "cartao"
   ],
   "media_id": "18436442446146457",
-  "slot": "2026-12-29 15:30"
+  "slot": "2026-12-29 15:30",
+  "metricas": {}
  },
  {
   "data": "2026-12-30T15:56:01.494709-03:00",
@@ -1654,7 +1658,11 @@
    "rolo-renda-textura-argila.jpg"
   ],
   "media_id": "17889590250629512",
-  "slot": "2026-12-30 15:30"
+  "slot": "2026-12-30 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-30T18:32:00.703280-03:00",
@@ -1666,7 +1674,11 @@
    "cartao"
   ],
   "media_id": "18154678246561170",
-  "slot": "2026-12-30 15:30"
+  "slot": "2026-12-30 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-30T20:55:23.760427-03:00",
@@ -1678,6 +1690,40 @@
    "cartao"
   ],
   "media_id": "18110212892376385",
-  "slot": "2026-12-30 15:30"
+  "slot": "2026-12-30 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-30T22:42:57.249908-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Do catálogo",
+  "gancho": "Círculo à mão livre sai *torto*",
+  "legenda": "Círculo à mão livre quase sempre sai torto: a faca escorrega e a curva achata de um lado.\n\nO cortador de círculo ajustável resolve com geometria: um braço com pino central e furos numerados por raio. Você fixa o pino no centro da placa, escolhe o furo do raio e traça o círculo na argila fresca. Mesm",
+  "midias": [
+   "cartao",
+   "cartao",
+   "cartao",
+   "cartao",
+   "cartao",
+   "cartao"
+  ],
+  "media_id": "18137855836826534",
+  "permalink": "https://www.instagram.com/reel/DhmEohMzg3g/",
+  "do_plano": null
+ },
+ {
+  "data": "2026-12-30T22:43:08.023796-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Cortador oval de *240 x 120 mm*. Para círculos, veja o Reels.",
+  "midias": [
+   "cortador-bolacha-geral.jpg"
+  ],
+  "media_id": "18159702211467389"
  }
 ]
