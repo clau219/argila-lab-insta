@@ -1725,5 +1725,17 @@
    "cortador-bolacha-geral.jpg"
   ],
   "media_id": "18159702211467389"
+ },
+ {
+  "data": "2026-12-31T16:19:05.505781-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: dica-de-cuidado",
+  "gancho": "Seque à *sombra*: o PLA deforma perto de 55 °C. Nada de sol forte nem carro.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18007227339029464",
+  "slot": "2026-12-31 15:30"
  }
 ]
