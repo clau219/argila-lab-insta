@@ -1,81 +1,43 @@
 {
- "data": "2026-12-29",
+ "data": "2026-12-31",
  "plano": {
-  "pilar": "Peça pronta",
-  "porque": "Testa a hipótese do objeto reconhecível com o rolo Polvo, uma mídia pouco usada, no primeiro Reels publicado de manhã para comparar o horário; registre a hora e o CTA de salvamento na tela. O Natal já passou e o Dia das Mães ainda está longe.",
+  "pilar": "Quem fez",
+  "porque": "Véspera de Ano-Novo pede um post de marca: o agradecimento real do cartão, com o kit de entrega e as dicas de cuidado que vão no verso.",
   "post": {
-   "formato": "reels",
-   "gancho": "Um polvo inteiro na placa, sem *emenda*",
+   "formato": "foto",
+   "gancho": "Obrigado por criar *com a gente*",
    "cenas": [
     {
-     "midia": "rolo-polvo-montado.jpg",
-     "texto": "",
-     "segundos": 2.5
-    },
-    {
-     "midia": "cartao",
-     "texto": "Tentáculos e algas gravados num cilindro de *100 mm*.",
-     "segundos": 2.5
-    },
-    {
-     "midia": "rolo-polvo-cilindro.jpg",
-     "texto": "O desenho em volta do *cilindro*",
-     "segundos": 2.0
-    },
-    {
-     "midia": "rolo-polvo-textura-argila.jpg",
-     "texto": "O *polvo* na argila crua",
-     "segundos": 2.5
-    },
-    {
-     "midia": "cartao",
-     "texto": "Relevo de cerca de *1,5 mm*; a estampa repete a cada 90,5 mm, sem costura.",
+     "midia": "embalagem-kit-sacola.jpg",
+     "texto": "de ateliê para ateliê",
      "segundos": 3.0
-    },
-    {
-     "midia": "cartao",
-     "texto": "Salva esta textura para a sua *próxima fornada*.",
-     "segundos": 2.5
     }
    ],
-   "legenda": "Um polvo com tentáculos e algas, gravado num cilindro de 100 mm.\n\nO rolo Polvo encaixa no guia, o cabo com dois pinos, pelo furo de Ø 15,8 mm para o eixo. O relevo tem cerca de 1,5 mm e imprime o polvo na placa de argila crua.\n\nA estampa dá uma volta completa a cada 90,5 mm e foi desenhada para emendar sem costura. Você segue rolando e o polvo continua.\n\nArgila grudando? Polvilhe amido de milho no rolo ou trabalhe a argila mais firme.\n\nAs imagens são renders 3D da ferramenta e da textura.\n\nO rolo é impresso em PLA, sob encomenda, com produção em 48 h. Fazemos rota semanal para Natal (RN) e enviamos para todo o Brasil com código de rastreio.\n\nO rolo Polvo não tem preço publicado: chama no WhatsApp (84) 99201-8148 ou no direct.\n\nSalva para a sua próxima fornada.",
+   "legenda": "Último dia de 2026. Obrigado por criar com a gente.\n\nCada ferramenta da argila lab sai de Pipa / Tibau do Sul (RN) assim:\n– sacola kraft com o adesivo terracota\n– saquinho de algodão para guardar a ferramenta\n– cartão com QR para o nosso Instagram\n– cartão de agradecimento com as dicas de cuidado no verso\n\nNo verso, quatro lembretes:\n1. Lave logo após o uso: água morna e escova macia, sem lava-louças.\n2. Seque à sombra: o PLA deforma acima de ~55 °C. Nada de sol forte nem carro.\n3. Argila grudando? Polvilhe amido de milho ou trabalhe a argila mais firme.\n4. Guarde no saquinho: protege o relevo de batidas e poeira.\n\n(A imagem é um mockup 3D do kit de entrega.)\n\nEm 2027 seguimos do mesmo jeito: tudo sob encomenda, produzido em 48 h, rota semanal para Natal (RN) e envio com código de rastreio para todo o Brasil.\n\nde ateliê para ateliê.\nEncomendas pelo WhatsApp (84) 99201-8148 ou chama no direct. Salva para a sua próxima fornada.",
    "hashtags": [
     "#ceramica",
     "#ceramicaartesanal",
     "#ceramistas",
-    "#rolodetextura",
-    "#texturaceramica",
+    "#ceramicabrasileira",
     "#ferramentasparaceramica",
-    "#impressao3d",
-    "#pottery"
+    "#potterytools",
+    "#impressao3d"
    ]
   },
   "story": {
-   "midia": "cartao",
-   "texto": "Rolo de textura Polvo: relevo de *1,5 mm*. WhatsApp (84) 99201-8148."
+   "midia": "embalagem-kit-sacola.jpg",
+   "texto": "No verso do cartão, os *cuidados* com a ferramenta. Post novo."
   },
   "ata": [
-   "Estrategista: pauta do dia — O rolo Polvo: tentáculos e algas em relevo de cerca de 1,5 mm, rolo de 100 mm que emenda a estampa sem costura.",
-   "Redator: reels · \"Um polvo inteiro na placa, sem *emenda*\"",
-   "Revisor (rodada 1): REPROVOU — Cena 5 (cartão 'Feito sob encomenda em *48 h*. Valor pelo WhatsApp (84) 99201-8148.'): a estratégia proíbe criar cena de encomenda ou WhatsApp no Reels, porque a cartela final com a marca e o canal entra sozinha. Assim o contato aparece duas vezes seguidas. Correção: troque por um cartão com o CTA de salvamento escrito na tela, que o analista pediu registrar (item 6), ex.: 'Salva para a sua *próxima fornada*.' (6 palavras). Outra opção é cortar a cena e deixar o Reels com cerca de 10 s. | Cena 3 ('Relevo de cerca de *1,5 mm*' sobre a imagem da placa) e legenda ('deixa a textura em relevo de cerca de 1,5 mm na placa de argila crua'): os DADOS dão 1,5 mm como relevo do cilindro do rolo, não como profundidade da marca na argila. Essa profundidade depende da pressão e da argila e não está nos dados. Correção: atribua a medida ao rolo. Na cena, ex.: 'Rolo com relevo de *1,5 mm*' (ou passe esse texto para a cena 2, do cilindro, e deixe a cena 3 sem número, ex.: 'O polvo na placa *crua*'). Na legenda, ex.: 'O cilindro tem relevo de cerca de 1,5 mm e imprime o polvo na placa de argila crua.'",
-   "Redator reescreveu: \"Um polvo inteiro na placa, sem *emenda*\"",
-   "Revisor (rodada 2): aprovou — obs.: Cena 2: 'Rolo com relevo de *1,5 mm*' repete o nome da linha, que o selo 'Rolos de textura' já mostra. Os dados dizem 'cerca de 1,5 mm'. Sugestão: 'Relevo de cerca de *1,5 mm*' ou 'Polvo gravado, relevo de *1,5 mm*'. | Gancho e cena 4 repetem a mesma ideia ('sem emenda' / 'emenda sem costura'). A cena 4 pode trocar o foco para a ação: 'Uma volta a cada *90,5 mm*: você segue rolando e o polvo continua' (14 palavras). | Cena 4 tem 3,0 s, acima do corte recomendado de 1,5 a 2,5 s. Como o cartão tem 13 palavras, mantenha os 3 s ou encurte o texto e desça para 2,5 s. | Legenda, 1ª linha: 'cilindro de 100 mm' pode ser lido como diâmetro. Escreva '100 mm de comprimento' (o diâmetro é Ø 25,8 mm, ou Ø 28,8 mm com o relevo). | Legenda: o render mostra o rolo montado no guia, e o guia aparece no catálogo como item separado (Guia para Rolos de Textura Cerâmica, R$ 40,00). Para não sugerir que o guia vem junto, deixe neutro ('usado com o guia, o cabo com dois pinos') ou confirme com o dono se o Polvo inclui o guia. | Story: 'Rolo Polvo' fica mais claro como 'Rolo de textura Polvo' para quem não conhece a marca. Lembre também que a imagem é horizontal (1000x800) e vai ser cortada no 9:16: confira se o rolo inteiro aparece. | Registro (aprendizado 6 e 9): anote a hora de publicação e confirme que o CTA 'Salva para a sua próxima fornada' saiu na tela (cena 5). Assim o salvamento pode ser medido. Se possível, publique de manhã para o teste de horário (aprendizado 8).",
-   "Diretor de arte (rodada 2): pediu ajustes, nota 5/10 — cena 2 (rolo-polvo-cilindro.jpg): o título 'Rolo com relevo de 1,5 mm' fica sobre o cilindro creme claro, e o 'relevo de' e o '1,5 mm' terracota quase somem (texto claro sobre área clara). Além disso, a imagem tem baixa resolução. Corrija trocando a imagem por rolo-polvo-montado.jpg, que tem fundo preto e deixa o texto legível, ou por outra imagem de fundo escuro. | capa e cena 1: o rolo-polvo-montado.jpg está cortado, só aparece um pedaço do rolo e do guia sob o painel, e o polvo mal se lê. A ferramenta não aparece inteira. Corrija usando uma capa em que a ferramenta ou a textura apareça inteira abaixo do painel, por exemplo cena 1 com cartao como capa tipográfica. Se mantiver a imagem, aproxime o enquadramento para o rolo e o polvo ficarem inteiros e legíveis. | cena 1 repete a mesma imagem e o mesmo gancho da capa e do story (rolo-polvo-montado.jpg três vezes). Corrija: cena 1 deve mostrar o rolo em uso. Como o catálogo não tem o Polvo em uso, mantenha rolo-polvo-montado.jpg só no story e troque a cena 1 por rolo-polvo-textura-argila.jpg ou por um cartão. | cena 3 (rolo-polvo-textura-argila.jpg): é baixa resolução e fica granulada em tela cheia, e o texto branco 'O polvo na placa crua' fica sobre textura clara e ocupada, com legibilidade só razoável. Se não houver imagem melhor, escureça o fundo sob o texto ou encurte o texto. | sequência: ferramenta → uso → resultado não está clara. Hoje a ordem é montado, cilindro, textura, mas falta o uso. Ordem sugerida: montado (ferramenta), textura na argila (resultado), cartão com a medida, cartão de CTA.",
-   "Redator reescreveu: \"Um polvo inteiro na placa, sem *emenda*\"",
-   "Revisor (rodada 3): REPROVOU — Cena 4 (cartão): 'a estampa emenda a cada 90,5 mm' distorce o fato e contradiz o gancho ('sem *emenda*'). Quem não conhece o rolo entende que há uma emenda visível a cada 90,5 mm. Pelos DADOS, a estampa dá uma volta a cada 90,5 mm e emenda sem costura. Corrija para algo como: 'Relevo de cerca de *1,5 mm*; a estampa repete a cada 90,5 mm, sem costura.' A legenda já diz isso certo. | Story (cartão só de texto): 'Polvo em relevo de *1,5 mm*, sob encomenda.' Sozinho, sem imagem, o cartão não diz o que é 'Polvo' nem que é uma ferramenta para argila. É nome de modelo sem contexto. Sugestão (até 12 palavras): 'Rolo de textura Polvo: relevo de *1,5 mm*. WhatsApp (84) 99201-8148.'",
-   "Redator reescreveu: \"Um polvo inteiro na placa, sem *emenda*\"",
-   "Revisor (rodada 4): aprovou — obs.: Cena 2 (cartão) e legenda: 'cilindro de 100 mm' pode ser lido como diâmetro, mas o cilindro tem Ø 25,8 mm e 100 mm de comprimento. Sugestão: 'Tentáculos e algas num rolo de *100 mm* de comprimento.' Na legenda: 'gravado num cilindro de 100 mm de comprimento'. | Cena 2 (cartão): o texto não diz que é um polvo. Quem vê só o cartão pode não entender. Sugestão: 'Polvo, tentáculos e algas gravados num rolo de *100 mm*.' | Cena 5 (cartão): o cartão junta duas ideias (relevo e repetição da estampa), e a estratégia pede uma por cartão. Sugestão: dividir em 'Relevo de cerca de *1,5 mm* na placa' e 'A estampa repete a cada *90,5 mm*, sem costura', tirando 0,5 s de outra cena para manter os 15 s. | Story: os DADOS dizem 'cerca de 1,5 mm'. Para ficar exato: 'Rolo de textura Polvo: relevo de cerca de *1,5 mm*. WhatsApp (84) 99201-8148.' São 13 palavras, dentro do limite de 6 a 18 do cartão. | Gancho/capa: o gancho fala do 'polvo inteiro na placa', mas a capa mostra o rolo montado no guia sobre fundo preto. Funciona, mas confira se o rolo inteiro fica na parte de baixo do quadro, abaixo do painel creme. Se ficar cortado ou escuro demais, um gancho que case com a imagem ajuda, ex.: 'Um polvo inteiro num rolo de *100 mm*'. | Cena 4: 'O *polvo* na argila crua' sobre um render pode passar por resultado real. Um texto como 'Assim o *polvo* fica na placa' evita a leitura de foto. Não é grave, porque o texto não chama a imagem de foto. | Pontuação das cenas: as cenas 3 e 4 terminam sem ponto e os cartões terminam com ponto. Padronize. | Registro: anote a hora de publicação e confirme que o CTA 'salva' saiu na tela (cena 6), como pedem os aprendizados 6 e 9. Se possível, publique de manhã para testar o horário.",
-   "Diretor de arte (rodada 4): NÃO aprovou, mas é a última rodada: segue com aviso, nota 4/10 — capa: o rolo-polvo-montado.jpg continua cortado sob o painel, com só um pedaço do rolo e do guia visível e o polvo ilegível. Trocar a capa por cartão tipográfico com o gancho 'Um polvo inteiro na placa, sem *emenda*', ou usar rolo-polvo-textura-argila.jpg só se o enquadramento mostrar o polvo inteiro (tem baixa resolução). | cena 1: repete a imagem e o gancho da capa, sem texto próprio, e já foi pedido para trocá-la. Trocar por rolo-polvo-textura-argila.jpg (resultado) ou por um cartão. Manter rolo-polvo-montado.jpg só no story, se for usada. | cena 3 (rolo-polvo-cilindro.jpg): o texto 'O desenho em volta do cilindro' fica sobre o cilindro creme claro e o 'cilindro' terracota quase some, além de a imagem ser de baixa resolução. Isso já foi pedido na rodada anterior e não foi corrigido. Remover esta cena, pois repete a ideia do cartão da cena 2, ou trocar por cartão. | cena 4 (rolo-polvo-textura-argila.jpg): a imagem é de baixa resolução e granulada em tela cheia, e o 'polvo' terracota-claro tem contraste fraco sobre a textura cinza. Escurecer o fundo sob o texto ou encurtar o texto; se ficar só uma cena de imagem, tudo bem. | sequência: segue montado → cartão → cilindro → textura → cartões, sem lógica. Ordem sugerida: capa em cartão, textura na argila (resultado), cartão com a medida de 100 mm e o relevo de 1,5 mm unidos, cartão de CTA. | story: está em cartão tipográfico, legível, sem problema. Sugestão: usar rolo-polvo-montado.jpg só aqui, se o enquadramento ficar inteiro."
+   "Estrategista: pauta do dia — Fim de ano: o agradecimento da argila lab a quem criou com a gente, com o kit de entrega (sacola kraft, saquinho de algodão, cartão com as dicas de cuidado no verso).",
+   "Redator: foto · \"Obrigado por criar *com a gente*\"",
+   "Revisor (rodada 1): aprovou — obs.: Legenda: o verso do cartão aparece duas vezes seguidas ('cartão de agradecimento com as dicas de cuidado no verso' e depois 'No verso, quatro lembretes'). Sugestão: encerre o 4º item da lista em 'cartão de agradecimento' e mantenha só 'No verso, quatro lembretes:'. | Legenda: 'Último dia de 2026' só vale se o post sair em 31/12. Se a data mudar, troque a abertura. Registre a hora real de publicação, como pede o aprendizado 9. | Legenda: '(A imagem é um mockup 3D do kit de entrega.)' quebra o ritmo entre os cuidados e o fechamento. Pode ir para o fim da legenda ou virar algo mais curto, como 'Imagem: render 3D do kit de entrega.' | CTA: o fechamento junta três chamadas (WhatsApp, direct e salva). Pelo aprendizado 6, vale testar o 'salva' sozinho como CTA de tela neste post de cuidados. Por exemplo, a cena pode ser 'Salva para a sua próxima *fornada*'. Também vale registrar qual CTA foi usado. Na legenda, mantenha o WhatsApp. | Story: usa a mesma imagem do post. Não quebra regra, porque é o story das 18h que acompanha o post. Se algum story avulso do dia também usar a embalagem, troque a mídia para não repetir. | Gancho e cena: 'Obrigado por criar com a gente' e 'de ateliê para ateliê' são assinaturas da marca e funcionam num post de fim de ano. Se quiser mais gancho, a cena pode trazer um número concreto do kit ('4 cuidados no verso do *cartão*').",
+   "Diretor de arte (rodada 1): aprovou, nota 8/10 — Sugestão (não reprova): no story, \"Post novo\" não diz qual é o post; se o foco é o cuidado com a ferramenta, uma imagem de ferramenta (ex.: rolo-renda-uso.jpg) conectaria melhor do que a mesma embalagem do feed. | Sugestão: a mesma imagem repete no post e no story; considerar embalagem-kit-caixa.jpg no story para variar, se a linha embalagem se mantiver. | Sugestão: no feed há espaço vazio entre o gancho e a assinatura; poderia caber a imagem um pouco maior ou o texto \"de ateliê para ateliê\" visível."
   ],
-  "gerado_em": "2026-12-29T15:02:30.972724-03:00",
+  "gerado_em": "2026-12-31T14:53:39.116765-03:00",
   "previas": [
-   "relatorios/previas/2026-12-29/post-01.jpg",
-   "relatorios/previas/2026-12-29/post-02.jpg",
-   "relatorios/previas/2026-12-29/post-03.jpg",
-   "relatorios/previas/2026-12-29/post-04.jpg",
-   "relatorios/previas/2026-12-29/post-05.jpg",
-   "relatorios/previas/2026-12-29/post-06.jpg",
-   "relatorios/previas/2026-12-29/post-07.jpg"
+   "relatorios/previas/2026-12-31/post-01.jpg",
+   "relatorios/previas/2026-12-31/post-02.jpg"
   ]
  }
 }

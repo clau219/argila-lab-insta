@@ -1,5 +1,5 @@
 {
- "data": "2026-12-30",
+ "data": "2026-12-31",
  "stories": [
   {
    "horario": "09:00",
@@ -16,17 +16,19 @@
    "passou": true
   },
   {
-   "tipo": "processo-do-dia",
-   "porque": "Story da tarde mostrando a textura saindo na placa, tema visual que complementa o Reels do cortador sem repetir o assunto nem o preço.",
-   "midia": "rolo-renda-textura-argila.jpg",
-   "rotulo": "",
-   "texto": "Uma volta do rolo, e a placa ganha *renda* em relevo.",
+   "tipo": "dica-de-cuidado",
+   "porque": "Story da tarde com tipo diferente dos de ontem e do post do kit de entrega das 18h; dica de cuidado útil e salvável, em cartão para não repetir mídia.",
+   "midia": "cartao",
+   "rotulo": "Cuidado com o PLA",
+   "texto": "Seque à *sombra*: o PLA deforma perto de 55 °C. Nada de sol forte nem carro.",
    "horario": "15:30",
    "ata": [
-    "Redator de stories: processo-do-dia · \"Uma volta do rolo, e a placa ganha *renda* em relevo.\"",
-    "Revisor (rodada 1): aprovou — obs.: Tom (número concreto): troque o adjetivo vago por uma medida dos DADOS, mantendo uma só ênfase e até 12 palavras. Ex.: \"Uma volta do rolo: renda com relevo de *1,5 mm*.\" (8 palavras). Outra opção é usar a volta de 90,5 mm, que também está nos DADOS. | Clareza: o nome do rolo não aparece. Quem não conhece a marca não sabe qual ferramenta é nem como pedir. Considere citar \"Renda nordestina\" ou levar o nome para um sticker de texto à parte. | CTA: o story avulso não tem canal de encomenda. Como o rolo Renda nordestina está fora do catálogo e não tem preço publicado, acrescente um sticker ou rodapé com \"WhatsApp (84) 99201-8148\" (CTA de story nos DADOS). Não cite valor. | Pontuação: a vírgula antes de \"e\" é dispensável (\"Uma volta do rolo e a placa ganha...\"). Os dois pontos também resolvem, como no exemplo acima. | Mídia repetida: esta imagem já tem 6 usos em 30 dias. Se houver outra do mesmo rolo (o render do rolo ou do rolo de mão Renda nordestina), alterne para não cansar o feed. | Coerência com o tipo \"processo do dia\": a imagem é um render da placa já texturizada, não um registro do processo. Funciona, mas se o rodízio permitir, o tipo \"detalhe da ferramenta\" descreve melhor o conteúdo. Lembre de não chamar a imagem de foto ou resultado real em nenhum sticker adicional."
+    "Redator de stories: dica-de-cuidado · \"Seque sua ferramenta à *sombra*. O PLA deforma acima de 55 °C: nada de sol forte nem carro. Salva.}\"",
+    "Revisor (rodada 1): REPROVOU — Story (cartão): o texto tem 19 palavras. O limite do cartão é de 6 a 18. Corte uma ideia. Sugestão: \"Seque à *sombra*: o PLA deforma perto de 55 °C. Nada de sol forte nem carro.\" (16 palavras.) | Story (cartão): há uma chave \"}\" solta no fim do texto (\"Salva.}\"). Ela sairia impressa no cartão. Remova esse caractere.",
+    "Redator reescreveu: \"Seque à *sombra*: o PLA deforma perto de 55 °C. Nada de sol forte nem carro.\"",
+    "Revisor (rodada 2): aprovou — obs.: Fato: os DADOS dizem 'PLA deforma acima de ~55 °C'. 'Perto de 55 °C' pode sugerir que deforma antes dessa temperatura. Melhor ficar fiel à fonte: 'o PLA deforma acima de 55 °C'. | Clareza: quem não conhece impressão 3D pode não saber o que é PLA. Ligue o termo à ferramenta, por exemplo: 'Seque à *sombra*: ferramenta de PLA deforma acima de 55 °C.' Isso mantém o número concreto e diz de que objeto se trata. | 'Nem carro' fica vago. 'Nem dentro do carro', como está no GUIA, é mais claro. Ex. completo (17 palavras): 'Seque à *sombra*: ferramenta de PLA deforma acima de 55 °C. Nada de sol forte nem carro fechado.' Confira se fica dentro do limite de 18 palavras. | Pelos aprendizados (item 6), vale incluir na tela o CTA 'salva para a sua próxima fornada', se couber no limite do cartão, ou usá-lo num sticker. Registre o CTA usado para medir o salvamento."
    ],
-   "previa": "relatorios/previas/2026-12-30/story-1530.jpg"
+   "previa": "relatorios/previas/2026-12-31/story-1530.jpg"
   }
  ]
 }
