@@ -1,5 +1,5 @@
 {
- "data": "2026-12-31",
+ "data": "2027-01-01",
  "stories": [
   {
    "horario": "09:00",
@@ -16,19 +16,19 @@
    "passou": true
   },
   {
-   "tipo": "dica-de-cuidado",
-   "porque": "Story da tarde com tipo diferente dos de ontem e do post do kit de entrega das 18h; dica de cuidado útil e salvável, em cartão para não repetir mídia.",
-   "midia": "cartao",
-   "rotulo": "Cuidado com o PLA",
-   "texto": "Seque à *sombra*: o PLA deforma perto de 55 °C. Nada de sol forte nem carro.",
+   "tipo": "do-catalogo",
+   "porque": "Primeiro dia de 2027, à tarde: um item do catálogo com preço exato e a imagem do mesmo produto, sem repetir tipo nem mídia de ontem e sem competir com o Reels de renda das 18h.",
+   "midia": "rolo-ponto-trico-continuo.jpg",
+   "rotulo": "",
+   "texto": "Rolo *Ponto Tricô* Contínuo: R$ 59,90, em 48 h. WhatsApp (84) 99201-8148",
    "horario": "15:30",
    "ata": [
-    "Redator de stories: dica-de-cuidado · \"Seque sua ferramenta à *sombra*. O PLA deforma acima de 55 °C: nada de sol forte nem carro. Salva.}\"",
-    "Revisor (rodada 1): REPROVOU — Story (cartão): o texto tem 19 palavras. O limite do cartão é de 6 a 18. Corte uma ideia. Sugestão: \"Seque à *sombra*: o PLA deforma perto de 55 °C. Nada de sol forte nem carro.\" (16 palavras.) | Story (cartão): há uma chave \"}\" solta no fim do texto (\"Salva.}\"). Ela sairia impressa no cartão. Remova esse caractere.",
-    "Redator reescreveu: \"Seque à *sombra*: o PLA deforma perto de 55 °C. Nada de sol forte nem carro.\"",
-    "Revisor (rodada 2): aprovou — obs.: Fato: os DADOS dizem 'PLA deforma acima de ~55 °C'. 'Perto de 55 °C' pode sugerir que deforma antes dessa temperatura. Melhor ficar fiel à fonte: 'o PLA deforma acima de 55 °C'. | Clareza: quem não conhece impressão 3D pode não saber o que é PLA. Ligue o termo à ferramenta, por exemplo: 'Seque à *sombra*: ferramenta de PLA deforma acima de 55 °C.' Isso mantém o número concreto e diz de que objeto se trata. | 'Nem carro' fica vago. 'Nem dentro do carro', como está no GUIA, é mais claro. Ex. completo (17 palavras): 'Seque à *sombra*: ferramenta de PLA deforma acima de 55 °C. Nada de sol forte nem carro fechado.' Confira se fica dentro do limite de 18 palavras. | Pelos aprendizados (item 6), vale incluir na tela o CTA 'salva para a sua próxima fornada', se couber no limite do cartão, ou usá-lo num sticker. Registre o CTA usado para medir o salvamento."
+    "Redator de stories: do-catalogo · \"Ponto Tricô Contínuo, 8,0 × 2,8 cm: R$ 59,90. Sob encomenda, 48 h. WhatsApp (84) 99201-8148\"",
+    "Revisor (rodada 1): REPROVOU — Story (texto): passa do limite de 12 palavras para story em mídia de imagem. 'Ponto Tricô Contínuo, 8,0 × 2,8 cm: R$ 59,90. Sob encomenda, 48 h. WhatsApp (84) 99201-8148' tem cerca de 16 palavras. Corte a medida ou o 'Sob encomenda'. Sugestão com 12 palavras: 'Rolo Ponto Tricô Contínuo: R$ 59,90, em 48 h. WhatsApp (84) 99201-8148'. Se quiser manter a medida, tire o WhatsApp do texto de tela e deixe-o só no CTA do story, se o design já o inserir.",
+    "Redator reescreveu: \"Rolo *Ponto Tricô* Contínuo: R$ 59,90, em 48 h. WhatsApp (84) 99201-8148\"",
+    "Revisor (rodada 2): aprovou — obs.: \"em 48 h\" solto pode ser lido como prazo de entrega, mas 48 h é o prazo de produção. Troque por \"pronto em 48 h\" ou \"produzido em 48 h\", por exemplo: \"Rolo *Ponto Tricô* Contínuo: R$ 59,90, pronto em 48 h. WhatsApp (84) 99201-8148\". O texto fica no limite de 12 palavras. | Quem não conhece a marca pode não entender \"Rolo\" sozinho. Se couber, um dado concreto ajuda, por exemplo \"rolo de 8 cm\" (medida 8,0 × 2,8 cm do catálogo). Fica no lugar de outra palavra para não passar de 12. | Opcional: a ênfase poderia ir para o número (*R$ 59,90* ou *48 h*), seguindo a estratégia de destacar número concreto. \"Ponto Tricô\" enfatizado também funciona."
    ],
-   "previa": "relatorios/previas/2026-12-31/story-1530.jpg"
+   "previa": "relatorios/previas/2027-01-01/story-1530.jpg"
   }
  ]
 }
