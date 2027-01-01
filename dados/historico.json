@@ -1659,10 +1659,7 @@
   ],
   "media_id": "17889590250629512",
   "slot": "2026-12-30 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-30T18:32:00.703280-03:00",
@@ -1675,10 +1672,7 @@
   ],
   "media_id": "18154678246561170",
   "slot": "2026-12-30 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-30T20:55:23.760427-03:00",
@@ -1691,10 +1685,7 @@
   ],
   "media_id": "18110212892376385",
   "slot": "2026-12-30 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-30T22:42:57.249908-03:00",
@@ -1713,7 +1704,16 @@
   ],
   "media_id": "18137855836826534",
   "permalink": "https://www.instagram.com/reel/DhmEohMzg3g/",
-  "do_plano": null
+  "do_plano": null,
+  "metricas": {
+   "curtidas": 1,
+   "comentarios": 0,
+   "reach": 9,
+   "views": 11,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  }
  },
  {
   "data": "2026-12-30T22:43:08.023796-03:00",
@@ -1724,7 +1724,8 @@
   "midias": [
    "cortador-bolacha-geral.jpg"
   ],
-  "media_id": "18159702211467389"
+  "media_id": "18159702211467389",
+  "metricas": {}
  },
  {
   "data": "2026-12-31T16:19:05.505781-03:00",
@@ -1736,7 +1737,11 @@
    "cartao"
   ],
   "media_id": "18007227339029464",
-  "slot": "2026-12-31 15:30"
+  "slot": "2026-12-31 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-31T18:30:18.034090-03:00",
@@ -1748,7 +1753,11 @@
    "rolo-guia-montado.jpg"
   ],
   "media_id": "18136012978880513",
-  "slot": "2026-12-31 15:30"
+  "slot": "2026-12-31 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2026-12-31T20:51:39.924183-03:00",
@@ -1760,6 +1769,35 @@
    "cartao"
   ],
   "media_id": "18087011591442368",
-  "slot": "2026-12-31 15:30"
+  "slot": "2026-12-31 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2026-12-31T22:51:17.660579-03:00",
+  "tipo": "post",
+  "formato": "foto",
+  "pilar": "Quem fez",
+  "gancho": "Obrigado por criar *com a gente*",
+  "legenda": "Último dia de 2026. Obrigado por criar com a gente.\n\nCada ferramenta da argila lab sai de Pipa / Tibau do Sul (RN) assim:\n– sacola kraft com o adesivo terracota\n– saquinho de algodão para guardar a ferramenta\n– cartão com QR para o nosso Instagram\n– cartão de agradecimento com as dicas de cuidado no",
+  "midias": [
+   "embalagem-kit-sacola.jpg"
+  ],
+  "media_id": "18138147619683345",
+  "permalink": "https://www.instagram.com/p/Dhoqa5VGh4b/",
+  "do_plano": "2026-12-31"
+ },
+ {
+  "data": "2026-12-31T22:51:35.863254-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "No verso do cartão, os *cuidados* com a ferramenta. Post novo.",
+  "midias": [
+   "embalagem-kit-sacola.jpg"
+  ],
+  "media_id": "18125703412950605"
  }
 ]
