@@ -1811,5 +1811,17 @@
   ],
   "media_id": "18066040169652806",
   "slot": "2027-01-01 15:30"
+ },
+ {
+  "data": "2027-01-01T18:46:40.394778-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: processo-do-dia",
+  "gancho": "Rolo com relevo de *1,5 mm*: uma passada, renda inteira.",
+  "midias": [
+   "rolo-renda-textura-argila.jpg"
+  ],
+  "media_id": "17921989230574250",
+  "slot": "2027-01-01 15:30"
  }
 ]
