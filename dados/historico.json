@@ -1823,5 +1823,17 @@
   ],
   "media_id": "17921989230574250",
   "slot": "2027-01-01 15:30"
+ },
+ {
+  "data": "2027-01-01T20:59:06.165995-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: pergunta",
+  "gancho": "Que textura você quer nas suas peças em *2027*? Responda este story.",
+  "midias": [
+   "cartao"
+  ],
+  "media_id": "18119435648258960",
+  "slot": "2027-01-01 15:30"
  }
 ]
