@@ -1799,5 +1799,17 @@
    "embalagem-kit-sacola.jpg"
   ],
   "media_id": "18125703412950605"
+ },
+ {
+  "data": "2027-01-01T16:17:36.923660-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story: do-catalogo",
+  "gancho": "Rolo *Ponto Tricô* Contínuo: R$ 59,90, em 48 h. WhatsApp (84) 99201-8148",
+  "midias": [
+   "rolo-ponto-trico-continuo.jpg"
+  ],
+  "media_id": "18066040169652806",
+  "slot": "2027-01-01 15:30"
  }
 ]
