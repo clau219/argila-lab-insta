@@ -1706,13 +1706,13 @@
   "permalink": "https://www.instagram.com/reel/DhmEohMzg3g/",
   "do_plano": null,
   "metricas": {
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0,
-   "reach": 9,
-   "views": 11,
+   "reach": 11,
+   "views": 12,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 1
+   "total_interactions": 2
   }
  },
  {
@@ -1738,10 +1738,7 @@
   ],
   "media_id": "18007227339029464",
   "slot": "2026-12-31 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-31T18:30:18.034090-03:00",
@@ -1754,10 +1751,7 @@
   ],
   "media_id": "18136012978880513",
   "slot": "2026-12-31 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-31T20:51:39.924183-03:00",
@@ -1770,10 +1764,7 @@
   ],
   "media_id": "18087011591442368",
   "slot": "2026-12-31 15:30",
-  "metricas": {
-   "curtidas": 0,
-   "comentarios": 0
-  }
+  "metricas": {}
  },
  {
   "data": "2026-12-31T22:51:17.660579-03:00",
@@ -1787,7 +1778,16 @@
   ],
   "media_id": "18138147619683345",
   "permalink": "https://www.instagram.com/p/Dhoqa5VGh4b/",
-  "do_plano": "2026-12-31"
+  "do_plano": "2026-12-31",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0,
+   "reach": 6,
+   "views": 7,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  }
  },
  {
   "data": "2026-12-31T22:51:35.863254-03:00",
@@ -1798,7 +1798,8 @@
   "midias": [
    "embalagem-kit-sacola.jpg"
   ],
-  "media_id": "18125703412950605"
+  "media_id": "18125703412950605",
+  "metricas": {}
  },
  {
   "data": "2027-01-01T16:17:36.923660-03:00",
@@ -1810,7 +1811,11 @@
    "rolo-ponto-trico-continuo.jpg"
   ],
   "media_id": "18066040169652806",
-  "slot": "2027-01-01 15:30"
+  "slot": "2027-01-01 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2027-01-01T18:46:40.394778-03:00",
@@ -1822,7 +1827,11 @@
    "rolo-renda-textura-argila.jpg"
   ],
   "media_id": "17921989230574250",
-  "slot": "2027-01-01 15:30"
+  "slot": "2027-01-01 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
  },
  {
   "data": "2027-01-01T20:59:06.165995-03:00",
@@ -1834,6 +1843,39 @@
    "cartao"
   ],
   "media_id": "18119435648258960",
-  "slot": "2027-01-01 15:30"
+  "slot": "2027-01-01 15:30",
+  "metricas": {
+   "curtidas": 0,
+   "comentarios": 0
+  }
+ },
+ {
+  "data": "2027-01-01T22:55:13.340281-03:00",
+  "tipo": "post",
+  "formato": "reels",
+  "pilar": "Peça pronta",
+  "gancho": "Renda nordestina inteira, rolada *à mão*",
+  "legenda": "Primeiro post de 2027, e começa pela renda.\n\nO rolo de mão Renda nordestina é um cilindro largo, de Ø 86,4 mm e 100 mm de comprimento, com gravação de 1,5 mm. Não usa guia: a mão conduz a passada sobre a placa, e flores e rendas ficam em relevo na argila crua.\n\nImpresso em PLA, camada por camada, a ",
+  "midias": [
+   "rolo-mao-renda.jpg",
+   "cartao",
+   "rolo-renda-detalhe-peca.jpg",
+   "rolo-renda-pecas.jpg",
+   "cartao"
+  ],
+  "media_id": "17961078261317731",
+  "permalink": "https://www.instagram.com/reel/DhrPoVnCM2k/",
+  "do_plano": null
+ },
+ {
+  "data": "2027-01-01T22:55:20.739910-03:00",
+  "tipo": "story",
+  "formato": "story",
+  "pilar": "story",
+  "gancho": "Rolo de mão Renda nordestina: chama no *WhatsApp* (84) 99201-8148",
+  "midias": [
+   "rolo-mao-renda.jpg"
+  ],
+  "media_id": "18138007807813990"
  }
 ]
